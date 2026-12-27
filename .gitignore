@@ -54,3 +54,6 @@ aday.json
 standby-aday.json
 standby-response.json
 /generated/
+
+# Local TDK editorial cache; definitions are not committed or published.
+.cache/

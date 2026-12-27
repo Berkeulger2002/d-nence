@@ -1,0 +1,12 @@
+{
+  "sourceCommit": "62ed4bdf448441e4e4d41309073de860d423db03",
+  "sourceSha256": "7d4d4eaf9e9d1a337f8b75fdac4c7d8fc82ee24aa138af5221f7514ae527a01f",
+  "eligibleEntries": 12539,
+  "uniqueEligibleWords": 11260,
+  "existingCompared": 617,
+  "overlap": 586,
+  "newPendingCandidates": 10674,
+  "a1ReviewBatch": 382,
+  "autoApproved": 0,
+  "tdkRequests": 0
+}
