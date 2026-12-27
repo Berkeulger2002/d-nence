@@ -23,12 +23,18 @@ python3 scripts/orbit_zemberek_candidates.py
 
 Çıktılar `zemberek-candidates.tsv`, `zemberek-review-a1.tsv` ve `zemberek-report.json` dosyalarıdır. Çalışan MongoDB'deki mevcut kayıtlarla da karşılaştırmak için `--mongo-uri` ekleyin. Hiçbir kelime bu komutla veritabanına yazılmaz. İncelenecek küçük bir seçkiyi ayrı TSV'ye alın; `cefrSuggestion` yerine editörün doğruladığı `cefrLevel` (A1–C1) alanını yazın. `scripts/orbit_import_words.py` bu dosyayı önce kuru çalıştırır, `--apply` ile yalnız yeni kelimeleri `pending` olarak açar. Ardından yönetici panelinde yazım, anlam, ipucu, zorluk ve hedef kitle uygunluğu incelenip uygun kayıtlar `ok` yapılır. Günlük ve Battle üreticileri yalnız `ok` ve CEFR bilgisi bulunan kelimeleri kullanır.
 
-## TDK anlam incelemesi
+### 10.674 adayın proje kaynaklarıyla incelemesi
 
-TDK sorgusu toplu kelime kaynağı değildir. `tdk-selected.tsv` dosyasında editörün özellikle seçtiği ve anlamı eksik bulduğu tek bir kelimeyi `selected=yes`, `meaningStatus=missing` olarak işaretleyin. Aşağıdaki komut yalnız bu kelimeyi sorgular; aynı kelimeyi tekrar çağırmak yerine Git dışında tutulan `.cache/tdk` kaydını kullanır:
+`scripts/orbit_review_candidates.py`, tüm adayları mevcut CEFR taslağı, açık dışlama/çelişki listeleri, paketlenmiş 100 Battle bulmacası ve mevcut ipuçlarıyla karşılaştırır. 395 kelimenin **her biri** Battle havuzunda zaten kullanılmıştır; ipucu ve çelişkisiz CEFR taslağı vardır. Bu kelimeler `orbit-reviewed-v2.tsv` içe aktarma kaynağına alınmıştır. `zemberek-review-decisions.tsv` her adayın kararını ve gerekçesini, `zemberek-review-report.json` toplamları içerir. 10.278 aday ek kanıt ve editör incelemesi için bekler; açık dışlama listesindeki 1 aday engellidir. Bu işlem sözlük eşleşmesini veya taslak CEFR değerini nihai editör onayı saymaz.
 
 ```bash
-python3 scripts/orbit_tdk_lookup.py --word SEÇİLEN_KELİME --allow-network
+python3 scripts/orbit_review_candidates.py
+python3 scripts/orbit_import_words.py --source words/orbit-reviewed-v2.tsv
+python3 scripts/orbit_import_words.py --source words/orbit-reviewed-v2.tsv --apply
 ```
 
-Bu araç TDK anlamını yalnız yerel editör incelemesi için saklar. MongoDB'ye yazmaz, Baykuş ipucu olarak yayımlamaz. TDK, [sözlük veri tabanını telif nedeniyle paylaşmadığını](https://tdk.gov.tr/icerik/sikca-sorulan-sorular/turkce-sozlukun-veri-tabanini-talep-edildiginde-paylasiyor-musunuz-2/) belirtiyor; [web servisi kullanımı için kurumlar arası protokol](https://tdk.gov.tr/genel/turk-dil-kurumu-ile-milli-egitim-bakanligi-arasinda-guncel-turkce-sozluk-genel-ag-servisinin-kullanimina-iliskin-is-birligi-protokolu-imzalandi/) örneği de var. Orbit'te anlamları kalıcı saklama ve oyuncuya gösterme koşulları netleşmeden bu adım açılmamalı. Mevcut `battle-clues.json` ipuçlarının [ayrı lisans notu](BATTLE_CLUES_LICENSE.md) geçerlidir.
+Son komut yerel `orbit_bundle` MongoDB çalışıyorsa seçilen kelimeleri `pending` durumunda ekler; mevcut kayıtların editör durumunu korur. İpuçları `battle-clues.json` dosyasında ve lisans notu `BATTLE_CLUES_LICENSE.md` içindedir. Yeni TDK anlamı veya ipucu alınmamıştır. Uygunluk ve CEFR seviyesi yönetici panelinde son kez kontrol edildikten sonra `ok` durumu verilir.
+
+## TDK anlamları
+
+Orbit için TDK kullanım lisansı bulunmuyor. Bu incelemede TDK servisi çağrılmadı; TDK anlamları saklanmadı veya oyunculara sunulmadı. Mevcut `scripts/orbit_tdk_lookup.py` aracı bu akışın parçası değildir ve lisans koşulları netleşmedikçe çalıştırılmamalıdır. Oyuncuya gösterilecek ipuçları için mevcut lisans notuna uygun içerik veya özgün yazılmış metin kullanılmalıdır.

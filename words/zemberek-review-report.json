@@ -1,0 +1,17 @@
+{
+  "candidateCount": 10674,
+  "selectedForImport": 395,
+  "pending": 10278,
+  "blocked": 1,
+  "reasons": {
+    "cefr_conflict": 51,
+    "cefr_draft_only": 1223,
+    "existing_battle_pool_clue_and_cefr": 395,
+    "explicit_exclusion": 1,
+    "zemberek_only": 9004
+  },
+  "battlePoolFiles": 100,
+  "battlePoolWords": 540,
+  "tdkRequests": 0,
+  "selectedSourceSha256": "1953d67b51ecae0a090883d0dc2e5195cbf7c9088e8e628722d7b71e8d77189f"
+}
