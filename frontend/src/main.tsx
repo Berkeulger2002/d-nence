@@ -4,6 +4,7 @@ import App from './game/App.tsx';
 import AdminApp from './admin/AdminApp.tsx';
 import './styles.css';
 import './print-theme.css';
+import './bundle-theme.css';
 
 const path = window.location.pathname;
 const localBattle = import.meta.env.DEV &&

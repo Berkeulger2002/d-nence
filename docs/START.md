@@ -7,7 +7,7 @@ Bu proje günlük oyun, Battle, yönetici paneli ve içerik üreticisinin mevcut
 ## İlk teslimatlar
 
 1. **Çalışan temel:** Backend ve frontend derlemesi; yerel Mongo ile günlük oyun, Battle ve yönetici akışı kısa doğrulaması.
-2. **Günlük tema:** `docs/design/Orbit_Bundle_Tema_Prototip.html` tasarımını gerçek React günlük ekranına taşıma. Bölüm tarihi, tahta, hamle, arşiv ve istatistikler mevcut API'den gelmeli. Mobil ve masaüstü görünüm kontrol edilmeli.
+2. **Günlük tema (ilk uygulama tamamlandı):** Prototipin düzeni ve renkleri gerçek React günlük oyununa taşındı. Tahta ve hamle mevcut oyun motorunu, arşiv ve istatistik mevcut API akışlarını kullanıyor. Demo modunda masaüstü ve mobil görünüm kontrol edildi; gerçek backend ile uçtan uca doğrulama sıradaki iştir.
 3. **Battle tema:** Aynı görsel dilde lobi, canlı maç, süre, skor, joker, sohbet ve sonuç ekranları. Battle prototipindeki yer tutucular gerçek özellik sanılmamalı.
 4. **Bundle uyarlaması:** Onaylanan kimlik, profil/ödül, multiplayer ve dağıtım sözleşmelerini bağlama; veri sahipliği ve taşıma kararını uygulama.
 
