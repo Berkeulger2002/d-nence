@@ -112,10 +112,11 @@ def normalized_rows(paths):
     return [words[word] for word in sorted(words)]
 
 
-def mongo_script(rows):
+def mongo_script(rows, insert_only=False):
     data = json.dumps(rows, ensure_ascii=True, separators=(",", ":"))
     return """
 const rows = %s;
+const insertOnly = %s;
 const words = db.getCollection('words');
 let created = 0, updated = 0, unchanged = 0;
 for (let offset = 0; offset < rows.length; offset += 500) {
@@ -132,6 +133,10 @@ for (let offset = 0; offset < rows.length; offset += 500) {
         update: {$setOnInsert: {...document, status: 'pending', blockReason: null,
           updatedAt: new Date()}}, upsert: true}});
     } else {
+      if (insertOnly) {
+        unchanged++;
+        continue;
+      }
       const changes = {length: row.length};
       for (const field of _updateFields) changes[field] = row[field];
       if (!Object.keys(changes).some(field =>
@@ -150,7 +155,7 @@ for (let offset = 0; offset < rows.length; offset += 500) {
   }
 }
 printjson({created, updated, unchanged, total: rows.length});
-""" % data
+""" % (data, "true" if insert_only else "false")
 
 
 def main(argv=None):
@@ -159,6 +164,8 @@ def main(argv=None):
                         help="CSV, TSV, JSON veya JSONL; birden çok kez verilebilir")
     parser.add_argument("--apply", action="store_true",
                         help="Varsayılan kuru çalıştırma yerine MongoDB'ye yaz")
+    parser.add_argument("--insert-only", action="store_true",
+                        help="Mevcut kayıtların hiçbir alanını değiştirme")
     parser.add_argument("--database", default="orbit_bundle")
     parser.add_argument("--container", default="orbit-bundle-mongo-rs")
     args = parser.parse_args(argv)
@@ -168,7 +175,10 @@ def main(argv=None):
         rows = normalized_rows(args.source)
     except (OSError, ValueError, csv.Error, json.JSONDecodeError) as error:
         parser.error(str(error))
+    if any(row["source"] == "zemberek-gdd-2-7-v3" for row in rows) and not args.insert_only:
+        parser.error("Geniş aday havuzu mevcut kayıtları değiştirmemeli; --insert-only ekleyin")
     print(json.dumps({"total": len(rows), "apply": args.apply,
+                      "insertOnly": args.insert_only,
                       "sources": [str(path) for path in args.source]},
                      ensure_ascii=False))
     if not args.apply:
@@ -177,7 +187,7 @@ def main(argv=None):
         parser.error("Boş kelime listesi içeri alınmaz")
     command = ["docker", "exec", "-i", args.container, "mongosh",
                args.database, "--quiet", "--file", "/dev/stdin"]
-    result = subprocess.run(command, input=mongo_script(rows), text=True,
+    result = subprocess.run(command, input=mongo_script(rows, args.insert_only), text=True,
                             capture_output=True, check=False)
     if result.returncode:
         print(result.stderr or result.stdout, file=sys.stderr)

@@ -17,6 +17,22 @@ class WordImportTest(unittest.TestCase):
         self.assertIn("$setOnInsert: {...document", script)
         self.assertNotIn("_id: 'tr:'", script)
 
+    def test_insert_only_skips_every_existing_document(self):
+        script = IMPORT.mongo_script([{"word": "KALEM", "langCode": "tr"}],
+                                     insert_only=True)
+        self.assertIn("const insertOnly = true;", script)
+        self.assertIn("if (insertOnly) {\n        unchanged++;\n        continue;", script)
+
+    def test_large_candidate_source_requires_insert_only(self):
+        with tempfile.TemporaryDirectory() as directory:
+            source = Path(directory) / "pool.tsv"
+            source.write_text("word\tsource\nKALEM\tzemberek-gdd-2-7-v3\n",
+                              encoding="utf-8")
+            with self.assertRaises(SystemExit):
+                IMPORT.main(["--source", str(source)])
+            self.assertEqual(0, IMPORT.main(["--source", str(source),
+                                             "--insert-only"]))
+
     def test_turkish_case_and_first_source_priority(self):
         with tempfile.TemporaryDirectory() as directory:
             first = Path(directory) / "frequency.csv"

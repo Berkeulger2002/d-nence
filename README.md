@@ -7,7 +7,7 @@ Bundle için yeni Orbit çalışma alanı. Başlangıç kodu `orbit-battle-stagi
 - `backend/`: Spring Boot günlük oyun ve Battle API'si.
 - `frontend/`: React/Vite oyuncu ve yönetici arayüzleri.
 - `generator/`, `scripts/`, `words/`: içerik üretimi ve kelime araçları.
-- [Kelime kaynağı ve inceleme akışı](words/README.md): Zemberek adayları, seçilen kelimeler ve editör onayı. TDK verisi kullanılmıyor.
+- [Kelime kaynağı ve inceleme akışı](words/README.md): GDD kaynaklarından 2–7 harfli Zemberek havuzu, seçilen kelimeler ve editör onayı. TDK verisi kullanılmıyor.
 - `docs/design/`: kullanıcının görsel tema prototipi. İçindeki örnek tarih, tahta ve istatistikler gerçek oyun verisi değildir.
 - `docs/reference/`: önceki projeden alınmış dokümanlar. İçlerindeki eski klasör ve dağıtım bilgilerini yeni proje sözleşmesi olarak kullanmadan önce doğrulayın.
 - [Başlangıç planı](docs/START.md).

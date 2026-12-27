@@ -1,6 +1,41 @@
 # Orbit başlangıç kelimeleri
 
-`orbit-curated-v1.tsv`, Orbit için elle seçilmiş 3–6 harfli Türkçe kelimelerin ilk kaynağıdır. GDD 10.3'ün tarif ettiği kaynak dosyası elde olmadığı için onun yerine geçiyormuş gibi gösterilmez. Bu liste dış bir sözlükten topluca kopyalanmadı ve TDK sitesine toplu istek yapılmadı.
+## GDD 10.3 ve 2–7 harfli geniş havuz
+
+`Orbit_GDD_v0.1` bölüm 10.3, Zemberek ana sözlüğünü, beş Zemberek dışlama
+dosyasını ve FrequencyWords sıklık listesini tarif eder. GDD'nin kendi üretim
+kuralı 3–6 harftir; Orbit için istenen yeni aday kapsamı **2–7 harf** olarak
+uygulanmıştır. Sabitlenmiş açık kaynak dosyaları `sources/zemberek/` ve
+`sources/frequencywords/` altındadır; kaynak kayıtları ve lisansları kendi
+`SOURCE.md` dosyalarındadır.
+
+`orbit-zemberek-2-7-candidates.tsv` tüm 2–7 harfli adayları içerir. Zemberek
+girdileri içinden isim, sıfat, zarf ve sözlük biçimindeki fiiller alındı;
+â/î/û sadeleştirildi, beş dışlama listesi ve mevcut açık dışlama dosyası
+uygulandı. Sonuç **12.327 adaydır**. Sıklık listesi bulunanlarda `rank` ve
+GDD eşiklerine göre `tier` yazıldı; 2.916 kelime ilk 30.000 sıradadır.
+Geri kalanlar da inceleme havuzundadır; sırf sıklık nedeniyle silinmedi.
+`gddRankEligible=yes` yalnız sıklık koşulunu gösterir, editör onayı değildir.
+GDD'nin ayrı editör engel listesi elde olmadığı için bu dosyadaki tüm yeni
+kelimeler `pending` başlar. Yalnız editörün `ok` yaptığı kelimeler üretime
+girer.
+
+```bash
+python3 scripts/orbit_build_zemberek_pool.py
+python3 scripts/orbit_import_words.py --source words/orbit-zemberek-2-7-candidates.tsv --insert-only
+python3 scripts/orbit_import_words.py --source words/orbit-zemberek-2-7-candidates.tsv --insert-only --apply
+```
+
+Son komut yalnızca yerel `orbit_bundle` MongoDB çalışırken yeni kayıt açar;
+mevcut kelimelerin editör kararlarına ve diğer alanlarına dokunmaz. 2–7
+harfli aday havuzu oluşturulmuştur; mevcut günlük ve Battle bölüm
+üreticilerinin 3–6/2–6 harfli tahta sınırları ayrıca güncellenmelidir.
+`orbit-zemberek-2-7-excluded.tsv`, dışlanan 3.326 eşleşmeyi hangi dosyanın
+etkilediğiyle gösterir. Kişi/yer adıyla aynı yazılan yaygın sözcükler de bu
+dosyada olabilir; editör ayrı değerlendirmelidir. `orbit-zemberek-2-7-report.json`
+tüm sayımları ve kaynak SHA-256 değerlerini tutar. Bu işlem TDK sitesini çağırmaz.
+
+`orbit-curated-v1.tsv`, GDD kaynakları bu projede bulunmadan önce elle seçilmiş 3–6 harfli Türkçe kelimelerin ilk kaynağıydı. Yeni 2–7 harfli havuzun yerine geçmez. Bu ilk liste dış bir sözlükten topluca kopyalanmadı ve TDK sitesine toplu istek yapılmadı.
 
 `tier` değerleri editörün ilk zorluk tahminidir: 1 daha kolay, 2 orta. Ölçülmüş sıklık sırası bulunmadığından `rank` bilerek boş bırakılır. Yazım, anlam ve hedef kitle uygunluğu panelde gözden geçirilmelidir. İçe aktarma yeni kelimeleri `pending` yapar; yalnızca `ok` olanlar üreticide kullanılır.
 
@@ -15,7 +50,7 @@ python3 scripts/orbit_import_words.py --source words/orbit-curated-v1.tsv --appl
 
 ## Zemberek ile aday genişletme
 
-`sources/zemberek/` altında sürümü ve SHA-256 değeri sabitlenmiş Apache 2.0 lisanslı ana sözlük bulunur. Aşağıdaki komut yalnızca 3–6 harfli, Türkçe alfabeye uyan isim/sıfat/zarf adaylarını çıkarır; mevcut kürasyon listesiyle karşılaştırır. Büyük listede 10.674 yeni aday, ilk A1 inceleme dosyasında 382 aday vardır. A1 etiketleri mevcut `orbit-a1-c1-draft.tsv` dosyasından **öneri** olarak gelir; otomatik onay değildir.
+İlk sürümün Zemberek komutu yalnızca 3–6 harfli, Türkçe alfabeye uyan isim/sıfat/zarf adaylarını çıkarır; mevcut kürasyon listesiyle karşılaştırır. O eski kapsamda 10.674 yeni aday, ilk A1 inceleme dosyasında 382 aday vardır. Yeni 2–7 harfli havuz yukarıdaki ayrı komutla üretilir. A1 etiketleri mevcut `orbit-a1-c1-draft.tsv` dosyasından **öneri** olarak gelir; otomatik onay değildir.
 
 ```bash
 python3 scripts/orbit_zemberek_candidates.py
@@ -25,15 +60,13 @@ python3 scripts/orbit_zemberek_candidates.py
 
 ### 10.674 adayın proje kaynaklarıyla incelemesi
 
-`scripts/orbit_review_candidates.py`, tüm adayları mevcut CEFR taslağı, açık dışlama/çelişki listeleri, paketlenmiş 100 Battle bulmacası ve mevcut ipuçlarıyla karşılaştırır. 395 kelimenin **her biri** Battle havuzunda zaten kullanılmıştır; ipucu ve çelişkisiz CEFR taslağı vardır. Bu kelimeler `orbit-reviewed-v2.tsv` içe aktarma kaynağına alınmıştır. `zemberek-review-decisions.tsv` her adayın kararını ve gerekçesini, `zemberek-review-report.json` toplamları içerir. 10.278 aday ek kanıt ve editör incelemesi için bekler; açık dışlama listesindeki 1 aday engellidir. Bu işlem sözlük eşleşmesini veya taslak CEFR değerini nihai editör onayı saymaz.
+`scripts/orbit_review_candidates.py`, eski 3–6 harfli adayları mevcut CEFR taslağı, açık dışlama/çelişki listeleri, paketlenmiş 100 Battle bulmacası ve mevcut ipuçlarıyla karşılaştırır. O seçkideki 395 kelimenin **her biri** Battle havuzunda zaten kullanılmıştır; ipucu ve çelişkisiz CEFR taslağı vardır. `zemberek-review-decisions.tsv` her adayın eski kararını ve gerekçesini, `zemberek-review-report.json` toplamları içerir. 10.278 aday ek kanıt ve editör incelemesi için bekler; açık dışlama listesindeki 1 aday engellidir. Bu eski seçim yeni GDD dışlama kaynaklarını kullanmaz: 395 kelimenin 128'i yeni dışlama listelerine takılır. `orbit-reviewed-v2.tsv` tarihsel inceleme kaydıdır; **güncel toplu içe aktarma için kullanılmamalıdır**. GDD dışlamalarıyla homonim olan sözcükler ayrı editör değerlendirmesi ister.
 
 ```bash
 python3 scripts/orbit_review_candidates.py
-python3 scripts/orbit_import_words.py --source words/orbit-reviewed-v2.tsv
-python3 scripts/orbit_import_words.py --source words/orbit-reviewed-v2.tsv --apply
 ```
 
-Son komut yerel `orbit_bundle` MongoDB çalışıyorsa seçilen kelimeleri `pending` durumunda ekler; mevcut kayıtların editör durumunu korur. İpuçları `battle-clues.json` dosyasında ve lisans notu `BATTLE_CLUES_LICENSE.md` içindedir. Yeni TDK anlamı veya ipucu alınmamıştır. Uygunluk ve CEFR seviyesi yönetici panelinde son kez kontrol edildikten sonra `ok` durumu verilir.
+İpuçları `battle-clues.json` dosyasında ve lisans notu `BATTLE_CLUES_LICENSE.md` içindedir. Yeni TDK anlamı veya ipucu alınmamıştır. Uygunluk ve CEFR seviyesi yönetici panelinde son kez kontrol edildikten sonra `ok` durumu verilir.
 
 ## TDK anlamları
 
