@@ -1,0 +1,258 @@
+{
+  "puzzleHash": "33fa570dbd5fbae0ebefecb8b9c04cc3cda1759a6f81607a1ea8b3b2557c41cc",
+  "shapeHash": "a00775a7bc0b60ed63d7d85d8fa4fb99042afbc62da0b6fb65f844294a23ef81",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 4,
+        "x": 4,
+        "y": 0
+      },
+      {
+        "id": 5,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 8,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 4,
+        "y": 2
+      },
+      {
+        "id": 12,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 13,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 16,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 3,
+        "y": 4
+      },
+      {
+        "id": 19,
+        "x": 4,
+        "y": 4
+      },
+      {
+        "id": 20,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 21,
+        "x": 3,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          5,
+          9
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          6,
+          12,
+          15,
+          20
+        ],
+        "id": 2
+      },
+      {
+        "dir": "H",
+        "cells": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "id": 3
+      },
+      {
+        "dir": "V",
+        "cells": [
+          7,
+          13,
+          16
+        ],
+        "id": 4
+      },
+      {
+        "dir": "V",
+        "cells": [
+          10,
+          14,
+          18,
+          21
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          17,
+          18,
+          19,
+          20
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "D",
+      "E",
+      "R",
+      "İ",
+      "N",
+      "O",
+      "Ç",
+      "K",
+      "A",
+      "M",
+      "E",
+      "R",
+      "A",
+      "İ",
+      "Ş",
+      "R",
+      "P",
+      "G",
+      "E",
+      "C",
+      "E",
+      "K"
+    ],
+    "start": [
+      "D",
+      "E",
+      "G",
+      "C",
+      "Ç",
+      "K",
+      "O",
+      "E",
+      "R",
+      "A",
+      "E",
+      "R",
+      "R",
+      "İ",
+      "K",
+      "M",
+      "N",
+      "A",
+      "E",
+      "Ş",
+      "P",
+      "İ"
+    ],
+    "par": 12,
+    "puzzleId": 67,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 17
+  },
+  "clues": [
+    "Dibi yüzeyinden veya ağzından uzak olan.",
+    "Şeker kamışından şeker yapılırken elde edilen öz suyun, melas ve artıkların mayalandırılarak kurutulmasıyla elde edilen alkollü sert içki.",
+    "Bir sonuca varmak, ortadaki engelleri kaldırmak için izlenilmesi gereken yöntem.",
+    "Görüntü kaydetmeye yarayan aygıt.",
+    "Belirli bir biçim.",
+    "Uzun kulaklı, yük taşımada kullanılan evcil hayvan.",
+    "Güneş battıktan sonra başlayan karanlık zaman."
+  ]
+}

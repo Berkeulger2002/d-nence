@@ -1,0 +1,274 @@
+{
+  "puzzleHash": "c0d0a40ae232798ff999d441056c56115daf7db3ca208b9f7ccf15af0875e928",
+  "shapeHash": "a3e472fdc05099b98597bc8081f1b6ddd0c3f72feb7084dcb592bd390b502218",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 4,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 4,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 8,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 16,
+        "x": 1,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 3,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 19,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 22,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 23,
+        "x": 4,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          3,
+          8,
+          11
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          1,
+          5,
+          9,
+          14,
+          17,
+          22
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          7,
+          10,
+          15,
+          18
+        ],
+        "id": 2
+      },
+      {
+        "dir": "H",
+        "cells": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "id": 4
+      },
+      {
+        "dir": "V",
+        "cells": [
+          12,
+          16,
+          20
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "G",
+      "İ",
+      "E",
+      "A",
+      "A",
+      "K",
+      "İ",
+      "S",
+      "Y",
+      "İ",
+      "A",
+      "E",
+      "K",
+      "İ",
+      "N",
+      "N",
+      "İ",
+      "D",
+      "S",
+      "E",
+      "N",
+      "Z",
+      "İ",
+      "M"
+    ],
+    "start": [
+      "Z",
+      "İ",
+      "Y",
+      "S",
+      "K",
+      "İ",
+      "K",
+      "İ",
+      "N",
+      "M",
+      "A",
+      "E",
+      "D",
+      "E",
+      "İ",
+      "G",
+      "N",
+      "İ",
+      "S",
+      "E",
+      "A",
+      "N",
+      "İ",
+      "A"
+    ],
+    "par": 13,
+    "puzzleId": 81,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 18
+  },
+  "clues": [
+    "Gerçekleştirmek için tasarlanan ve erişmek istenilen şey; niyet, istek.",
+    "Öğle ile akşam arasındaki zaman dilimi.",
+    "Bitkilerden türlü yollarla çıkarılan veya kimyasal yöntemlerle yapılan, kokulu ve uçucu sıvı.",
+    "Işık veya ses dalgalarının yansıtıcı bir yüzeye çarparak geri dönmesi, inikâs.",
+    "Tarlada yetiştirilen tahıl ürünü.",
+    "Öç almayı amaçlayan gizli düşmanlık.",
+    "Bir kimyasal tepkimeye sebep olan ve onu hızlandıran, eriyebilir organik madde."
+  ]
+}

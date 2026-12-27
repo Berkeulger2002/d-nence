@@ -1,0 +1,250 @@
+{
+  "puzzleHash": "ba39287249d9efcae39ac163eb90f37f9e7bfc16aa30d7e78897df21c87d545b",
+  "shapeHash": "a0f86862a3c0aaf4bd25f1df8758d77de37a241b6d107d7323e3be040e009895",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 2,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": 3,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 4,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 6,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 7,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 8,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 9,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 10,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 11,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 13,
+        "x": 1,
+        "y": 4
+      },
+      {
+        "id": 14,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 15,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 16,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 17,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 18,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 19,
+        "x": 4,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          3,
+          5,
+          8,
+          14,
+          17
+        ],
+        "id": 0
+      },
+      {
+        "dir": "H",
+        "cells": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          6,
+          11,
+          15,
+          20
+        ],
+        "id": 2
+      },
+      {
+        "dir": "V",
+        "cells": [
+          7,
+          12,
+          16
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "id": 4
+      },
+      {
+        "dir": "H",
+        "cells": [
+          12,
+          13,
+          14
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          17,
+          18,
+          19,
+          20
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "A",
+      "N",
+      "Ü",
+      "V",
+      "E",
+      "U",
+      "E",
+      "G",
+      "N",
+      "O",
+      "R",
+      "M",
+      "Ü",
+      "S",
+      "T",
+      "E",
+      "L",
+      "U",
+      "S",
+      "U",
+      "L"
+    ],
+    "start": [
+      "L",
+      "E",
+      "U",
+      "M",
+      "E",
+      "U",
+      "S",
+      "G",
+      "R",
+      "L",
+      "N",
+      "Ü",
+      "O",
+      "Ü",
+      "E",
+      "A",
+      "T",
+      "U",
+      "S",
+      "N",
+      "V"
+    ],
+    "par": 12,
+    "puzzleId": 33,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 17
+  },
+  "clues": [
+    "İnsanı avutan şey, oyalanacak şey; avunç; avunma.",
+    "Bir şeyin özü; çekirdek.",
+    "Gerçekleştirilmesi zamana bağlı istek.",
+    "Dikenli bir bitkinin güzel kokulu çiçeği.",
+    "Kural olarak benimsenmiş, yerleşmiş ilke veya kanuna uygun durum.",
+    "Vücudun, baş, kol ve bacak dışında kalan bölümü.",
+    "Bir amaca erişmek için izlenen düzenli yol, tutulan yol."
+  ]
+}

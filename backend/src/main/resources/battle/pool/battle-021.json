@@ -1,0 +1,275 @@
+{
+  "puzzleHash": "ef9d10b22996d0b09253456b667f5814b8465657f875a99eb7dfc6fdb13aedae",
+  "shapeHash": "e3dc5797be5ce1bc725e0b74cc6bcf555741aadcd254ba9267db2be1e7afaf16",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 4,
+        "x": 4,
+        "y": 0
+      },
+      {
+        "id": 5,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 6,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 8,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 4,
+        "y": 2
+      },
+      {
+        "id": 12,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 13,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 16,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 17,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 19,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 20,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 22,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 23,
+        "x": 3,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          6,
+          8,
+          13,
+          17,
+          20
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          5,
+          7,
+          12,
+          16,
+          19
+        ],
+        "id": 2
+      },
+      {
+        "dir": "H",
+        "cells": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "id": 3
+      },
+      {
+        "dir": "V",
+        "cells": [
+          9,
+          15,
+          18,
+          22
+        ],
+        "id": 4
+      },
+      {
+        "dir": "H",
+        "cells": [
+          13,
+          14,
+          15
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          20,
+          21,
+          22,
+          23
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "K",
+      "A",
+      "N",
+      "A",
+      "A",
+      "T",
+      "A",
+      "U",
+      "N",
+      "A",
+      "K",
+      "İ",
+      "T",
+      "S",
+      "O",
+      "N",
+      "A",
+      "E",
+      "N",
+      "R",
+      "R",
+      "E",
+      "E",
+      "L"
+    ],
+    "start": [
+      "N",
+      "A",
+      "A",
+      "A",
+      "N",
+      "K",
+      "E",
+      "A",
+      "L",
+      "İ",
+      "O",
+      "T",
+      "S",
+      "K",
+      "U",
+      "N",
+      "A",
+      "E",
+      "T",
+      "R",
+      "E",
+      "A",
+      "R",
+      "N"
+    ],
+    "par": 12,
+    "puzzleId": 21,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 17
+  },
+  "clues": [
+    "İnanç, düşünce.",
+    "Bir organ veya dokudaki hücrelerin düzensiz olarak bölünüp çoğalmasıyla beliren kötü urların yol açtığı hastalık.",
+    "Para miktarı.",
+    "Bir işi karşılıklı olarak kararlaştırıp üstlerine alan taraflardan her biri, sözleşme yapan.",
+    "Bir çocuğun kadın ebeveyni.",
+    "Memelilerde ana ile dölüt arasında kan alıp verme işini sağlayan organ.",
+    "Bir durum, bir nesne veya bir nitelik olarak var olan, varlığı inkâr edilemeyen, olgu durumunda olan."
+  ]
+}

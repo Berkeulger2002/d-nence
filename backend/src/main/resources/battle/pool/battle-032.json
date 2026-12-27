@@ -1,0 +1,250 @@
+{
+  "puzzleHash": "e20eb347c8145ec93666fbac5a54af08f41a0e202b482be1d104ae3830dc718e",
+  "shapeHash": "47b5109a8482bb2ac28c3f32dffd7d8b084a1972a22a3c1824ec7b6ebecd0bc1",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 2,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 3,
+        "x": 4,
+        "y": 1
+      },
+      {
+        "id": 4,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 6,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 7,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 8,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 9,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 10,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 11,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 14,
+        "x": 3,
+        "y": 4
+      },
+      {
+        "id": 15,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 16,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 17,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 18,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 19,
+        "x": 4,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          4,
+          7
+        ],
+        "id": 0
+      },
+      {
+        "dir": "H",
+        "cells": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          1,
+          6,
+          10
+        ],
+        "id": 2
+      },
+      {
+        "dir": "V",
+        "cells": [
+          5,
+          8,
+          13,
+          15
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "id": 4
+      },
+      {
+        "dir": "V",
+        "cells": [
+          11,
+          14,
+          18
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "P",
+      "D",
+      "E",
+      "V",
+      "E",
+      "A",
+      "Ü",
+      "K",
+      "T",
+      "Ü",
+      "Z",
+      "Ü",
+      "K",
+      "O",
+      "Y",
+      "M",
+      "A",
+      "V",
+      "E",
+      "R",
+      "A"
+    ],
+    "start": [
+      "K",
+      "Ü",
+      "A",
+      "E",
+      "E",
+      "R",
+      "A",
+      "V",
+      "T",
+      "Ü",
+      "V",
+      "Z",
+      "M",
+      "O",
+      "Y",
+      "P",
+      "Ü",
+      "E",
+      "D",
+      "A",
+      "K"
+    ],
+    "par": 11,
+    "puzzleId": 32,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 16
+  },
+  "clues": [
+    "Çizilmesi, kırılması, buruşması, kesilmesi veya çiğnenmesi güç olan.",
+    "Geviş getiren memelilerden, boynu uzun, sırtında bir veya iki hörgücü olan, yük taşımakta kullanılan hayvan; Camelus.",
+    "Üzerinde çizgi vb. olmayan.",
+    "Birkaç türü birleştiğinde çeşitli kimyasal birleşikleri yani molekülleri, bir tek türü ise bir kimyasal ögeyi oluşturan parçacık.",
+    "Herhangi bir kurumun veya kuruluşun tutacağı yolu ve uygulayacağı hükümleri sırasıyla gösteren maddelerin hepsi.",
+    "Herhangi bir topluluğu oluşturan bireylerden her biri.",
+    "Konuşanın temel olarak aldığı bir şeyden daha uzak olan yer veya şey."
+  ]
+}

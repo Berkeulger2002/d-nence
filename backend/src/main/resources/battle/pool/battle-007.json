@@ -1,0 +1,283 @@
+{
+  "puzzleHash": "49f63819fe2596a58b076922bc0e9a078784f9dc29fde1ec592a86323dd0fd7d",
+  "shapeHash": "4d49741ef67f8899c70fa7af364b1f0375bc89cc659771ca7db461f9aa4e78cb",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 4,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 4,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 4,
+        "y": 1
+      },
+      {
+        "id": 8,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 9,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 4,
+        "y": 2
+      },
+      {
+        "id": 12,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 16,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 17,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 19,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 20,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 22,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 23,
+        "x": 4,
+        "y": 5
+      },
+      {
+        "id": 24,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          3,
+          9,
+          12,
+          17
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          1,
+          5,
+          10,
+          13,
+          18,
+          21
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          7,
+          11,
+          15
+        ],
+        "id": 2
+      },
+      {
+        "dir": "H",
+        "cells": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          13,
+          14,
+          15,
+          16
+        ],
+        "id": 4
+      },
+      {
+        "dir": "V",
+        "cells": [
+          16,
+          19,
+          24
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "S",
+      "T",
+      "S",
+      "Ö",
+      "D",
+      "E",
+      "N",
+      "E",
+      "K",
+      "Z",
+      "V",
+      "M",
+      "E",
+      "A",
+      "Y",
+      "A",
+      "R",
+      "L",
+      "Z",
+      "A",
+      "Y",
+      "U",
+      "L",
+      "A",
+      "F"
+    ],
+    "start": [
+      "A",
+      "Z",
+      "M",
+      "E",
+      "E",
+      "L",
+      "N",
+      "E",
+      "Y",
+      "R",
+      "V",
+      "T",
+      "Z",
+      "U",
+      "K",
+      "A",
+      "D",
+      "Ö",
+      "S",
+      "A",
+      "Y",
+      "S",
+      "F",
+      "L",
+      "A"
+    ],
+    "par": 13,
+    "puzzleId": 7,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 18
+  },
+  "clues": [
+    "Sözle ilgili, söze dayanan.",
+    "Yalınlık.",
+    "Yeryüzü üzerine mavi bir kubbe gibi kapanan boşluk.",
+    "Bir iş için ayrılan belli para.",
+    "Bir aygıtın gereken işi yapabilmesi durumu.",
+    "Üstüne öteberi koymak için duvara veya bir dolabın içine birbirine paralel olarak tutturulmuş, genellikle geniş, uzun tahta veya metal levha.",
+    "Buğdaygillerden, en çok hayvan yemi olarak yetiştirilen otsu bitki."
+  ]
+}

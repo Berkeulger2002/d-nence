@@ -1,0 +1,268 @@
+{
+  "puzzleHash": "32a9e43b94d661d6a83c1dbb8d44cecd3cb7986ad252832d02b3630a7936d828",
+  "shapeHash": "aa293e1ed8d58b1497e7b62d9ab2ca71d024316a5a7d356534206d570df85956",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 4,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 8,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 4,
+        "y": 2
+      },
+      {
+        "id": 12,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 13,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 16,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 1,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 19,
+        "x": 3,
+        "y": 4
+      },
+      {
+        "id": 20,
+        "x": 4,
+        "y": 4
+      },
+      {
+        "id": 21,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 22,
+        "x": 3,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          4,
+          8
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          5,
+          10,
+          14,
+          19,
+          22
+        ],
+        "id": 2
+      },
+      {
+        "dir": "V",
+        "cells": [
+          3,
+          6,
+          12,
+          15,
+          21
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "id": 4
+      },
+      {
+        "dir": "V",
+        "cells": [
+          7,
+          13,
+          16
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "S",
+      "Ö",
+      "N",
+      "E",
+      "U",
+      "E",
+      "S",
+      "P",
+      "R",
+      "O",
+      "T",
+      "O",
+      "N",
+      "A",
+      "İ",
+      "E",
+      "S",
+      "A",
+      "N",
+      "C",
+      "A",
+      "K",
+      "E"
+    ],
+    "start": [
+      "O",
+      "Ö",
+      "E",
+      "S",
+      "S",
+      "C",
+      "N",
+      "P",
+      "E",
+      "O",
+      "T",
+      "N",
+      "A",
+      "R",
+      "S",
+      "U",
+      "N",
+      "E",
+      "İ",
+      "E",
+      "A",
+      "K",
+      "A"
+    ],
+    "par": 12,
+    "puzzleId": 56,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 17
+  },
+  "clues": [
+    "Ateş veya ışık yanma özelliğini yitirsin.",
+    "Bütün olayları önceden ve değişmeyecek biçimde düzenlediğine inanılan doğaüstü güç.",
+    "Bir işin ya da durumun sonucu.",
+    "Bir dış gücün etkisi altında uzama, kısalma, eğrilme vb. biçim değişikliklerine uğradıktan sonra, etkinin kalkmasıyla eski biçimini alabilme özelliğinde olan.",
+    "Atom çekirdeğinde her biri +1 pozitif elektrik yükü taşıyan tanecik.",
+    "Su içinde ve nemli havada metallerin, özellikle demirin yüzeyinde oksitlenme sonucunda oluşan madde.",
+    "Bir milletin, belli bir topluluğun veya bir kuruluşun simgesi olarak kullanılan, renk ve biçimle özelleştirilmiş, genellikle dik dörtgen biçiminde kumaş."
+  ]
+}

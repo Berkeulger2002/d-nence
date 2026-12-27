@@ -1,0 +1,267 @@
+{
+  "puzzleHash": "4d66539e4b79a848cfd8f5b44d62b91c6c08e2dfcc781b0857008f23cf50ac43",
+  "shapeHash": "f7176a7c2797f4fc1867402fe2dd9a8164be95f68a6503fa1ec5ef9ac5e67170",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 4,
+        "y": 0
+      },
+      {
+        "id": 4,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 5,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 8,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 16,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 17,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 19,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 20,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 22,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          5,
+          8,
+          12
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          6,
+          9,
+          14
+        ],
+        "id": 2
+      },
+      {
+        "dir": "V",
+        "cells": [
+          4,
+          7,
+          10,
+          16,
+          19,
+          22
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "id": 4
+      },
+      {
+        "dir": "V",
+        "cells": [
+          11,
+          17,
+          20
+        ],
+        "id": 5
+      },
+      {
+        "dir": "V",
+        "cells": [
+          13,
+          18,
+          21
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "S",
+      "E",
+      "B",
+      "Z",
+      "E",
+      "E",
+      "O",
+      "F",
+      "M",
+      "Y",
+      "S",
+      "T",
+      "A",
+      "B",
+      "A",
+      "K",
+      "A",
+      "U",
+      "A",
+      "N",
+      "T",
+      "Z",
+      "E"
+    ],
+    "start": [
+      "O",
+      "T",
+      "F",
+      "S",
+      "A",
+      "A",
+      "E",
+      "E",
+      "M",
+      "E",
+      "S",
+      "T",
+      "Z",
+      "A",
+      "A",
+      "K",
+      "U",
+      "B",
+      "Z",
+      "B",
+      "N",
+      "Y",
+      "E"
+    ],
+    "par": 13,
+    "puzzleId": 47,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 18
+  },
+  "clues": [
+    "Genellikle pişirilerek yenen bitkiler veya bunların taneleri.",
+    "Yeryüzü üzerine mavi bir kubbe gibi kapanan boşluk.",
+    "Bir yüzeye renk vermek için sürülen madde.",
+    "Gerçeğe dayanmayan, asılsız söz, hikâye vb.",
+    "Bir olayda birbiri ardınca görülen, bir işte birbiri ardınca beliren, gelişen değişik durumların her biri, faz.",
+    "Adıyaman iline bağlı ilçelerden biri.",
+    "Bir şeyin temelini oluşturan."
+  ]
+}

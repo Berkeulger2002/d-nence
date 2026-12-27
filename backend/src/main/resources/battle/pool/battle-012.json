@@ -1,0 +1,258 @@
+{
+  "puzzleHash": "99cfeb77676f31f13e46526d2ac587693d282d2aa4ca8117f2968ab1c5e90912",
+  "shapeHash": "882a7565aaeb3c590c95018b72af3861bdb7cfc9f3814492e8b08d2e63976c6c",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 4,
+        "y": 0
+      },
+      {
+        "id": 4,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 5,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 4,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 8,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 4,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 16,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 4,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 19,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 3,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          3,
+          6,
+          10,
+          14,
+          17
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          5,
+          7,
+          11,
+          15,
+          18
+        ],
+        "id": 2
+      },
+      {
+        "dir": "H",
+        "cells": [
+          8,
+          9,
+          10
+        ],
+        "id": 3
+      },
+      {
+        "dir": "V",
+        "cells": [
+          8,
+          13,
+          16,
+          20
+        ],
+        "id": 4
+      },
+      {
+        "dir": "H",
+        "cells": [
+          11,
+          12,
+          13
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          18,
+          19,
+          20,
+          21
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "G",
+      "Ü",
+      "C",
+      "E",
+      "N",
+      "İ",
+      "B",
+      "D",
+      "Ö",
+      "Ğ",
+      "E",
+      "D",
+      "A",
+      "Ğ",
+      "D",
+      "İ",
+      "L",
+      "İ",
+      "A",
+      "L",
+      "E",
+      "M"
+    ],
+    "start": [
+      "D",
+      "Ü",
+      "L",
+      "İ",
+      "İ",
+      "İ",
+      "B",
+      "G",
+      "C",
+      "N",
+      "E",
+      "A",
+      "L",
+      "Ğ",
+      "Ö",
+      "M",
+      "E",
+      "Ğ",
+      "D",
+      "A",
+      "E",
+      "D"
+    ],
+    "par": 11,
+    "puzzleId": 12,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 16
+  },
+  "clues": [
+    "Bir söz veya davranış karşısında kırgınlık duy.",
+    "Sonu olmayan, hep kalacak olan, ölümsüz.",
+    "Bir konuda direnme.",
+    "Bir bütünü oluşturan parçalardan her biri.",
+    "Günün sabahla akşam arasındaki orta zamanı.",
+    "Çevresine göre çok yüksek yer şekli.",
+    "Yeryüzü ve gökyüzündeki varlıkların bütünü; evren."
+  ]
+}

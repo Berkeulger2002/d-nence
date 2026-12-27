@@ -1,0 +1,12 @@
+services:
+  orbit-bundle-mongo-rs:
+    image: mongo:7.0
+    container_name: orbit-bundle-mongo-rs
+    command: ["mongod", "--replSet", "rsOrbitBundle", "--bind_ip_all"]
+    ports:
+      - "127.0.0.1:27020:27017"
+    volumes:
+      - orbit_bundle_mongo_rs_data:/data/db
+
+volumes:
+  orbit_bundle_mongo_rs_data:

@@ -1,0 +1,251 @@
+{
+  "puzzleHash": "a3252dd1cace2792e1360549a07dfa4dd713d001603ffbe46663e9c0955b19f6",
+  "shapeHash": "a9af7ecec2063215ea8fbd5e7a1578670520cbcb51f20e983db6346fa9211216",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 2,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": 3,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 4,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 7,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 8,
+        "x": 4,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 11,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 1,
+        "y": 4
+      },
+      {
+        "id": 15,
+        "x": 3,
+        "y": 4
+      },
+      {
+        "id": 16,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 18,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 19,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          5,
+          9,
+          13,
+          16,
+          20
+        ],
+        "id": 0
+      },
+      {
+        "dir": "H",
+        "cells": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          6,
+          10,
+          14,
+          17
+        ],
+        "id": 2
+      },
+      {
+        "dir": "V",
+        "cells": [
+          4,
+          7,
+          12,
+          15,
+          19
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          7,
+          8,
+          9
+        ],
+        "id": 4
+      },
+      {
+        "dir": "H",
+        "cells": [
+          10,
+          11,
+          12
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          17,
+          18,
+          19
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "T",
+      "U",
+      "Ç",
+      "U",
+      "Ş",
+      "E",
+      "E",
+      "E",
+      "G",
+      "O",
+      "L",
+      "O",
+      "R",
+      "R",
+      "İ",
+      "E",
+      "E",
+      "Ş",
+      "E",
+      "F",
+      "M"
+    ],
+    "start": [
+      "R",
+      "E",
+      "Ç",
+      "Ş",
+      "İ",
+      "L",
+      "E",
+      "E",
+      "O",
+      "M",
+      "F",
+      "O",
+      "E",
+      "E",
+      "U",
+      "R",
+      "E",
+      "U",
+      "G",
+      "Ş",
+      "T"
+    ],
+    "par": 12,
+    "puzzleId": 42,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 17
+  },
+  "clues": [
+    "Kanıtlanabilen bilimsel önerme.",
+    "Uçma işi veya biçimi.",
+    "Bir görüş veya durumla uyuşmazlık göster.",
+    "Başkalarının gösterdiği saygının dayandığı kişisel değer.",
+    "Bir kimsenin kişiliğini oluşturan temel öge.",
+    "Bir tür taze, yumuşak ve tuzsuz beyaz peynir.",
+    "Yetki ve sorumluluğu olan, yöneten kimse."
+  ]
+}

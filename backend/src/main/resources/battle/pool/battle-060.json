@@ -1,0 +1,266 @@
+{
+  "puzzleHash": "60321377e01a2a58ac6948817572bee8c60240f63f2db3d7055bee3df7bafc6c",
+  "shapeHash": "fdb6ae13b29176390e5ec509b5468130a62c9ab08bbd6ee6b5324d34a059543b",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 4,
+        "x": 4,
+        "y": 0
+      },
+      {
+        "id": 5,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 8,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 12,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 13,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 16,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 3,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 19,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 4,
+        "y": 5
+      },
+      {
+        "id": 22,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          5,
+          8,
+          13,
+          16,
+          19
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          6,
+          10
+        ],
+        "id": 2
+      },
+      {
+        "dir": "V",
+        "cells": [
+          7,
+          12,
+          15,
+          18,
+          22
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "id": 4
+      },
+      {
+        "dir": "V",
+        "cells": [
+          11,
+          14,
+          17,
+          20
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          20,
+          21,
+          22
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "T",
+      "E",
+      "S",
+      "İ",
+      "S",
+      "E",
+      "A",
+      "G",
+      "Z",
+      "E",
+      "V",
+      "K",
+      "E",
+      "G",
+      "U",
+      "Ç",
+      "A",
+      "R",
+      "İ",
+      "H",
+      "T",
+      "A",
+      "Ş"
+    ],
+    "start": [
+      "S",
+      "R",
+      "H",
+      "Ş",
+      "S",
+      "U",
+      "T",
+      "G",
+      "E",
+      "E",
+      "Ç",
+      "K",
+      "İ",
+      "G",
+      "E",
+      "A",
+      "V",
+      "İ",
+      "T",
+      "A",
+      "E",
+      "A",
+      "Z"
+    ],
+    "par": 12,
+    "puzzleId": 60,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 17
+  },
+  "clues": [
+    "Topluma hizmet amaç ve göreviyle kurulan her şey.",
+    "Gemi yapılan yer.",
+    "Uzun deneme ve gözlemlere dayanılarak söylenmiş ve halka mal olmuş, öğüt verici nitelikte söz : Ayağını yorganına göre uzat. Atsan atılmaz, satsan satılmaz vb.",
+    "Herhangi bir durumdaki değişme.",
+    "Hoşa giden veya çekici bir şeyin elde edilmesinden, düşünülmesinden doğan hoş duygu.",
+    "Köpekgillerden, Avrupa, Asya ve Kuzey Amerika'da yaşayan, postu gri sarı renkli, yırtıcı, etçil memeli hayvan.",
+    "Kimyasal veya fiziksel durumu değişiklikler gösteren, rengini içindeki maden, tuz ve oksitlerden alan sert ve katı madde."
+  ]
+}

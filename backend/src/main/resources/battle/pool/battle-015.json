@@ -1,0 +1,266 @@
+{
+  "puzzleHash": "87bf127aed3e886aae978df8d691fd20ca8ddb62d8b36957cef1b07c535e3caa",
+  "shapeHash": "6d3321f86c5c4c32d433eaad37fc4d0a14f47f81eaa15590a0979b125a1c678e",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 4,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 4,
+        "y": 1
+      },
+      {
+        "id": 8,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 9,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 12,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 16,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 17,
+        "x": 1,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 19,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 22,
+        "x": 3,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          3,
+          9
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          1,
+          6,
+          10,
+          14
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          8,
+          11,
+          16,
+          18
+        ],
+        "id": 2
+      },
+      {
+        "dir": "H",
+        "cells": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "id": 4
+      },
+      {
+        "dir": "V",
+        "cells": [
+          12,
+          17,
+          20
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          19,
+          20,
+          21,
+          22
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "Ç",
+      "A",
+      "A",
+      "İ",
+      "T",
+      "İ",
+      "R",
+      "A",
+      "Z",
+      "P",
+      "P",
+      "M",
+      "A",
+      "Ş",
+      "A",
+      "M",
+      "A",
+      "H",
+      "N",
+      "Ş",
+      "U",
+      "U",
+      "R"
+    ],
+    "start": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "R",
+      "Ş",
+      "T",
+      "H",
+      "İ",
+      "P",
+      "Z",
+      "U",
+      "Ş",
+      "İ",
+      "R",
+      "M",
+      "A",
+      "M",
+      "A",
+      "P",
+      "N",
+      "U",
+      "Ç"
+    ],
+    "par": 12,
+    "puzzleId": 15,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 17
+  },
+  "clues": [
+    "Elektronik devreleri taşıyan küçük yarı iletken parça.",
+    "Hayvan yemi olarak da kullanılan tahıl.",
+    "Kerestelik tomruk.",
+    "Bir düşünce veya kararı benimsemeyerek karşı çıkma.",
+    "Varılması istenen bir amaca doğru geçilmesi gerekli dönemlerden her biri, evre, basamak, merhale.",
+    "Güzel, ince, zarif kadın.",
+    "Algı ve bilgilerin zihinde duru ve aydınlık olarak izlenme süreci."
+  ]
+}

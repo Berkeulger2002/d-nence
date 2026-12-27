@@ -1,0 +1,284 @@
+{
+  "puzzleHash": "9dccd3064ae1c95de779a9e20a58b2fca5a4741d0adc1c1381e4761b7011eb7f",
+  "shapeHash": "59130b53192b42323260af159ceb81f59a8215d01ef3199230b47616ee5f7cbb",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 4,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 4,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 8,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 16,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 17,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 19,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 22,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 23,
+        "x": 4,
+        "y": 5
+      },
+      {
+        "id": 24,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          6,
+          9,
+          13,
+          17,
+          21
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          3,
+          7,
+          10,
+          16,
+          18,
+          24
+        ],
+        "id": 2
+      },
+      {
+        "dir": "H",
+        "cells": [
+          4,
+          5,
+          6
+        ],
+        "id": 3
+      },
+      {
+        "dir": "V",
+        "cells": [
+          4,
+          8,
+          11
+        ],
+        "id": 4
+      },
+      {
+        "dir": "H",
+        "cells": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "İ",
+      "L",
+      "A",
+      "H",
+      "G",
+      "E",
+      "N",
+      "E",
+      "E",
+      "A",
+      "Y",
+      "Ç",
+      "E",
+      "Y",
+      "R",
+      "E",
+      "K",
+      "E",
+      "E",
+      "F",
+      "U",
+      "T",
+      "B",
+      "O",
+      "L"
+    ],
+    "start": [
+      "F",
+      "L",
+      "H",
+      "B",
+      "E",
+      "Ç",
+      "L",
+      "E",
+      "E",
+      "U",
+      "E",
+      "Y",
+      "K",
+      "R",
+      "E",
+      "E",
+      "N",
+      "Y",
+      "A",
+      "İ",
+      "G",
+      "T",
+      "A",
+      "O",
+      "E"
+    ],
+    "par": 13,
+    "puzzleId": 94,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 18
+  },
+  "clues": [
+    "Kendisine tapılacak varlık.",
+    "Karşılık beklenilmeden yapılan yardım.",
+    "Taş, tunç, bakır, kil, alçı vb. maddelerden yontularak, kalıba dökülerek veya yoğrulup pişirilerek biçimlendirilen eser.",
+    "Eni çok olan, enli.",
+    "Belirli zamandan sonra olan.",
+    "Dörtte bir.",
+    "Topu, kafa veya ayak vuruşları ile karşı kaleye sokma kuralına dayanan ve on birer kişilik iki takım arasında oynanan top oyunu."
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "puzzleHash": "dc181be1afc6779aceead378688dbd6c0eae2682ad0746d84cb1886bb832da05",
+  "shapeHash": "9b0204aa4b190ecd85ab7927c26f865cde239de1c123335e0fef5fdecc013143",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 4,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 4,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 8,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 4,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 16,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 19,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 4,
+        "y": 5
+      },
+      {
+        "id": 22,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          3,
+          8,
+          11,
+          16
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          4,
+          9,
+          13,
+          17,
+          19
+        ],
+        "id": 2
+      },
+      {
+        "dir": "H",
+        "cells": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "id": 3
+      },
+      {
+        "dir": "V",
+        "cells": [
+          6,
+          10,
+          15
+        ],
+        "id": 4
+      },
+      {
+        "dir": "H",
+        "cells": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "B",
+      "A",
+      "P",
+      "E",
+      "A",
+      "L",
+      "G",
+      "I",
+      "Y",
+      "H",
+      "Ü",
+      "İ",
+      "N",
+      "A",
+      "N",
+      "Ç",
+      "T",
+      "L",
+      "B",
+      "I",
+      "Ç",
+      "A",
+      "K"
+    ],
+    "start": [
+      "N",
+      "A",
+      "Ç",
+      "Y",
+      "A",
+      "L",
+      "T",
+      "G",
+      "Ç",
+      "A",
+      "E",
+      "İ",
+      "K",
+      "B",
+      "N",
+      "Ü",
+      "B",
+      "P",
+      "A",
+      "I",
+      "L",
+      "I",
+      "H"
+    ],
+    "par": 13,
+    "puzzleId": 76,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 18
+  },
+  "clues": [
+    "Arap dil bilgisinde mastar çeşitlerinden her biri.",
+    "Anlam bakımından birbirine bağlı iki dizeden oluşmuş şiir parçası.",
+    "Fiyatı yüksek olan.",
+    "Duyularla edinilen bilgilerin zihinde yorumlanması.",
+    "Bir işi yapabilme kuvveti.",
+    "Bir düşünceye gönülden bağlı bulunma.",
+    "Bir sap ve çelik bölümden oluşan kesici araç."
+  ]
+}

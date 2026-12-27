@@ -1,0 +1,267 @@
+{
+  "puzzleHash": "732f9b8beb998f032624867c03e12d667e15dd26d71841b46abd81bb35c81be8",
+  "shapeHash": "58f7ec18c38483cc1bbae6a4f6fb6a51603fd9a1e90efe021c6df19283a437f2",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 4,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 8,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 11,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 15,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 16,
+        "x": 3,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 4,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 19,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 22,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          4,
+          7,
+          10,
+          14,
+          19
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          5,
+          8,
+          12,
+          15,
+          21
+        ],
+        "id": 2
+      },
+      {
+        "dir": "V",
+        "cells": [
+          3,
+          6,
+          9,
+          13,
+          18,
+          22
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          10,
+          11,
+          12
+        ],
+        "id": 4
+      },
+      {
+        "dir": "H",
+        "cells": [
+          15,
+          16,
+          17,
+          18
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          19,
+          20,
+          21
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "P",
+      "İ",
+      "N",
+      "M",
+      "A",
+      "E",
+      "A",
+      "R",
+      "F",
+      "V",
+      "L",
+      "O",
+      "R",
+      "E",
+      "A",
+      "E",
+      "S",
+      "E",
+      "R",
+      "K",
+      "O",
+      "T",
+      "A"
+    ],
+    "start": [
+      "P",
+      "A",
+      "V",
+      "A",
+      "O",
+      "A",
+      "A",
+      "R",
+      "T",
+      "E",
+      "K",
+      "R",
+      "R",
+      "S",
+      "E",
+      "E",
+      "M",
+      "E",
+      "N",
+      "İ",
+      "L",
+      "F",
+      "O"
+    ],
+    "par": 13,
+    "puzzleId": 8,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 18
+  },
+  "clues": [
+    "Elektronik bağlantıda kullanılan küçük metal uç.",
+    "Parlayan; ışıldayan.",
+    "Bir şeyi tiksindirici bulma.",
+    "Konuşanın temel olarak aldığı bir şeyden daha uzak olan yer veya şey.",
+    "Bir tür taze, yumuşak ve tuzsuz beyaz peynir.",
+    "Bir kişi ya da şeyin geride bıraktığı iz, işaret.",
+    "Giysi yapılan bir tür mavi, kaba pamuklu kumaş."
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "puzzleHash": "6e99dae9c2a338bcf876bb9fd8f2232fb4a9f711d54f056464e79d6b83f38f86",
+  "shapeHash": "6fa296ec2a91fe71d8a51625f444ebff498a3749ba624a6c8131ca4d27563672",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 4,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 4,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 4,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 7,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 8,
+        "x": 4,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 11,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 14,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 15,
+        "x": 3,
+        "y": 4
+      },
+      {
+        "id": 16,
+        "x": 4,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 19,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 2,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          4,
+          6,
+          11,
+          14,
+          20
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          5,
+          8,
+          12,
+          16
+        ],
+        "id": 2
+      },
+      {
+        "dir": "H",
+        "cells": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "id": 3
+      },
+      {
+        "dir": "V",
+        "cells": [
+          10,
+          13,
+          18
+        ],
+        "id": 4
+      },
+      {
+        "dir": "H",
+        "cells": [
+          14,
+          15,
+          16,
+          17
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          18,
+          19,
+          20
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "G",
+      "R",
+      "İ",
+      "P",
+      "Ü",
+      "H",
+      "L",
+      "O",
+      "B",
+      "İ",
+      "N",
+      "L",
+      "A",
+      "A",
+      "A",
+      "S",
+      "R",
+      "İ",
+      "S",
+      "E",
+      "Ç"
+    ],
+    "start": [
+      "İ",
+      "H",
+      "N",
+      "R",
+      "P",
+      "S",
+      "L",
+      "E",
+      "B",
+      "G",
+      "A",
+      "S",
+      "O",
+      "A",
+      "A",
+      "İ",
+      "İ",
+      "R",
+      "L",
+      "Ü",
+      "Ç"
+    ],
+    "par": 12,
+    "puzzleId": 39,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 17
+  },
+  "clues": [
+    "Yorgunluk, kırıklık, kas ağrıları, ateş vb. belirtileri olan, bulaşıcı, salgın hastalık.",
+    "Nişastadan yapılan, çok ince kuru yufka.",
+    "Bildirme; bildirim; haber verme.",
+    "Bir yapının kapısından içeri girildiğinde görülen ilk boşluk, içeri geçilen yer.",
+    "Doğruluğu sınanmadan benimsenen, bir öğretinin veya ideolojinin temeli yapılan sav.",
+    "Aynı çağda yaşayan.",
+    "Birden çok olasılık arasından birini tercih et."
+  ]
+}

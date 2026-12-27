@@ -1,0 +1,275 @@
+{
+  "puzzleHash": "d9cfbb4b2d75986fa08852772ec6266c5e6f6c89474afc30fcafb810387f058c",
+  "shapeHash": "9c6274f5d59b681736c75e608758235912c94da3fae5c1c7388b92773bc4edc7",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 4,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 5,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 8,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 12,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 13,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 16,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 1,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 19,
+        "x": 3,
+        "y": 4
+      },
+      {
+        "id": 20,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 21,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 22,
+        "x": 4,
+        "y": 5
+      },
+      {
+        "id": 23,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          5,
+          8,
+          13,
+          16
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          3,
+          6,
+          11,
+          14,
+          19,
+          21
+        ],
+        "id": 2
+      },
+      {
+        "dir": "V",
+        "cells": [
+          4,
+          7,
+          12,
+          15,
+          20,
+          23
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "id": 4
+      },
+      {
+        "dir": "H",
+        "cells": [
+          16,
+          17,
+          18,
+          19
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          21,
+          22,
+          23
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "B",
+      "L",
+      "Ö",
+      "F",
+      "A",
+      "E",
+      "I",
+      "R",
+      "Ş",
+      "İ",
+      "İ",
+      "R",
+      "A",
+      "İ",
+      "S",
+      "Y",
+      "K",
+      "A",
+      "B",
+      "A",
+      "I",
+      "T",
+      "U",
+      "Ş"
+    ],
+    "start": [
+      "E",
+      "Y",
+      "S",
+      "T",
+      "A",
+      "A",
+      "İ",
+      "R",
+      "A",
+      "Ş",
+      "İ",
+      "B",
+      "U",
+      "İ",
+      "I",
+      "A",
+      "F",
+      "I",
+      "B",
+      "L",
+      "Ö",
+      "R",
+      "K",
+      "Ş"
+    ],
+    "par": 14,
+    "puzzleId": 91,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 19
+  },
+  "clues": [
+    "İskambil oyunlarında elindeki kâğıtları olduğundan başka gösterme davranışı.",
+    "Bebekleri yatırmaya ve sallayarak uyutmaya yarayan, tahta veya demirden yapılmış sallanır bir çeşit küçük karyola.",
+    "Yararlanılan uygun şart veya durum.",
+    "Arama işi veya biçimi.",
+    "Zengin sembollerle, ritimli sözlerle, seslerin uyumlu kullanımıyla ortaya çıkan edebî anlatım biçimi.",
+    "Özensiz, gelişigüzel yapılmış, zevksiz.",
+    "Piyano, org vb. müzik aletleriyle daktilo, hesap makinesi, bilgisayar ve telefon gibi makinelerde parmak vurulan yerlerin adı."
+  ]
+}

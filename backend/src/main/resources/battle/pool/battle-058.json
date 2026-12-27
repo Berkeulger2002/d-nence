@@ -1,0 +1,259 @@
+{
+  "puzzleHash": "cf76daac9a3a8865a79874db0058837e5690f91cd0e03d2e889926e83d7a83b8",
+  "shapeHash": "8279da4bbe33feaad1e5752b3f5cf7d011fe294c4edd7db65613804b7d7b1a85",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 4,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": 4,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 8,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 11,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 1,
+        "y": 4
+      },
+      {
+        "id": 16,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 18,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 19,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 4,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          5,
+          8,
+          12
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          6,
+          9,
+          14,
+          16
+        ],
+        "id": 2
+      },
+      {
+        "dir": "H",
+        "cells": [
+          3,
+          4,
+          5
+        ],
+        "id": 3
+      },
+      {
+        "dir": "V",
+        "cells": [
+          3,
+          7,
+          10,
+          15,
+          18
+        ],
+        "id": 4
+      },
+      {
+        "dir": "H",
+        "cells": [
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "E",
+      "R",
+      "K",
+      "D",
+      "İ",
+      "Ş",
+      "U",
+      "U",
+      "Y",
+      "R",
+      "D",
+      "R",
+      "A",
+      "M",
+      "A",
+      "A",
+      "L",
+      "A",
+      "K",
+      "T",
+      "Ö",
+      "R"
+    ],
+    "start": [
+      "A",
+      "D",
+      "D",
+      "Y",
+      "Ş",
+      "L",
+      "U",
+      "U",
+      "A",
+      "R",
+      "İ",
+      "A",
+      "T",
+      "M",
+      "R",
+      "K",
+      "R",
+      "Ö",
+      "K",
+      "E",
+      "A",
+      "R"
+    ],
+    "par": 11,
+    "puzzleId": 58,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 16
+  },
+  "clues": [
+    "Bir işi yapabilme gücü, kudret, iktidar.",
+    "Türlü amaçlarla kullanılan, insan yapısı, taşınabilir cansız nesnelerin bütünü.",
+    "Bir sanata, bir bilime, bir düşünce ve davranış sistemine temel olan, yön veren ilke.",
+    "Ağızda yiyecekleri parçalamaya yarayan sert yapı.",
+    "Yüzde, avurtlarla iki çene arasında, ses çıkarmaya, soluk alıp vermeye ve besinleri içine almaya yarayan boşluk.",
+    "Sahnede canlandırılmak üzere yazılmış ciddi oyun.",
+    "Erkek oyuncu."
+  ]
+}

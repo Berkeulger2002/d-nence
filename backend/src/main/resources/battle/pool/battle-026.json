@@ -1,0 +1,258 @@
+{
+  "puzzleHash": "00d66835cd8dec562f0f81a30b52ac84ab922271a3177f5b33687415f8635aa0",
+  "shapeHash": "8679c9b7fa6d90dbf2058995fba5e19c25f79b771f1f45fa46199e1f04aa21d9",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 4,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 4,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 8,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 16,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 18,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 19,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 4,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          3,
+          8,
+          11
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          4,
+          9,
+          13
+        ],
+        "id": 2
+      },
+      {
+        "dir": "H",
+        "cells": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "id": 3
+      },
+      {
+        "dir": "V",
+        "cells": [
+          7,
+          10,
+          15,
+          16,
+          21
+        ],
+        "id": 4
+      },
+      {
+        "dir": "H",
+        "cells": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "Ç",
+      "Ö",
+      "L",
+      "A",
+      "O",
+      "Z",
+      "O",
+      "N",
+      "R",
+      "B",
+      "E",
+      "E",
+      "Ğ",
+      "İ",
+      "K",
+      "Z",
+      "İ",
+      "S",
+      "A",
+      "R",
+      "İ",
+      "H"
+    ],
+    "start": [
+      "Z",
+      "O",
+      "L",
+      "E",
+      "B",
+      "Ç",
+      "Ğ",
+      "O",
+      "İ",
+      "N",
+      "E",
+      "İ",
+      "R",
+      "H",
+      "K",
+      "Z",
+      "Ö",
+      "İ",
+      "A",
+      "R",
+      "S",
+      "A"
+    ],
+    "par": 11,
+    "puzzleId": 26,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 16
+  },
+  "clues": [
+    "Kumluk, susuz ve ıssız geniş arazi.",
+    "Bir sonuca varmak, ortadaki engelleri kaldırmak için izlenilmesi gereken yöntem.",
+    "Bir yapının kapısından içeri girildiğinde görülen ilk boşluk, içeri geçilen yer.",
+    "Molekülünde üç atom bulunan oksijenden oluşan, ağır kokulu, gaz durumundaki basit element.",
+    "Temiz ahlaklı; temiz.",
+    "Bükülmüş.",
+    "Açık, kolay anlaşılır, belirgin."
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "puzzleHash": "ba08f91ab029335a2059792cf7eb00c0797fec86b9e24c3a0233b9272277f20e",
+  "shapeHash": "02cdbf60116d0d155128f79d03549e9bd40796d19c38c1e0ea51369a9a77d56a",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 3,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": 4,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 4,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 8,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 16,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 17,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 3,
+        "y": 4
+      },
+      {
+        "id": 19,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 20,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 22,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 23,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 24,
+        "x": 4,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          3,
+          8,
+          12
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          1,
+          7,
+          10,
+          16,
+          19
+        ],
+        "id": 1
+      },
+      {
+        "dir": "H",
+        "cells": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "id": 2
+      },
+      {
+        "dir": "V",
+        "cells": [
+          5,
+          9,
+          14,
+          18,
+          23
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "id": 4
+      },
+      {
+        "dir": "V",
+        "cells": [
+          11,
+          17,
+          20
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "S",
+      "N",
+      "K",
+      "A",
+      "S",
+      "A",
+      "B",
+      "A",
+      "H",
+      "L",
+      "K",
+      "G",
+      "A",
+      "L",
+      "E",
+      "R",
+      "İ",
+      "E",
+      "N",
+      "L",
+      "N",
+      "E",
+      "H",
+      "İ",
+      "R"
+    ],
+    "start": [
+      "K",
+      "N",
+      "A",
+      "A",
+      "L",
+      "E",
+      "L",
+      "A",
+      "R",
+      "R",
+      "H",
+      "N",
+      "A",
+      "S",
+      "S",
+      "İ",
+      "K",
+      "E",
+      "G",
+      "H",
+      "B",
+      "L",
+      "E",
+      "İ",
+      "N"
+    ],
+    "par": 13,
+    "puzzleId": 78,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 18
+  },
+  "clues": [
+    "Düz, açık ve geniş yer; alan.",
+    "Bir yerden alıp başka bir yere iletme.",
+    "Köyden büyük, şehirden küçük yerleşim yeri.",
+    "Açık, ortada, meydanda, herkesin içinde yapılan.",
+    "Bir yapının birçok bölümlerini aynı katta birbirine bağlayan içten veya dıştan yapılmış geniş geçit.",
+    "Eni çok olan, enli.",
+    "Çoğunlukla denize dökülen, özellikle genişliği ve taşıdığı su niceliği bakımından en büyük akarsu."
+  ]
+}

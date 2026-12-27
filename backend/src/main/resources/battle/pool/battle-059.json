@@ -1,0 +1,250 @@
+{
+  "puzzleHash": "96327462840d9583ee12bab600a364addb15705315b39f64482b58fcaeeb2b2c",
+  "shapeHash": "a170704b8a3325fb796954a66cffbda0f9afe1b541615f92c081fb9909dc4c1d",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 4,
+        "x": 4,
+        "y": 0
+      },
+      {
+        "id": 5,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 6,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 8,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 16,
+        "x": 1,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 4,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 19,
+        "x": 4,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          3,
+          6,
+          9,
+          13
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          5,
+          7,
+          10,
+          15
+        ],
+        "id": 2
+      },
+      {
+        "dir": "V",
+        "cells": [
+          8,
+          11,
+          16
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "id": 4
+      },
+      {
+        "dir": "V",
+        "cells": [
+          14,
+          17,
+          19
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          18,
+          19,
+          20
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "N",
+      "A",
+      "Z",
+      "A",
+      "R",
+      "İ",
+      "T",
+      "C",
+      "R",
+      "O",
+      "A",
+      "O",
+      "S",
+      "M",
+      "O",
+      "Z",
+      "L",
+      "V",
+      "Ç",
+      "A",
+      "L"
+    ],
+    "start": [
+      "M",
+      "A",
+      "Z",
+      "A",
+      "C",
+      "Ç",
+      "O",
+      "S",
+      "R",
+      "O",
+      "N",
+      "L",
+      "T",
+      "O",
+      "L",
+      "V",
+      "A",
+      "R",
+      "A",
+      "Z",
+      "İ"
+    ],
+    "par": 14,
+    "puzzleId": 59,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 19
+  },
+  "clues": [
+    "Sistemli bir biçimde düzenlenmiş birçok olayı açıklayan ve bir bilime temel olan kurallar ve yasalar bütünü ile ilgili, bu durumda ve nitelikte olan.",
+    "Birkaç türü birleştiğinde çeşitli kimyasal birleşikleri yani molekülleri, bir tek türü ise bir kimyasal ögeyi oluşturan parçacık.",
+    "Az sözle çok şey anlatma.",
+    "Oyuncunun canlandırdığı karakter veya görev.",
+    "Suyun yarı geçirgen bir zardan geçişi olayı.",
+    "Çevrelerine göre çukurda kalmış, çoğunlukla alüvyonla örtülü, eğimi az, akarsuların derine gömülmemiş olduğu, genellikle geniş veya dar düzlük.",
+    "Taşlık yer, çıplak tepe."
+  ]
+}

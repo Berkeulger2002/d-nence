@@ -1,0 +1,267 @@
+{
+  "puzzleHash": "dd4a434964d7e1d0ac94103ee92a4e56af2ec64a6f62938a665f29cda648a7f6",
+  "shapeHash": "2ec2c1198b988c1a055a7aeef50fcb4d1bcfca20f68005e966248a084ac5964f",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 4,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 4,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 8,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 4,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 16,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 4,
+        "y": 4
+      },
+      {
+        "id": 19,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 22,
+        "x": 4,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          3,
+          8,
+          11,
+          16
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          4,
+          9,
+          12,
+          17,
+          20
+        ],
+        "id": 2
+      },
+      {
+        "dir": "H",
+        "cells": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "id": 3
+      },
+      {
+        "dir": "V",
+        "cells": [
+          6,
+          10,
+          14,
+          18,
+          22
+        ],
+        "id": 4
+      },
+      {
+        "dir": "H",
+        "cells": [
+          12,
+          13,
+          14,
+          15
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          19,
+          20,
+          21,
+          22
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "B",
+      "A",
+      "B",
+      "A",
+      "U",
+      "Y",
+      "D",
+      "U",
+      "H",
+      "L",
+      "Ü",
+      "İ",
+      "V",
+      "A",
+      "Z",
+      "O",
+      "R",
+      "A",
+      "E",
+      "O",
+      "R",
+      "A",
+      "N"
+    ],
+    "start": [
+      "A",
+      "A",
+      "O",
+      "U",
+      "Z",
+      "U",
+      "H",
+      "B",
+      "L",
+      "A",
+      "Ü",
+      "İ",
+      "V",
+      "A",
+      "N",
+      "R",
+      "D",
+      "R",
+      "O",
+      "B",
+      "Y",
+      "A",
+      "E"
+    ],
+    "par": 13,
+    "puzzleId": 14,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 18
+  },
+  "clues": [
+    "Bölüm, kısım.",
+    "Mevlidin bölümlerinden her biri.",
+    "Şehir içinde ağaçlı, geniş cadde.",
+    "Bir gezegenin çekiminde bulunarak onun çevresinde dolanan daha küçük gezegen.",
+    "Müzik aletlerinde doğru ses vermesi için yapılan ayar.",
+    "Çiçek koymak için kullanılan, cam, toprak, porselen, maden vb. maddelerden ve çeşitli madenlerden yapılan, türlü boyut ve biçimlerde olabilen derin kap.",
+    "İki şeyin birbirini tutması, karşılıklı uygunluk, tenasüp."
+  ]
+}

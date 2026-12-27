@@ -1,0 +1,267 @@
+{
+  "puzzleHash": "7e339aafe96cf727b43645a26b67bdbcae9cfdae3c29ebf9771b769b198ca1b8",
+  "shapeHash": "69626f2552391f77ab881353086d04cedcd4f4908bd6eae8a23a9295af5648e6",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 2,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": 3,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 4,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 4,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 7,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 8,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 10,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 11,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 1,
+        "y": 4
+      },
+      {
+        "id": 15,
+        "x": 3,
+        "y": 4
+      },
+      {
+        "id": 16,
+        "x": 4,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 19,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 22,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          2,
+          6,
+          10,
+          14,
+          19
+        ],
+        "id": 0
+      },
+      {
+        "dir": "H",
+        "cells": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          4,
+          7,
+          12,
+          15,
+          21
+        ],
+        "id": 2
+      },
+      {
+        "dir": "V",
+        "cells": [
+          8,
+          13,
+          17,
+          22
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "id": 4
+      },
+      {
+        "dir": "H",
+        "cells": [
+          15,
+          16,
+          17
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          18,
+          19,
+          20,
+          21
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "M",
+      "M",
+      "A",
+      "R",
+      "K",
+      "A",
+      "T",
+      "A",
+      "E",
+      "H",
+      "A",
+      "R",
+      "F",
+      "T",
+      "R",
+      "E",
+      "R",
+      "K",
+      "K",
+      "A",
+      "O",
+      "S",
+      "İ"
+    ],
+    "start": [
+      "S",
+      "K",
+      "F",
+      "H",
+      "O",
+      "A",
+      "E",
+      "M",
+      "M",
+      "İ",
+      "A",
+      "R",
+      "A",
+      "R",
+      "A",
+      "T",
+      "T",
+      "K",
+      "K",
+      "A",
+      "E",
+      "R",
+      "R"
+    ],
+    "par": 11,
+    "puzzleId": 11,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 16
+  },
+  "clues": [
+    "Yolculukta ve askerlikte kullanılan, boyna veya bele asılı olarak taşınan, genellikle aba, metal, cam, plastik veya deriden yapılmış su kabı.",
+    "Bir ürünü veya üreticiyi ayırt etmeye yarayan ad ya da işaret.",
+    "Hayvanlar için aralıklı tel, metal veya ağaç çubuklardan yapılmış taşınabilir bölme.",
+    "Bir kimse veya nesnenin başka bir kişi veya şey üzerindeki gücü, tesir.",
+    "Dildeki bir sesi gösteren ve alfabeyi oluşturan işaretlerden her biri.",
+    "Bir işi yapabilme gücü, kudret, iktidar.",
+    "Kalabalık, düzensizlik ve benzerinin yol açtığı kargaşa."
+  ]
+}

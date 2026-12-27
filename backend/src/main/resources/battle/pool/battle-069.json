@@ -1,0 +1,266 @@
+{
+  "puzzleHash": "983d52a6c67e5e87982c156b7c8ab42eb28819785fbab68859e47cbc0543063f",
+  "shapeHash": "5a73f219759608600bbbd0f26abc9c2d1e723cee8473a6e371f7771f78e8f895",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 4,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 8,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 16,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 19,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 4,
+        "y": 5
+      },
+      {
+        "id": 22,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          4,
+          7,
+          11,
+          16
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          5,
+          9,
+          12
+        ],
+        "id": 2
+      },
+      {
+        "dir": "V",
+        "cells": [
+          3,
+          6,
+          10,
+          15,
+          17,
+          22
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          7,
+          8,
+          9
+        ],
+        "id": 4
+      },
+      {
+        "dir": "H",
+        "cells": [
+          12,
+          13,
+          14,
+          15
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "S",
+      "Ü",
+      "R",
+      "S",
+      "E",
+      "İ",
+      "E",
+      "B",
+      "İ",
+      "N",
+      "R",
+      "A",
+      "G",
+      "R",
+      "E",
+      "V",
+      "T",
+      "İ",
+      "E",
+      "S",
+      "A",
+      "N",
+      "S"
+    ],
+    "start": [
+      "Ü",
+      "R",
+      "R",
+      "N",
+      "V",
+      "İ",
+      "A",
+      "E",
+      "İ",
+      "S",
+      "A",
+      "R",
+      "E",
+      "N",
+      "S",
+      "S",
+      "T",
+      "B",
+      "E",
+      "İ",
+      "G",
+      "E",
+      "S"
+    ],
+    "par": 12,
+    "puzzleId": 69,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 17
+  },
+  "clues": [
+    "Bir şeyi iterek hareket ettir veya devam ettir.",
+    "Sözünden veya kararlarından dönmeme, bir işi sonuna değin sürdürme.",
+    "Üzerinde boks yapılan, çevresi kordonla çevrilmiş yer.",
+    "Sofrada hizmet etmekle görevli kimsenin yaptığı iş ve bu işin yapılma biçimi, sofra hizmeti.",
+    "Bu sayıyı gösteren 1000, M rakamlarının adı.",
+    "İsteklerini işverene kabul ettirmek için işçilerin, işlerini hep birden bırakması.",
+    "Bitkilerden türlü yollarla çıkarılan veya kimyasal yöntemlerle yapılan, kokulu ve uçucu sıvı."
+  ]
+}

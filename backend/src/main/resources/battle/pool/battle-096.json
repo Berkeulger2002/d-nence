@@ -1,0 +1,274 @@
+{
+  "puzzleHash": "3254389c28c6c3ff64b2a430f692e3a8393dd697fe81d6b8535ac33e4ac01956",
+  "shapeHash": "69b6564571e9ceb8d3cc2c64409f18990a3360b2a2829e69791d26e40fd60816",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 4,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 4,
+        "y": 1
+      },
+      {
+        "id": 8,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 9,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 12,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 16,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 17,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 3,
+        "y": 4
+      },
+      {
+        "id": 19,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 20,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 22,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 23,
+        "x": 4,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          3,
+          9,
+          12,
+          17
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          1,
+          5,
+          10,
+          13
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          8,
+          11,
+          16,
+          19
+        ],
+        "id": 2
+      },
+      {
+        "dir": "H",
+        "cells": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          13,
+          14,
+          15,
+          16
+        ],
+        "id": 4
+      },
+      {
+        "dir": "V",
+        "cells": [
+          14,
+          18,
+          22
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          20,
+          21,
+          22,
+          23
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "Ç",
+      "F",
+      "R",
+      "A",
+      "J",
+      "A",
+      "N",
+      "D",
+      "A",
+      "V",
+      "N",
+      "U",
+      "U",
+      "İ",
+      "K",
+      "O",
+      "N",
+      "Ş",
+      "A",
+      "T",
+      "R",
+      "Ü",
+      "Ş",
+      "T"
+    ],
+    "start": [
+      "R",
+      "V",
+      "A",
+      "A",
+      "T",
+      "R",
+      "A",
+      "D",
+      "U",
+      "N",
+      "F",
+      "U",
+      "Ü",
+      "O",
+      "N",
+      "J",
+      "İ",
+      "Ş",
+      "A",
+      "K",
+      "N",
+      "Ş",
+      "Ç",
+      "T"
+    ],
+    "par": 14,
+    "puzzleId": 96,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 19
+  },
+  "clues": [
+    "Osmanlı devleti teşkilatında çeşitli hizmetler yapan görevli.",
+    "İnsan gözünün algıladığı ışık şiddeti.",
+    "Boks karşılaşmalarında devrelerden her biri.",
+    "Gerekli notların unutulmaması için yazıldığı takvimli defter.",
+    "Ortodokslarda İsa, Meryem veya ermişlerin tahta üzerine mumlu ve yumurtalı boyalarla yapılmış dinî içerikli resimleri.",
+    "Gözlerin üzerinde kemerli birer çizgi oluşturan kısa kıllar.",
+    "İnsanların bilgi, görgü ve hoşgörü bakımından gereği kadar gelişmiş olma durumu."
+  ]
+}

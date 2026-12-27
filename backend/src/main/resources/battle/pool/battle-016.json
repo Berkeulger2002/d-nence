@@ -1,0 +1,276 @@
+{
+  "puzzleHash": "0df1717732a6fabac695e1867a08174a70085bca3f107d2d1bc931564b6d4d25",
+  "shapeHash": "b6d77ac2b4d9e9e7fbed3457bfdae540d4490e5b8ead14c55dfb0cae5ac36ce4",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 3,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": 4,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 4,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 8,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 16,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 17,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 19,
+        "x": 4,
+        "y": 4
+      },
+      {
+        "id": 20,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 22,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 23,
+        "x": 4,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          4,
+          9,
+          13,
+          18,
+          22
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          1,
+          7,
+          10,
+          16
+        ],
+        "id": 1
+      },
+      {
+        "dir": "H",
+        "cells": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "id": 2
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          8,
+          11,
+          17,
+          20
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "id": 4
+      },
+      {
+        "dir": "V",
+        "cells": [
+          15,
+          19,
+          23
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          20,
+          21,
+          22
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "İ",
+      "B",
+      "S",
+      "E",
+      "N",
+      "A",
+      "T",
+      "O",
+      "E",
+      "A",
+      "N",
+      "P",
+      "İ",
+      "Y",
+      "A",
+      "N",
+      "O",
+      "E",
+      "E",
+      "E",
+      "T",
+      "A",
+      "T",
+      "Y"
+    ],
+    "start": [
+      "O",
+      "T",
+      "T",
+      "A",
+      "A",
+      "A",
+      "E",
+      "O",
+      "E",
+      "A",
+      "Y",
+      "Y",
+      "E",
+      "P",
+      "N",
+      "N",
+      "İ",
+      "S",
+      "E",
+      "N",
+      "B",
+      "İ",
+      "E",
+      "T"
+    ],
+    "par": 11,
+    "puzzleId": 16,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 16
+  },
+  "clues": [
+    "Karşılık beklenilmeden yapılan yardım.",
+    "Belirli bir sürenin sonunda, belirli bir paranın, belirli bir kimseye ödeneceğini belirten senet.",
+    "Bazı ülkelerde yaş ve eğitimlerine göre seçilmiş parlamento üyelerinden oluşan meclis.",
+    "Saz, kamış veya ince dallardan örülerek yapılan, genellikle sapı olan, yiyecek ve eşya taşımak için kullanılan kap.",
+    "Klavyeli, telli, değişik tuşlara basılarak çalınan ağır ve büyük çalgı.",
+    "Klasik Türk müziğinde ve özellikle tekke müziğinde yer alan, kaval biçiminde, yanık sesli, kamıştan bir üflemeli çalgı.",
+    "Dilin algıladığı lezzet özelliği."
+  ]
+}

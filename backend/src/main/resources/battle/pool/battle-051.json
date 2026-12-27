@@ -1,0 +1,267 @@
+{
+  "puzzleHash": "13df5d50ad94f53a57a7520faac0440e9c1c3f663b0f2c81a4d86933cdd9e466",
+  "shapeHash": "b087e4dd3b49e560ba22ea556a943314d01e359cb6c3cb2abaf86cc1017108fa",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 4,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 4,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 4,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 7,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 8,
+        "x": 4,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 10,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 11,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 15,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 16,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 18,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 19,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 4,
+        "y": 5
+      },
+      {
+        "id": 22,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          4,
+          7,
+          10,
+          15,
+          19
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          5,
+          8,
+          12
+        ],
+        "id": 2
+      },
+      {
+        "dir": "V",
+        "cells": [
+          6,
+          9,
+          14,
+          17
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "id": 4
+      },
+      {
+        "dir": "V",
+        "cells": [
+          13,
+          16,
+          22
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "T",
+      "A",
+      "S",
+      "A",
+      "A",
+      "K",
+      "O",
+      "K",
+      "O",
+      "L",
+      "D",
+      "E",
+      "R",
+      "S",
+      "A",
+      "İ",
+      "Ö",
+      "Y",
+      "O",
+      "R",
+      "G",
+      "U",
+      "N"
+    ],
+    "start": [
+      "D",
+      "Ö",
+      "U",
+      "S",
+      "A",
+      "K",
+      "O",
+      "A",
+      "R",
+      "O",
+      "S",
+      "G",
+      "R",
+      "T",
+      "Y",
+      "İ",
+      "L",
+      "A",
+      "O",
+      "N",
+      "E",
+      "K",
+      "A"
+    ],
+    "par": 12,
+    "puzzleId": 51,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 17
+  },
+  "clues": [
+    "Üzüntülü düşünce durumu.",
+    "Bütün olayları önceden ve değişmeyecek biçimde düzenlediğine inanılan doğaüstü güç.",
+    "Bir spor karşılaşmasında karşılaşanlardan her birinin başarı derecesini tespit eden nicelik.",
+    "Ortaya çıkan, oluşan durum, ilgi çeken veya çekebilecek nitelikte olan her türlü iş.",
+    "Öğretmenin öğrenciye belirli bir sürede verdiği bilgi.",
+    "Ateş veya ışık yanma özelliğini yitirsin.",
+    "Çalışma vb. sebeplerle beden veya zihin etkinliği yavaşlayan, yorulmuş olan."
+  ]
+}

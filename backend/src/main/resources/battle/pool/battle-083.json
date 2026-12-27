@@ -1,0 +1,275 @@
+{
+  "puzzleHash": "a35d15ee2e890c02b8691868e84917a74b91aab46eb53b64406e0bd60343665f",
+  "shapeHash": "164412444abff45e5e3fa168a891711e14a3b67e3158221d590acf4e90371951",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 3,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": 4,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 4,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 8,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 16,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 17,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 3,
+        "y": 4
+      },
+      {
+        "id": 19,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 20,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 22,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 23,
+        "x": 4,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          3,
+          8,
+          12
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          1,
+          7,
+          10,
+          16,
+          19
+        ],
+        "id": 1
+      },
+      {
+        "dir": "H",
+        "cells": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "id": 2
+      },
+      {
+        "dir": "V",
+        "cells": [
+          5,
+          9,
+          14,
+          18,
+          22
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "id": 4
+      },
+      {
+        "dir": "V",
+        "cells": [
+          11,
+          17,
+          20
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          21,
+          22,
+          23
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "V",
+      "İ",
+      "C",
+      "E",
+      "T",
+      "V",
+      "E",
+      "L",
+      "R",
+      "A",
+      "E",
+      "H",
+      "İ",
+      "L",
+      "K",
+      "A",
+      "T",
+      "A",
+      "I",
+      "İ",
+      "T",
+      "Ç",
+      "A",
+      "M"
+    ],
+    "start": [
+      "H",
+      "I",
+      "M",
+      "E",
+      "T",
+      "K",
+      "L",
+      "T",
+      "C",
+      "A",
+      "V",
+      "İ",
+      "İ",
+      "T",
+      "İ",
+      "A",
+      "R",
+      "L",
+      "V",
+      "Ç",
+      "E",
+      "E",
+      "A",
+      "A"
+    ],
+    "par": 14,
+    "puzzleId": 83,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 19
+  },
+  "clues": [
+    "Bir araştırmanın, bir tartışmanın, bir muhakemenin temeli olan ana öge.",
+    "Yazı veya sözle verilen, gönderilen bilgi.",
+    "Çizgilerle bölümlere ayrılmış kâğıt.",
+    "Birtakım olayların dayandığı sebep veya bu sebeplerin yol açtığı sonuç.",
+    "Bir şeyin yaratılırken kazanmış olduğu özellikler bakımından durumu.",
+    "Çizilerek veya çeşitli yollarla oluşmuş iz.",
+    "İğne yapraklı ve kozalaklı ağaç."
+  ]
+}

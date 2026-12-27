@@ -1,0 +1,259 @@
+{
+  "puzzleHash": "d3656526e10c3106e5d85216884a82ab06cb17794f26e6309c346ce6d3c60200",
+  "shapeHash": "97704a1ea6cc8ed1b7e38306520f6fcf5289471adcf924b9e823b33e6fdbb251",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 4,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": 4,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 8,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 11,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 1,
+        "y": 4
+      },
+      {
+        "id": 16,
+        "x": 3,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 19,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 4,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          5,
+          8,
+          13,
+          16,
+          19
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          6,
+          9,
+          14,
+          17,
+          21
+        ],
+        "id": 2
+      },
+      {
+        "dir": "H",
+        "cells": [
+          3,
+          4,
+          5
+        ],
+        "id": 3
+      },
+      {
+        "dir": "V",
+        "cells": [
+          3,
+          7,
+          11,
+          15
+        ],
+        "id": 4
+      },
+      {
+        "dir": "H",
+        "cells": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          18,
+          19,
+          20,
+          21
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "S",
+      "A",
+      "V",
+      "Ö",
+      "T",
+      "E",
+      "E",
+      "D",
+      "V",
+      "S",
+      "K",
+      "E",
+      "Ç",
+      "İ",
+      "İ",
+      "V",
+      "Y",
+      "L",
+      "K",
+      "E",
+      "Ç",
+      "E"
+    ],
+    "start": [
+      "Ç",
+      "A",
+      "İ",
+      "K",
+      "K",
+      "E",
+      "V",
+      "L",
+      "V",
+      "Ö",
+      "E",
+      "Y",
+      "Ç",
+      "E",
+      "İ",
+      "E",
+      "D",
+      "S",
+      "T",
+      "V",
+      "S",
+      "E"
+    ],
+    "par": 11,
+    "puzzleId": 97,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 16
+  },
+  "clues": [
+    "Uzun deneme ve gözlemlere dayanılarak söylenmiş ve halka mal olmuş, öğüt verici nitelikte söz : Ayağını yorganına göre uzat. Atsan atılmaz, satsan satılmaz vb.",
+    "Bir nesnenin, bir kimsenin başka nesnelere veya kimselere göre olan değer ve yücelik derecesi.",
+    "Yararlanılan uygun şart veya durum.",
+    "Konuşanın temel olarak aldığı bir şeyden daha uzak olan yer veya şey.",
+    "Öğretmenin öğrencilere okul dışında yapmaları için verdiği çalışma.",
+    "Sütü ve kılı için yetiştirilen çiftlik hayvanı.",
+    "Yapağı veya keçi kılının dokunmadan yalnızca dövülmesiyle elde edilen kaba kumaş."
+  ]
+}

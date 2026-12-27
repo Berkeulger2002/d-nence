@@ -1,0 +1,250 @@
+{
+  "puzzleHash": "6a73648374854dc046f43ff399a628d461e8fa4c0fdffc8dda8b8b048b327d1c",
+  "shapeHash": "9f18b32f00403ebb04877b3543e48808cc5a49c5d12f6ddcab67c6469934873d",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 4,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 4,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 8,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 11,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 15,
+        "x": 4,
+        "y": 4
+      },
+      {
+        "id": 16,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 17,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 18,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 19,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 4,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          3,
+          8,
+          10,
+          14,
+          16
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          4,
+          9,
+          12
+        ],
+        "id": 2
+      },
+      {
+        "dir": "H",
+        "cells": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          10,
+          11,
+          12
+        ],
+        "id": 4
+      },
+      {
+        "dir": "V",
+        "cells": [
+          13,
+          15,
+          20
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "S",
+      "İ",
+      "S",
+      "E",
+      "P",
+      "A",
+      "Y",
+      "E",
+      "R",
+      "O",
+      "V",
+      "U",
+      "R",
+      "P",
+      "İ",
+      "İ",
+      "S",
+      "Ö",
+      "Z",
+      "E",
+      "L"
+    ],
+    "start": [
+      "U",
+      "E",
+      "O",
+      "R",
+      "S",
+      "E",
+      "Y",
+      "S",
+      "S",
+      "L",
+      "İ",
+      "İ",
+      "R",
+      "P",
+      "İ",
+      "A",
+      "Z",
+      "V",
+      "Ö",
+      "E",
+      "P"
+    ],
+    "par": 13,
+    "puzzleId": 55,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 18
+  },
+  "clues": [
+    "Atmosferin alt tabakalarındaki küçük su taneleri veya buhardan oluşan bulutların çok alçalarak yeryüzüne kadar inmesiyle oluşan duman.",
+    "Sofrada hizmet etmekle görevli kimsenin yaptığı iş ve bu işin yapılma biçimi, sofra hizmeti.",
+    "Kişisel veya toplu oyunlar biçiminde yapılan, genellikle yarışmaya yol açan, bazı kurallara göre uygulanan beden hareketlerinin tümü.",
+    "Önem veya değer bakımından gitgide yükselen bir sıra basamakların her biri.",
+    "Bir şeye elinle veya bir araçla darbe indir.",
+    "Kimyasal enerjiyi elektrik enerjisine çeviren araç.",
+    "Sözle ilgili, söze dayanan."
+  ]
+}

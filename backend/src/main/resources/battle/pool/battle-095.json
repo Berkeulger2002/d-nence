@@ -1,0 +1,258 @@
+{
+  "puzzleHash": "77b0e3124f02a54b668332856fa8f2590823c6989c9d9c3f6006306e525e66ff",
+  "shapeHash": "448b76c050fa290b6c7a86a5c07438cd27bd615161dfef79d63dcfb4f84ce138",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 4,
+        "x": 4,
+        "y": 0
+      },
+      {
+        "id": 5,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 7,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 8,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 4,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 15,
+        "x": 1,
+        "y": 4
+      },
+      {
+        "id": 16,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 4,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 19,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 4,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          5,
+          6,
+          11,
+          14
+        ],
+        "id": 1
+      },
+      {
+        "dir": "H",
+        "cells": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "id": 2
+      },
+      {
+        "dir": "V",
+        "cells": [
+          7,
+          12,
+          16,
+          18
+        ],
+        "id": 3
+      },
+      {
+        "dir": "V",
+        "cells": [
+          9,
+          13,
+          17,
+          20
+        ],
+        "id": 4
+      },
+      {
+        "dir": "H",
+        "cells": [
+          14,
+          15,
+          16
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          18,
+          19,
+          20,
+          21
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "T",
+      "İ",
+      "N",
+      "E",
+      "R",
+      "E",
+      "N",
+      "R",
+      "I",
+      "Z",
+      "A",
+      "İ",
+      "O",
+      "A",
+      "S",
+      "E",
+      "T",
+      "T",
+      "A",
+      "M",
+      "İ",
+      "P"
+    ],
+    "start": [
+      "O",
+      "T",
+      "S",
+      "T",
+      "R",
+      "A",
+      "A",
+      "R",
+      "I",
+      "M",
+      "E",
+      "İ",
+      "Z",
+      "N",
+      "A",
+      "T",
+      "E",
+      "E",
+      "İ",
+      "N",
+      "İ",
+      "P"
+    ],
+    "par": 11,
+    "puzzleId": 95,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 16
+  },
+  "clues": [
+    "Boyaların yoğunluğunu azaltmak, sulandırmak amacıyla kullanılan kimyasal birleşimlerin genel adı.",
+    "Raketle topa vurularak oynanan spor.",
+    "Uygun bulmak, beğenmek, benimsemek, istemek.",
+    "Bir gemi veya uçağın gidiş yönü, izleyeceği yol.",
+    "Doğrusunu isterseniz; doğrusu.",
+    "Toprağın kaymasını veya suyun akmasını önlemek için yapılan kalın duvar.",
+    "Biçim değiştirerek hareket eden tek hücreli canlı."
+  ]
+}

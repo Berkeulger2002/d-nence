@@ -1,0 +1,234 @@
+{
+  "puzzleHash": "f5013d77a38ef0314b65ba460815b8815392b4534cba341383e7610bb7d0a4a9",
+  "shapeHash": "7051dd5a941704122bfa6dbf0a14638cc06c50beced3ce1161daafcd34b365d0",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": 2,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 3,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 4,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 5,
+        "x": 4,
+        "y": 2
+      },
+      {
+        "id": 6,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 7,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 8,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 9,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 10,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 11,
+        "x": 3,
+        "y": 4
+      },
+      {
+        "id": 12,
+        "x": 4,
+        "y": 4
+      },
+      {
+        "id": 13,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 14,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 15,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 16,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 17,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 18,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          2,
+          6,
+          10,
+          13,
+          18
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          1,
+          3,
+          7
+        ],
+        "id": 1
+      },
+      {
+        "dir": "H",
+        "cells": [
+          4,
+          5,
+          6
+        ],
+        "id": 2
+      },
+      {
+        "dir": "V",
+        "cells": [
+          4,
+          9,
+          11,
+          17
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          7,
+          8,
+          9
+        ],
+        "id": 4
+      },
+      {
+        "dir": "H",
+        "cells": [
+          11,
+          12,
+          13
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          14,
+          15,
+          16,
+          17
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "G",
+      "B",
+      "Ü",
+      "A",
+      "G",
+      "O",
+      "L",
+      "B",
+      "O",
+      "A",
+      "Ü",
+      "Y",
+      "Ö",
+      "N",
+      "Ş",
+      "U",
+      "B",
+      "E",
+      "Ç"
+    ],
+    "start": [
+      "Ç",
+      "B",
+      "A",
+      "B",
+      "G",
+      "L",
+      "O",
+      "N",
+      "Ö",
+      "U",
+      "Ü",
+      "B",
+      "G",
+      "Ü",
+      "Ş",
+      "Y",
+      "O",
+      "E",
+      "A"
+    ],
+    "par": 11,
+    "puzzleId": 90,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 16
+  },
+  "clues": [
+    "Alay edilecek durumda olan, güldürücü.",
+    "Bölüm, kısım.",
+    "Futbolda veya hentbolda topun kaleye sokulmasıyla kazanılan sayı.",
+    "Gerçekleştirmek için tasarlanan ve erişmek istenilen şey; niyet, istek.",
+    "Kadınların boyunlarına aldıkları yılan biçiminde dar ve uzun kürk; boyun kürkü.",
+    "Bir yere göre gidilen taraf.",
+    "Bir şeyin ayrıldığı bölümlerden her biri."
+  ]
+}

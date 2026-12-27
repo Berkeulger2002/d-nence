@@ -1,0 +1,284 @@
+{
+  "puzzleHash": "aeead9443d416b1967d57de28215d7638755c5d2e9819d17b17b25388608126a",
+  "shapeHash": "47f6418119e40bf011906c87450ec92f42e7a4d4bd30a79e2db92c5d624b1946",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 3,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": 4,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 4,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 8,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 16,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 19,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 22,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 23,
+        "x": 4,
+        "y": 5
+      },
+      {
+        "id": 24,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          5,
+          9,
+          13
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          1,
+          7,
+          10,
+          15,
+          18,
+          24
+        ],
+        "id": 1
+      },
+      {
+        "dir": "H",
+        "cells": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "id": 2
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          8,
+          11,
+          16,
+          19
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          12,
+          13,
+          14,
+          15
+        ],
+        "id": 4
+      },
+      {
+        "dir": "V",
+        "cells": [
+          12,
+          17,
+          21
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "A",
+      "P",
+      "K",
+      "R",
+      "A",
+      "K",
+      "E",
+      "R",
+      "O",
+      "S",
+      "O",
+      "N",
+      "C",
+      "İ",
+      "L",
+      "T",
+      "U",
+      "Ü",
+      "O",
+      "M",
+      "A",
+      "Z",
+      "M",
+      "U",
+      "N"
+    ],
+    "start": [
+      "U",
+      "S",
+      "K",
+      "C",
+      "O",
+      "R",
+      "A",
+      "E",
+      "P",
+      "Ü",
+      "İ",
+      "Z",
+      "T",
+      "R",
+      "L",
+      "K",
+      "M",
+      "M",
+      "O",
+      "A",
+      "A",
+      "N",
+      "O",
+      "U",
+      "N"
+    ],
+    "par": 14,
+    "puzzleId": 62,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 19
+  },
+  "clues": [
+    "Uygun olmayan.",
+    "Atom çekirdeğinde her biri +1 pozitif elektrik yükü taşıyan tanecik.",
+    "Bir tür gevrek ve tuzlu bisküvi.",
+    "Bir kimsenin veya bir şeyin bir yerdeki durumu veya duruş biçimi.",
+    "İnsan ve hayvan vücudunu kaplayan tüy, kıl veya pulla kaplı örtü.",
+    "Bir bütünü oluşturan bölümlerden her biri.",
+    "Nesnelerin veya olayların ortak özelliklerini kapsayan ve bir ortak ad altında toplayan genel tasarım."
+  ]
+}

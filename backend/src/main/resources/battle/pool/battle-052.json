@@ -1,0 +1,259 @@
+{
+  "puzzleHash": "80fe6d47b14418d67f5d507459446170ea9a908e4e34b8a4f5515174be2cf61f",
+  "shapeHash": "afe959d60426a3d461b9861f68cfc85080b918f8cef3457fc8e1835329948acf",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 4,
+        "y": 0
+      },
+      {
+        "id": 4,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 5,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 8,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 12,
+        "x": 4,
+        "y": 2
+      },
+      {
+        "id": 13,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 14,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 16,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 17,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 3,
+        "y": 4
+      },
+      {
+        "id": 19,
+        "x": 4,
+        "y": 4
+      },
+      {
+        "id": 20,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 21,
+        "x": 3,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          5,
+          8,
+          14
+        ],
+        "id": 0
+      },
+      {
+        "dir": "H",
+        "cells": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          1,
+          6,
+          10
+        ],
+        "id": 2
+      },
+      {
+        "dir": "V",
+        "cells": [
+          4,
+          7,
+          13,
+          16,
+          20
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "id": 4
+      },
+      {
+        "dir": "V",
+        "cells": [
+          11,
+          15,
+          18,
+          21
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          17,
+          18,
+          19,
+          20
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "İ",
+      "F",
+      "R",
+      "E",
+      "N",
+      "M",
+      "O",
+      "A",
+      "G",
+      "Ü",
+      "N",
+      "D",
+      "Ü",
+      "Z",
+      "E",
+      "İ",
+      "A",
+      "Ö",
+      "Z",
+      "Ü",
+      "R",
+      "İ"
+    ],
+    "start": [
+      "İ",
+      "F",
+      "Z",
+      "G",
+      "M",
+      "İ",
+      "R",
+      "A",
+      "Ü",
+      "Ü",
+      "O",
+      "R",
+      "N",
+      "E",
+      "E",
+      "A",
+      "İ",
+      "D",
+      "Z",
+      "N",
+      "Ö",
+      "Ü"
+    ],
+    "par": 12,
+    "puzzleId": 52,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 17
+  },
+  "clues": [
+    "Duyularla alınan bir uyaran söz konusu olmaksızın bilinçte beliren nesne ve olaylar.",
+    "Bir makinenin, herhangi bir taşıtın hızını kesmeye veya onu durdurmaya yarayan mekanizma.",
+    "Belirli bir iş için gerektikçe harcanmak üzere ayrılıp işletilen para; kaynak.",
+    "Gözleri görmek ya da algılamak için bir şeye doğru yöneltme.",
+    "Günün sabahtan akşama kadar süren aydınlık bölümü.",
+    "Herhangi bir bakımdan bir bütün oluşturan şeylerin tümü.",
+    "Yanlış, hata."
+  ]
+}

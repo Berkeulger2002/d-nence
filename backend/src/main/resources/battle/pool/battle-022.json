@@ -1,0 +1,268 @@
+{
+  "puzzleHash": "ce7ec4f337c26e37ce2799d4647bd110fbbd6a0d938e01884a749b0981363b36",
+  "shapeHash": "096feca5c7c170758b600092ab1fcc4c72862fb27fb5f739ac88c793d76bf805",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 4,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": 4,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 8,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 11,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 16,
+        "x": 1,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 3,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 19,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 4,
+        "y": 5
+      },
+      {
+        "id": 22,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          5,
+          8,
+          13,
+          17,
+          20
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          6,
+          9,
+          15
+        ],
+        "id": 2
+      },
+      {
+        "dir": "H",
+        "cells": [
+          3,
+          4,
+          5
+        ],
+        "id": 3
+      },
+      {
+        "dir": "V",
+        "cells": [
+          3,
+          7,
+          11,
+          16,
+          18
+        ],
+        "id": 4
+      },
+      {
+        "dir": "H",
+        "cells": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "R",
+      "U",
+      "H",
+      "A",
+      "L",
+      "A",
+      "I",
+      "N",
+      "H",
+      "R",
+      "K",
+      "O",
+      "Z",
+      "M",
+      "O",
+      "S",
+      "M",
+      "E",
+      "İ",
+      "H",
+      "T",
+      "A",
+      "R"
+    ],
+    "start": [
+      "İ",
+      "S",
+      "A",
+      "H",
+      "R",
+      "A",
+      "U",
+      "H",
+      "N",
+      "M",
+      "A",
+      "O",
+      "L",
+      "K",
+      "O",
+      "H",
+      "M",
+      "E",
+      "R",
+      "I",
+      "Z",
+      "T",
+      "R"
+    ],
+    "par": 12,
+    "puzzleId": 22,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 17
+  },
+  "clues": [
+    "Dinlerin ve dinci felsefelerin insanda vücuttan ayrı bir varlık olarak kabul ettiği öz.",
+    "Birinin suçunu bağışlama, yarlıgama, merhamet etme.",
+    "Sonu gelmeyen istek; aşırı tutku.",
+    "Açık kestane renginde olan, ela göz.",
+    "Toplumsal kuralların etkisini yitirdiği düzensizlik durumu.",
+    "Yeryüzü ve gökyüzündeki nesnelerin oluşturduğu bütün, evren.",
+    "Bir şeyi birine hatırlatma."
+  ]
+}

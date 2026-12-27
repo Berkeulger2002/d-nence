@@ -1,0 +1,258 @@
+{
+  "puzzleHash": "98a3504d05a63443fc36e4222658f8d7a36c77e747852b29f3cbc7af1dcec097",
+  "shapeHash": "503247ca02fa447bf9517ab0f0dc01cd5bc81c10bd273a3ea77c388fe0aad2e5",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 4,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 5,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 8,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 4,
+        "y": 2
+      },
+      {
+        "id": 12,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 13,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 16,
+        "x": 1,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 3,
+        "y": 4
+      },
+      {
+        "id": 19,
+        "x": 4,
+        "y": 4
+      },
+      {
+        "id": 20,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 21,
+        "x": 3,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          5,
+          7
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          4,
+          6,
+          12
+        ],
+        "id": 2
+      },
+      {
+        "dir": "H",
+        "cells": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "id": 3
+      },
+      {
+        "dir": "V",
+        "cells": [
+          8,
+          13,
+          16
+        ],
+        "id": 4
+      },
+      {
+        "dir": "V",
+        "cells": [
+          10,
+          14,
+          18,
+          21
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "F",
+      "L",
+      "Ü",
+      "T",
+      "T",
+      "O",
+      "İ",
+      "N",
+      "A",
+      "R",
+      "K",
+      "O",
+      "Z",
+      "T",
+      "O",
+      "T",
+      "A",
+      "S",
+      "V",
+      "İ",
+      "R",
+      "A"
+    ],
+    "start": [
+      "O",
+      "O",
+      "R",
+      "T",
+      "T",
+      "O",
+      "Z",
+      "Ü",
+      "T",
+      "R",
+      "K",
+      "N",
+      "F",
+      "İ",
+      "L",
+      "S",
+      "İ",
+      "T",
+      "A",
+      "V",
+      "A",
+      "A"
+    ],
+    "par": 12,
+    "puzzleId": 44,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 17
+  },
+  "clues": [
+    "Yan tutularak çalınan, orkestrada yer alan bir üflemeli çalgı.",
+    "Belirli bir iş için gerektikçe harcanmak üzere ayrılıp işletilen para; kaynak.",
+    "İnce, keskin ses.",
+    "İlaçla yapay olarak sağlanan ve vücutta bir veya birkaç görevin azalmasına yol açan uyku durumu.",
+    "Kişinin geçmişte yaşamış olan büyükleri.",
+    "Sıvı taşımaya yarayan kulplu kap.",
+    "Tasarlama, bir şeyi sözle veya yazıyla anlatma, göz önünde canlandırma."
+  ]
+}

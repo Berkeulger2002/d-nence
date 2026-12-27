@@ -1,0 +1,251 @@
+{
+  "puzzleHash": "03f556cd7a8066f00552a1d02f1c22e99704b7aaa2f84e3dfa5f2f723d9a8a38",
+  "shapeHash": "cd1e58eb072aa0ab3694dda8050042bdf99a9ccb425ddeae12c39872950bbfc2",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 4,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 2,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": 3,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 4,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 4,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 8,
+        "x": 4,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 10,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 11,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 14,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 15,
+        "x": 4,
+        "y": 4
+      },
+      {
+        "id": 16,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 17,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 18,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 19,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 4,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          5,
+          8,
+          12,
+          15,
+          20
+        ],
+        "id": 0
+      },
+      {
+        "dir": "H",
+        "cells": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          7,
+          10
+        ],
+        "id": 2
+      },
+      {
+        "dir": "H",
+        "cells": [
+          9,
+          10,
+          11
+        ],
+        "id": 3
+      },
+      {
+        "dir": "V",
+        "cells": [
+          9,
+          13,
+          16
+        ],
+        "id": 4
+      },
+      {
+        "dir": "V",
+        "cells": [
+          11,
+          14,
+          18
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "F",
+      "K",
+      "O",
+      "Z",
+      "M",
+      "O",
+      "S",
+      "D",
+      "R",
+      "K",
+      "A",
+      "S",
+      "M",
+      "O",
+      "A",
+      "A",
+      "D",
+      "A",
+      "V",
+      "E",
+      "T"
+    ],
+    "start": [
+      "F",
+      "O",
+      "K",
+      "K",
+      "V",
+      "S",
+      "D",
+      "E",
+      "M",
+      "T",
+      "A",
+      "A",
+      "S",
+      "O",
+      "A",
+      "A",
+      "M",
+      "Z",
+      "O",
+      "D",
+      "R"
+    ],
+    "par": 12,
+    "puzzleId": 34,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 17
+  },
+  "clues": [
+    "Film veya fotoğrafta boyutlar.",
+    "Yeryüzü ve gökyüzündeki nesnelerin oluşturduğu bütün, evren.",
+    "Bir yapının duvarlarla ayrılmış bölümü.",
+    "Vücut hareketlerini sağlayan lifli doku.",
+    "Giysi yapılan bir tür mavi, kaba pamuklu kumaş.",
+    "Uzun deneme ve gözlemlere dayanılarak söylenmiş ve halka mal olmuş, öğüt verici nitelikte söz : Ayağını yorganına göre uzat. Atsan atılmaz, satsan satılmaz vb.",
+    "Birini bir etkinliğe çağırma."
+  ]
+}

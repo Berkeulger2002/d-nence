@@ -1,0 +1,251 @@
+{
+  "puzzleHash": "e8d82df444526fa910c541c28aa72f21695d7e62f0bb40fcf2558b8f87887788",
+  "shapeHash": "18d7acfccbd49f35be72d0fbd238f9bb4844966d1c11f7ce2c871dd56a328ebb",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 2,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 3,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 4,
+        "x": 4,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 6,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 7,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 8,
+        "x": 4,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 10,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 11,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 14,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 15,
+        "x": 4,
+        "y": 4
+      },
+      {
+        "id": 16,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 17,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 18,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 19,
+        "x": 4,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          1,
+          5,
+          9,
+          13
+        ],
+        "id": 0
+      },
+      {
+        "dir": "H",
+        "cells": [
+          2,
+          3,
+          4
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          7,
+          10,
+          14,
+          17
+        ],
+        "id": 2
+      },
+      {
+        "dir": "V",
+        "cells": [
+          4,
+          8,
+          12,
+          15,
+          19
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          5,
+          6,
+          7
+        ],
+        "id": 4
+      },
+      {
+        "dir": "H",
+        "cells": [
+          10,
+          11,
+          12
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "U",
+      "T",
+      "F",
+      "O",
+      "K",
+      "A",
+      "H",
+      "U",
+      "A",
+      "N",
+      "N",
+      "E",
+      "Y",
+      "Ç",
+      "D",
+      "G",
+      "S",
+      "A",
+      "T",
+      "I",
+      "R"
+    ],
+    "start": [
+      "U",
+      "Y",
+      "U",
+      "A",
+      "Ç",
+      "N",
+      "S",
+      "H",
+      "A",
+      "F",
+      "I",
+      "E",
+      "G",
+      "T",
+      "D",
+      "A",
+      "N",
+      "R",
+      "T",
+      "O",
+      "K"
+    ],
+    "par": 13,
+    "puzzleId": 23,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 18
+  },
+  "clues": [
+    "Onursuz sayılacak veya gülünç olacak bir duruma düşmekten duyulan üzüntü.",
+    "Denizde yaşayan, yüzgeç ayaklı memeli.",
+    "Çalılık alanlarda yetişen küçük, odunsu bitki.",
+    "Üzüntülü düşünce durumu.",
+    "Güzel, ince, zarif kadın.",
+    "Klasik Türk müziğinde ve özellikle tekke müziğinde yer alan, kaval biçiminde, yanık sesli, kamıştan bir üflemeli çalgı.",
+    "Bir sayfa üzerinde alt alta ve yan yana gelen kelimelerden oluşan dizi."
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "puzzleHash": "c0845a4dea2ec98b406d68ac0eab751c06b5709ddba4a4c5fee7de5e3b7353b8",
+  "shapeHash": "8e36677c981c71fc18872365c1b81f7f6a3b2509eb4d8e21fc8ae088b946facc",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 4,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 8,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 11,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 16,
+        "x": 3,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 19,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 22,
+        "x": 4,
+        "y": 5
+      },
+      {
+        "id": 23,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          3,
+          7,
+          10,
+          15,
+          18
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          1,
+          5,
+          8,
+          12
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          6,
+          9,
+          14,
+          17,
+          23
+        ],
+        "id": 2
+      },
+      {
+        "dir": "H",
+        "cells": [
+          3,
+          4,
+          5
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "id": 4
+      },
+      {
+        "dir": "V",
+        "cells": [
+          13,
+          16,
+          21
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "T",
+      "B",
+      "M",
+      "A",
+      "T",
+      "A",
+      "A",
+      "K",
+      "K",
+      "T",
+      "V",
+      "A",
+      "İ",
+      "Z",
+      "K",
+      "İ",
+      "I",
+      "A",
+      "M",
+      "E",
+      "K",
+      "T",
+      "E",
+      "P"
+    ],
+    "start": [
+      "T",
+      "M",
+      "E",
+      "K",
+      "T",
+      "I",
+      "A",
+      "E",
+      "T",
+      "T",
+      "K",
+      "A",
+      "A",
+      "Z",
+      "İ",
+      "A",
+      "B",
+      "M",
+      "P",
+      "A",
+      "V",
+      "K",
+      "İ",
+      "K"
+    ],
+    "par": 13,
+    "puzzleId": 2,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 18
+  },
+  "clues": [
+    "Zamanı yıllara, aylara ve günlere ayıran yöntem.",
+    "Bir şeyden artan miktar.",
+    "Tahta, maden, beton vb. sert maddeler üzerinde delik açmaya yarayan alet, delik açma aleti.",
+    "Kişinin geçmişte yaşamış olan büyükleri.",
+    "Cami, mescit vb. yerlerde öğüt niteliğinde dinî konuşmalar yapan kimse.",
+    "Nitelik ve durumları birbirine büsbütün aykırı olan.",
+    "Okuyup yazmadan başlayarak en yüksek düzeyde bilim ve sanat bilgisi vermeye kadar, çeşitli derecede toplu olarak öğretimin yapıldığı yer."
+  ]
+}

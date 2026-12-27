@@ -1,0 +1,276 @@
+{
+  "puzzleHash": "67a805ea210f617bea59cb0873637a7a5f3454edbacaf4d4ec71297ebb102b7a",
+  "shapeHash": "07c6427471f708c235e0187cbc6ba3db30d5050be101926d02840fea7b3b926d",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 4,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 4,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 4,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 8,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 4,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 11,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 16,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 4,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 19,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 22,
+        "x": 4,
+        "y": 5
+      },
+      {
+        "id": 23,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          1,
+          6,
+          9,
+          14,
+          17,
+          22
+        ],
+        "id": 1
+      },
+      {
+        "dir": "H",
+        "cells": [
+          3,
+          4,
+          5
+        ],
+        "id": 2
+      },
+      {
+        "dir": "V",
+        "cells": [
+          3,
+          7,
+          10,
+          15,
+          18
+        ],
+        "id": 3
+      },
+      {
+        "dir": "V",
+        "cells": [
+          5,
+          8,
+          12,
+          16,
+          20
+        ],
+        "id": 4
+      },
+      {
+        "dir": "H",
+        "cells": [
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "K",
+      "E",
+      "K",
+      "G",
+      "A",
+      "M",
+      "C",
+      "Ü",
+      "E",
+      "Z",
+      "B",
+      "A",
+      "N",
+      "K",
+      "A",
+      "R",
+      "F",
+      "N",
+      "E",
+      "T",
+      "İ",
+      "K",
+      "E",
+      "T"
+    ],
+    "start": [
+      "A",
+      "K",
+      "K",
+      "T",
+      "A",
+      "E",
+      "R",
+      "Ü",
+      "C",
+      "N",
+      "F",
+      "K",
+      "N",
+      "E",
+      "Z",
+      "M",
+      "B",
+      "G",
+      "A",
+      "K",
+      "E",
+      "İ",
+      "E",
+      "T"
+    ],
+    "par": 13,
+    "puzzleId": 66,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 18
+  },
+  "clues": [
+    "Ana maddeleri yumurta, un ve şeker olan, içerisine kuru üzüm, kakao, fındık vb. konularak fırında pişirilen tatlı çörek.",
+    "İlaçların yapıldığı ve satıldığı yer.",
+    "Üzüntülü düşünce durumu.",
+    "Verimini artırmak için toprağa dökülen her türlü hayvan dışkısı, kimyasal veya bitkisel madde.",
+    "Her şeyi olumsuz ve kötü yanlarıyla ele alan.",
+    "Faizle para alıp veren, kredi, iskonto, kambiyo işlemleri yapan, kasalarında para, değerli belge, eşya saklayan ve daha başka ekonomik etkinliklerde bulunan kuruluş.",
+    "Bir ülkenin vatandaşlarına devletçe verilen, kimlikleriyle kişisel durumlarını gösteren resmî belge."
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "puzzleHash": "89fa1fba912f9fd47d2008c922c8b3755af35e6b05ba8788c84d32b1e7929b38",
+  "shapeHash": "7f47c861e84f3f8039f292555ab1c57525d3d39522b313ae41ed2597c101ce01",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 2,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": 3,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 4,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 4,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 8,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 10,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 11,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 16,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 4,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 19,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 4,
+        "y": 5
+      },
+      {
+        "id": 22,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          4,
+          8,
+          12
+        ],
+        "id": 0
+      },
+      {
+        "dir": "H",
+        "cells": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          1,
+          7,
+          9,
+          15,
+          18
+        ],
+        "id": 2
+      },
+      {
+        "dir": "H",
+        "cells": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "id": 3
+      },
+      {
+        "dir": "V",
+        "cells": [
+          11,
+          16,
+          19
+        ],
+        "id": 4
+      },
+      {
+        "dir": "V",
+        "cells": [
+          13,
+          17,
+          21
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          19,
+          20,
+          21,
+          22
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "P",
+      "B",
+      "A",
+      "Y",
+      "A",
+      "Ğ",
+      "I",
+      "E",
+      "Y",
+      "S",
+      "İ",
+      "N",
+      "E",
+      "M",
+      "A",
+      "İ",
+      "E",
+      "O",
+      "N",
+      "M",
+      "A",
+      "R",
+      "J"
+    ],
+    "start": [
+      "E",
+      "I",
+      "J",
+      "N",
+      "E",
+      "Ğ",
+      "A",
+      "B",
+      "Y",
+      "N",
+      "İ",
+      "A",
+      "S",
+      "M",
+      "A",
+      "İ",
+      "Y",
+      "M",
+      "E",
+      "A",
+      "P",
+      "O",
+      "R"
+    ],
+    "par": 13,
+    "puzzleId": 72,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 18
+  },
+  "clues": [
+    "Önem veya değer bakımından gitgide yükselen bir sıra basamakların her biri.",
+    "Gereğinden çok, iyice, oldukça, epey.",
+    "Yaşamak, varlığını sürdürmek için gerekli şey.",
+    "Güzel sanatların dalı olarak yansıtılmaya uygun olan filmleri gerçekleştirme ve yaratma sanatı.",
+    "Havada bulunan su buharı.",
+    "Kırmızı ile mavinin karışmasından oluşan renk, menekşe renginin kırmızıya çalanı.",
+    "Yazılmış veya basılı bir kâğıdın kenarında bırakılmış boşluk."
+  ]
+}

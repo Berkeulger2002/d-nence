@@ -1,0 +1,265 @@
+{
+  "puzzleHash": "89de8db39e0acd5e71ffed9da56b5e84f2e0ce7cffd47ab84966524b584396f4",
+  "shapeHash": "2bdd523e1fe6d7572b1236d5627d31348d0d60ca703a9aed979cd8dfe496ac8e",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 4,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 4,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 8,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 16,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 19,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 22,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          4,
+          7,
+          11,
+          16
+        ],
+        "id": 0
+      },
+      {
+        "dir": "H",
+        "cells": [
+          1,
+          2,
+          3
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          3,
+          6,
+          10,
+          15,
+          18,
+          22
+        ],
+        "id": 2
+      },
+      {
+        "dir": "V",
+        "cells": [
+          5,
+          9,
+          12,
+          17,
+          20
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          7,
+          8,
+          9
+        ],
+        "id": 4
+      },
+      {
+        "dir": "H",
+        "cells": [
+          12,
+          13,
+          14,
+          15
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          19,
+          20,
+          21
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "G",
+      "L",
+      "İ",
+      "G",
+      "E",
+      "U",
+      "Ü",
+      "Ç",
+      "İ",
+      "M",
+      "N",
+      "İ",
+      "U",
+      "S",
+      "U",
+      "L",
+      "T",
+      "M",
+      "Ü",
+      "Ç",
+      "İ",
+      "P",
+      "K"
+    ],
+    "start": [
+      "İ",
+      "Ç",
+      "L",
+      "G",
+      "İ",
+      "M",
+      "Ü",
+      "Ç",
+      "E",
+      "Ü",
+      "N",
+      "İ",
+      "G",
+      "L",
+      "K",
+      "T",
+      "U",
+      "U",
+      "S",
+      "İ",
+      "U",
+      "P",
+      "M"
+    ],
+    "par": 12,
+    "puzzleId": 75,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 17
+  },
+  "clues": [
+    "İki dağ arasında dar, geçmeye yarayan yer.",
+    "Takımların durum ve nitelikleri göz önünde bulundurularak belli sayıdaki takımdan oluşturulan topluluk.",
+    "Günü gününe tutulan hatıra, günce.",
+    "Bir şeye veya bir kimseye özgü olmayıp onun bütün benzerlerini içine alan.",
+    "Buğdaygillerden, bahçelerin, yol kenarlarının ve parkların yeşillendirilmesinde yararlanılan çok yıllık bitki.",
+    "Bir amaca erişmek için izlenen düzenli yol, tutulan yol.",
+    "Elektronik devreleri taşıyan küçük yarı iletken parça."
+  ]
+}

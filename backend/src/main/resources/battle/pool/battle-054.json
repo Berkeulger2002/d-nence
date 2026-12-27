@@ -1,0 +1,258 @@
+{
+  "puzzleHash": "3a3cb0a01342bb05802d48f419c7825b862dc9beec69d23d31f179a1e5b61487",
+  "shapeHash": "7b95cfa1cd7ea425ebdd734daa1acb0b4fdd912fb6a7c4b5bf3b656233bd8a79",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": 2,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 3,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 4,
+        "x": 4,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 7,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 8,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 10,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 11,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 15,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 16,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 18,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 19,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          5,
+          8,
+          13,
+          16,
+          21
+        ],
+        "id": 0
+      },
+      {
+        "dir": "H",
+        "cells": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          3,
+          7,
+          12
+        ],
+        "id": 2
+      },
+      {
+        "dir": "V",
+        "cells": [
+          6,
+          9,
+          14,
+          17
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "id": 4
+      },
+      {
+        "dir": "V",
+        "cells": [
+          11,
+          15,
+          19
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          17,
+          18,
+          19,
+          20
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "Ö",
+      "Ö",
+      "Z",
+      "G",
+      "Ü",
+      "N",
+      "G",
+      "U",
+      "E",
+      "A",
+      "S",
+      "İ",
+      "T",
+      "R",
+      "Y",
+      "R",
+      "M",
+      "E",
+      "Ğ",
+      "İ",
+      "K",
+      "E"
+    ],
+    "start": [
+      "S",
+      "Ö",
+      "G",
+      "M",
+      "Ü",
+      "E",
+      "E",
+      "Ğ",
+      "A",
+      "Y",
+      "N",
+      "İ",
+      "T",
+      "R",
+      "İ",
+      "Ö",
+      "R",
+      "E",
+      "G",
+      "Z",
+      "U",
+      "K"
+    ],
+    "par": 14,
+    "puzzleId": 54,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 19
+  },
+  "clues": [
+    "Bir savı öne süren veya bir durumu dile getiren cümle, belli bir yorumda belli bir doğruluk değeri kazanan düzgün deyim.",
+    "Yalnız kendine has bir nitelik taşıyan.",
+    "Ürik asit birikimiyle eklemlerde ağrı yapan hastalık.",
+    "Gerçekleştirmek için tasarlanan ve erişmek istenilen şey; niyet, istek.",
+    "Turnusolün mavi rengini kırmızıya çevirmek özelliğinde olan ve birleşimindeki hidrojenin yerine maden alarak tuz oluşturan hidrojenli birleşik.",
+    "Olağandan daha hacimli, olağanı aşan büyüklüğü olan.",
+    "Bükülmüş."
+  ]
+}

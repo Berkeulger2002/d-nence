@@ -1,0 +1,267 @@
+{
+  "puzzleHash": "6ee4a75ba7370d6ba1513c3896b8715a30599aa14459641ddb4cf12f2234d346",
+  "shapeHash": "cc898df8157a2a86756a008cb275aa1688b8844a64669efa859c90c26ae20c47",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 4,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 5,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 4,
+        "y": 1
+      },
+      {
+        "id": 8,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 9,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 12,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 13,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 16,
+        "x": 1,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 19,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 4,
+        "y": 5
+      },
+      {
+        "id": 22,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          1,
+          5,
+          9,
+          13,
+          16,
+          18
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          3,
+          6,
+          11,
+          14
+        ],
+        "id": 2
+      },
+      {
+        "dir": "V",
+        "cells": [
+          4,
+          8,
+          12,
+          15,
+          17,
+          22
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          6,
+          7,
+          8
+        ],
+        "id": 4
+      },
+      {
+        "dir": "H",
+        "cells": [
+          9,
+          10,
+          11
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "C",
+      "E",
+      "N",
+      "K",
+      "T",
+      "S",
+      "Ö",
+      "T",
+      "E",
+      "K",
+      "O",
+      "T",
+      "D",
+      "R",
+      "Ü",
+      "A",
+      "İ",
+      "V",
+      "M",
+      "E",
+      "N",
+      "F",
+      "İ"
+    ],
+    "start": [
+      "D",
+      "E",
+      "C",
+      "Ü",
+      "İ",
+      "K",
+      "F",
+      "İ",
+      "E",
+      "N",
+      "Ö",
+      "T",
+      "K",
+      "R",
+      "E",
+      "A",
+      "M",
+      "V",
+      "T",
+      "T",
+      "O",
+      "N",
+      "S"
+    ],
+    "par": 13,
+    "puzzleId": 98,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 18
+  },
+  "clues": [
+    "Devletlerin diplomatik ilişkilerini keserek giriştikleri silahlı mücadele.",
+    "Dürtücü kılıç, kesici kılıç ve delici kılıç adı verilen silahlarla yapılan spor.",
+    "Kaba ve kırıcı.",
+    "İlaç vb. ile hastalığı iyi etme; iyileştirme.",
+    "Konuşanın temel olarak aldığı bir şeyden daha uzak olan yer veya şey.",
+    "Giysi yapılan bir tür mavi, kaba pamuklu kumaş.",
+    "Her şeyi olumsuz ve kötü yanlarıyla ele alan."
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "puzzleHash": "c6e993a09e36c5c90e6ec87817f6cd5e5c4e7efa5a0f160b1de609e2b386d0e9",
+  "shapeHash": "d9084287a0b51b594156d7d089d79ddc51828fe606f2b136e1577f79b1e71fe7",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 4,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 4,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 4,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 8,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 4,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 16,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 4,
+        "y": 4
+      },
+      {
+        "id": 19,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 22,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 23,
+        "x": 4,
+        "y": 5
+      },
+      {
+        "id": 24,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          3,
+          7,
+          11,
+          16,
+          19
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          1,
+          4,
+          9,
+          12,
+          17,
+          21
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          6,
+          10,
+          14,
+          18,
+          23
+        ],
+        "id": 2
+      },
+      {
+        "dir": "H",
+        "cells": [
+          4,
+          5,
+          6
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          7,
+          8,
+          9
+        ],
+        "id": 4
+      },
+      {
+        "dir": "H",
+        "cells": [
+          12,
+          13,
+          14,
+          15
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "V",
+      "S",
+      "H",
+      "A",
+      "E",
+      "B",
+      "E",
+      "R",
+      "O",
+      "M",
+      "Y",
+      "L",
+      "B",
+      "A",
+      "B",
+      "A",
+      "I",
+      "O",
+      "E",
+      "K",
+      "A",
+      "L",
+      "İ",
+      "T",
+      "E"
+    ],
+    "start": [
+      "M",
+      "A",
+      "S",
+      "B",
+      "E",
+      "A",
+      "L",
+      "R",
+      "L",
+      "O",
+      "I",
+      "H",
+      "E",
+      "A",
+      "V",
+      "İ",
+      "A",
+      "B",
+      "E",
+      "K",
+      "Y",
+      "B",
+      "T",
+      "O",
+      "E"
+    ],
+    "par": 14,
+    "puzzleId": 40,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 19
+  },
+  "clues": [
+    "Doğumla ölüm arasında yaşanan süre.",
+    "Duyularla ifade edilemeyen bir şeyi belirten somut nesne veya işaret.",
+    "Erdemleri bakımından çok büyük olma durumu.",
+    "Torunu olan kadın.",
+    "Şeker kamışından şeker yapılırken elde edilen öz suyun, melas ve artıkların mayalandırılarak kurutulmasıyla elde edilen alkollü sert içki.",
+    "Bir çocuğun erkek ebeveyni.",
+    "Bir şeyin iyi veya kötü oluşu."
+  ]
+}

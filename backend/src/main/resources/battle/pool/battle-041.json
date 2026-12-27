@@ -1,0 +1,258 @@
+{
+  "puzzleHash": "87af66377c1e232ce74239b4146a1483196f303fa49c4159af5b444b3c0b6895",
+  "shapeHash": "2577b126360229ec1ca73d87f4d427aa174be0d289f0a639f8ded442ebfbecd2",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 4,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 7,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 8,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 11,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 14,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 15,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 16,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 17,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 18,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 19,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 4,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          4,
+          7
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          3,
+          5,
+          9,
+          12,
+          15,
+          21
+        ],
+        "id": 2
+      },
+      {
+        "dir": "H",
+        "cells": [
+          6,
+          7,
+          8
+        ],
+        "id": 3
+      },
+      {
+        "dir": "V",
+        "cells": [
+          6,
+          10,
+          13,
+          16
+        ],
+        "id": 4
+      },
+      {
+        "dir": "V",
+        "cells": [
+          8,
+          11,
+          14,
+          18
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "Y",
+      "A",
+      "Y",
+      "Ş",
+      "Ö",
+      "Ö",
+      "A",
+      "N",
+      "İ",
+      "H",
+      "R",
+      "Z",
+      "R",
+      "U",
+      "A",
+      "E",
+      "Z",
+      "A",
+      "H",
+      "M",
+      "E",
+      "T"
+    ],
+    "start": [
+      "T",
+      "Z",
+      "Y",
+      "E",
+      "N",
+      "Ö",
+      "A",
+      "Z",
+      "Ş",
+      "H",
+      "A",
+      "İ",
+      "R",
+      "A",
+      "A",
+      "M",
+      "Y",
+      "Ö",
+      "U",
+      "E",
+      "H",
+      "R"
+    ],
+    "par": 13,
+    "puzzleId": 41,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 18
+  },
+  "clues": [
+    "Ok atmaya yarayan, iki ucu arasına kiriş gerilmiş, eğri ağaç veya metal çubuk.",
+    "Bir yere göre gidilen taraf.",
+    "İyi bir nitelikte herkesçe tarafından bilinip tanınmış olma durumu.",
+    "Ansızın yapılan.",
+    "Hecelerin uzunluk ve kısalık, kapalılık veya açıklık değerlerine göre türlü ses kalıplarından oluşan divan edebiyatı nazım ölçüsü.",
+    "Bir sorun üzerine bilgi verme.",
+    "Sıkıntı; güçlük; yorgunluk; eziyet; meşakkat."
+  ]
+}

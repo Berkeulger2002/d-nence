@@ -1,0 +1,267 @@
+{
+  "puzzleHash": "de32421e9fce2462ef7e275a801bfaecf336a518698c060bc52330f463058b42",
+  "shapeHash": "22df73ecbf970776f763aebf9fff40443acb9f2f5c180bcf9cb9006b7cbfa542",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 4,
+        "x": 4,
+        "y": 0
+      },
+      {
+        "id": 5,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 6,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 8,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 9,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 12,
+        "x": 4,
+        "y": 2
+      },
+      {
+        "id": 13,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 14,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 16,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 17,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 19,
+        "x": 4,
+        "y": 4
+      },
+      {
+        "id": 20,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 22,
+        "x": 4,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          6,
+          9,
+          14,
+          17
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          7,
+          10,
+          15,
+          18,
+          20
+        ],
+        "id": 2
+      },
+      {
+        "dir": "V",
+        "cells": [
+          5,
+          8,
+          13
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "id": 4
+      },
+      {
+        "dir": "V",
+        "cells": [
+          12,
+          16,
+          19,
+          22
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          20,
+          21,
+          22
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "M",
+      "A",
+      "Z",
+      "L",
+      "U",
+      "M",
+      "E",
+      "A",
+      "O",
+      "V",
+      "H",
+      "A",
+      "M",
+      "D",
+      "K",
+      "M",
+      "Ü",
+      "İ",
+      "E",
+      "L",
+      "T",
+      "A",
+      "K"
+    ],
+    "start": [
+      "M",
+      "A",
+      "E",
+      "V",
+      "L",
+      "M",
+      "Z",
+      "H",
+      "U",
+      "K",
+      "T",
+      "Ü",
+      "M",
+      "O",
+      "K",
+      "L",
+      "İ",
+      "D",
+      "M",
+      "E",
+      "A",
+      "A",
+      "A"
+    ],
+    "par": 13,
+    "puzzleId": 86,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 18
+  },
+  "clues": [
+    "Zulüm görmüş, haksızlığa uğramış, kendisine zulmedilmiş.",
+    "Bir şeyin, bir kimsenin kapladığı veya kaplayabileceği boşluk, mahal.",
+    "Sıkıntı; güçlük; yorgunluk; eziyet; meşakkat.",
+    "Bir veri kümesi içinde en sık görülen değer.",
+    "Tanrı'ya yöneltilen övgü ve şükür.",
+    "Ev, dükkân, arazi vb. taşınmaz mal.",
+    "Tahta vb. bir şeye vurulduğunda veya silah patlayınca çıkan tok ve sert ses."
+  ]
+}

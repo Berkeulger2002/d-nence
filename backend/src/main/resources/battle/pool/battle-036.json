@@ -1,0 +1,258 @@
+{
+  "puzzleHash": "726d39eea64c384f4baac5dcb5e7885400009bdb1e38ffd94b1f48ff1c60e219",
+  "shapeHash": "615ba3e73963acce1207951bb051d8fb3c012680033cd75c1ff16cbaeb64ed3d",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 4,
+        "x": 4,
+        "y": 0
+      },
+      {
+        "id": 5,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 8,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 4,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 1,
+        "y": 4
+      },
+      {
+        "id": 16,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 18,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 19,
+        "x": 3,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 4,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          5,
+          7,
+          13
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          6,
+          10,
+          14,
+          16,
+          21
+        ],
+        "id": 2
+      },
+      {
+        "dir": "H",
+        "cells": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          11,
+          12,
+          13
+        ],
+        "id": 4
+      },
+      {
+        "dir": "V",
+        "cells": [
+          12,
+          15,
+          17
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "V",
+      "A",
+      "R",
+      "İ",
+      "L",
+      "O",
+      "Y",
+      "T",
+      "İ",
+      "F",
+      "O",
+      "A",
+      "L",
+      "A",
+      "R",
+      "İ",
+      "U",
+      "G",
+      "Ü",
+      "D",
+      "Ü",
+      "M"
+    ],
+    "start": [
+      "F",
+      "M",
+      "R",
+      "A",
+      "R",
+      "O",
+      "T",
+      "İ",
+      "D",
+      "Y",
+      "L",
+      "A",
+      "O",
+      "İ",
+      "U",
+      "İ",
+      "A",
+      "V",
+      "Ü",
+      "L",
+      "Ü",
+      "G"
+    ],
+    "par": 13,
+    "puzzleId": 36,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 18
+  },
+  "clues": [
+    "Çoğunlukla sıvı maddeleri koymak için kullanılan, metalden yapılmış, silindir biçiminde, üstü kapalı kap.",
+    "Bir gemi veya uçağın gidiş yönü, izleyeceği yol.",
+    "Bir yazının veya bir sözün, anlaşılması güç yönlerini açıklayarak aydınlığa kavuşturma.",
+    "Kirli sularda, bu sularla sulanmış sebzelerde bulunan, ortalama üç hafta süren, ateşli ve tehlikeli bir bağırsak hastalığı.",
+    "Açık kestane renginde olan, ela göz.",
+    "Takımların durum ve nitelikleri göz önünde bulundurularak belli sayıdaki takımdan oluşturulan topluluk.",
+    "Bilişimde, bir olaylar dizisini, bir süreci veya bir aracı yöneltme ve düzenlemeyle ilgili işlevlerin bütünü."
+  ]
+}

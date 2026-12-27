@@ -1,0 +1,250 @@
+{
+  "puzzleHash": "aabd92702af3e463dd6a1b2c523903fefb0f66328063c6037ee60ae957a8a00f",
+  "shapeHash": "8e8980ff1953d7e974d09612608fc0812a5ee9ee18472c4268b0f15d7edf2598",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 4,
+        "y": 0
+      },
+      {
+        "id": 4,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 5,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 7,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 8,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 4,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 15,
+        "x": 1,
+        "y": 4
+      },
+      {
+        "id": 16,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 3,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 4,
+        "y": 4
+      },
+      {
+        "id": 19,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 2,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          5,
+          6
+        ],
+        "id": 1
+      },
+      {
+        "dir": "H",
+        "cells": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "id": 2
+      },
+      {
+        "dir": "V",
+        "cells": [
+          7,
+          12,
+          16,
+          20
+        ],
+        "id": 3
+      },
+      {
+        "dir": "V",
+        "cells": [
+          9,
+          13,
+          18
+        ],
+        "id": 4
+      },
+      {
+        "dir": "V",
+        "cells": [
+          11,
+          14,
+          19
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "Z",
+      "E",
+      "H",
+      "İ",
+      "R",
+      "I",
+      "T",
+      "A",
+      "K",
+      "S",
+      "İ",
+      "I",
+      "Y",
+      "Ü",
+      "S",
+      "A",
+      "N",
+      "A",
+      "T",
+      "I",
+      "İ"
+    ],
+    "start": [
+      "Y",
+      "İ",
+      "T",
+      "İ",
+      "Z",
+      "A",
+      "S",
+      "A",
+      "S",
+      "I",
+      "I",
+      "R",
+      "K",
+      "Ü",
+      "I",
+      "A",
+      "T",
+      "E",
+      "N",
+      "H",
+      "İ"
+    ],
+    "par": 12,
+    "puzzleId": 1,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 17
+  },
+  "clues": [
+    "Organizmaya girdiğinde kimyasal etkisiyle fizyolojik görevleri bozan ve miktarına göre canlıyı öldürebilen madde.",
+    "Nitelik ve durumları birbirine büsbütün aykırı olan.",
+    "Bazı kimyasal maddelerin veya ışık, ısı, elektrik vb. güçlerin etkisiyle protoplazmanın yanaşma veya uzaklaşma biçiminde olan yer değiştirmesi.",
+    "Gözle ilgili.",
+    "Memeli canlıların yavrularını beslemek için ürettiği beyaz sıvı.",
+    "Bir cismin uzamasına, genleşmesine, buharlaşmasına, erimesine, sıcaklığının artmasına, bir iş yapmasına neden olan fiziksel enerji.",
+    "Bir duygu, tasarı, güzellik ve benzerinin anlatımında kullanılan yöntemlerin tamamı veya bu anlatım sonucunda ortaya çıkan üstün yaratıcılık."
+  ]
+}

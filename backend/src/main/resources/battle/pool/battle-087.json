@@ -1,0 +1,258 @@
+{
+  "puzzleHash": "7dc115417b91966debce4b41d027c0f54e149d13bf9ea4391ef3f3a7f085b32a",
+  "shapeHash": "41de7400ee9c10a8237709b68c07451821aad2aab863847a383a0337e5cb5a77",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 4,
+        "y": 0
+      },
+      {
+        "id": 4,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 4,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 7,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 8,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 4,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 13,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 16,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 4,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 19,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 3,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          3,
+          5,
+          9,
+          14,
+          17
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          4,
+          6,
+          11,
+          15,
+          18
+        ],
+        "id": 2
+      },
+      {
+        "dir": "H",
+        "cells": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "id": 3
+      },
+      {
+        "dir": "V",
+        "cells": [
+          7,
+          13,
+          16,
+          20
+        ],
+        "id": 4
+      },
+      {
+        "dir": "H",
+        "cells": [
+          11,
+          12,
+          13
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          18,
+          19,
+          20,
+          21
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "F",
+      "A",
+      "A",
+      "L",
+      "S",
+      "O",
+      "O",
+      "O",
+      "L",
+      "G",
+      "U",
+      "M",
+      "U",
+      "Z",
+      "O",
+      "U",
+      "O",
+      "S",
+      "N",
+      "İ",
+      "N",
+      "E"
+    ],
+    "start": [
+      "Z",
+      "U",
+      "A",
+      "F",
+      "O",
+      "O",
+      "L",
+      "N",
+      "L",
+      "O",
+      "O",
+      "N",
+      "E",
+      "A",
+      "U",
+      "U",
+      "O",
+      "M",
+      "G",
+      "İ",
+      "S",
+      "S"
+    ],
+    "par": 12,
+    "puzzleId": 87,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 17
+  },
+  "clues": [
+    "Çok çalışan, canlı, hareketli, etkin.",
+    "Dil, söz, işaret, mimik vb. anlatım araçlarının bütünü.",
+    "Yuvarlak ve şişkin ekmek.",
+    "Varlığı deneyle kanıtlanmış şey.",
+    "Molekülünde üç atom bulunan oksijenden oluşan, ağır kokulu, gaz durumundaki basit element.",
+    "Sarı kabuklu, uzun ve yumuşak meyve.",
+    "Torunu olan kadın."
+  ]
+}

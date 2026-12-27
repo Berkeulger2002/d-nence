@@ -1,0 +1,266 @@
+{
+  "puzzleHash": "c0a3000ec235cd7325ce4dd4898d475e66b7be1f5f8b6f0a9627d0db5bc32129",
+  "shapeHash": "4a05052b666aeb6ce4e30bb0f7fcc01933ead29b974d63f8fc99a71b4adf3b31",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 4,
+        "y": 0
+      },
+      {
+        "id": 4,
+        "x": 5,
+        "y": 0
+      },
+      {
+        "id": 5,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 5,
+        "y": 1
+      },
+      {
+        "id": 8,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 12,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 13,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 14,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 16,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 17,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 19,
+        "x": 0,
+        "y": 5
+      },
+      {
+        "id": 20,
+        "x": 1,
+        "y": 5
+      },
+      {
+        "id": 21,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 22,
+        "x": 3,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          6,
+          11,
+          14
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          4,
+          7,
+          12,
+          16,
+          18
+        ],
+        "id": 2
+      },
+      {
+        "dir": "V",
+        "cells": [
+          5,
+          8,
+          13,
+          17,
+          19
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "id": 4
+      },
+      {
+        "dir": "H",
+        "cells": [
+          14,
+          15,
+          16
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          19,
+          20,
+          21,
+          22
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "T",
+      "Ö",
+      "R",
+      "E",
+      "N",
+      "R",
+      "İ",
+      "E",
+      "E",
+      "L",
+      "A",
+      "N",
+      "M",
+      "S",
+      "G",
+      "Ü",
+      "L",
+      "M",
+      "İ",
+      "İ",
+      "V",
+      "M",
+      "E"
+    ],
+    "start": [
+      "E",
+      "M",
+      "Ö",
+      "E",
+      "S",
+      "A",
+      "İ",
+      "N",
+      "T",
+      "L",
+      "R",
+      "N",
+      "M",
+      "G",
+      "Ü",
+      "İ",
+      "V",
+      "M",
+      "E",
+      "L",
+      "E",
+      "İ",
+      "R"
+    ],
+    "par": 13,
+    "puzzleId": 85,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 18
+  },
+  "clues": [
+    "Anma, kutlama, nişan, evlenme, ölüm gibi sebeplerle yapılan toplantı.",
+    "Üzerinde boks yapılan, çevresi kordonla çevrilmiş yer.",
+    "Az ıslak, rutubetli.",
+    "Devletin olan, devlete ait, devletle ilgili.",
+    "Şu anda, içinde bulunduğumuz zamanda.",
+    "Dikenli bir bitkinin güzel kokulu çiçeği.",
+    "Hareket eden nesnenin kısa bir zaman içinde, hızında oluşan değişmenin bu zamana oranı."
+  ]
+}

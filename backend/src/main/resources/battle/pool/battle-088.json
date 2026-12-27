@@ -1,0 +1,234 @@
+{
+  "puzzleHash": "431af92f658f5d02ee83e73fd2aaf67fd163eb61082d03e76ff11665a4bb2a79",
+  "shapeHash": "c80951bf93762869db461faaf5d7768c00642536135d61bcc37883afe2f1742a",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 4,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 6,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 7,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 8,
+        "x": 4,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 10,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 11,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 13,
+        "x": 1,
+        "y": 4
+      },
+      {
+        "id": 14,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 15,
+        "x": 3,
+        "y": 4
+      },
+      {
+        "id": 16,
+        "x": 4,
+        "y": 4
+      },
+      {
+        "id": 17,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 0,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          1,
+          4,
+          6
+        ],
+        "id": 1
+      },
+      {
+        "dir": "H",
+        "cells": [
+          5,
+          6,
+          7
+        ],
+        "id": 2
+      },
+      {
+        "dir": "V",
+        "cells": [
+          5,
+          9,
+          12,
+          18
+        ],
+        "id": 3
+      },
+      {
+        "dir": "V",
+        "cells": [
+          7,
+          10,
+          14
+        ],
+        "id": 4
+      },
+      {
+        "dir": "V",
+        "cells": [
+          8,
+          11,
+          16
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "D",
+      "O",
+      "K",
+      "U",
+      "V",
+      "C",
+      "A",
+      "N",
+      "S",
+      "E",
+      "O",
+      "A",
+      "N",
+      "E",
+      "T",
+      "İ",
+      "C",
+      "E",
+      "K"
+    ],
+    "start": [
+      "N",
+      "N",
+      "T",
+      "K",
+      "U",
+      "C",
+      "K",
+      "A",
+      "O",
+      "E",
+      "O",
+      "V",
+      "S",
+      "A",
+      "D",
+      "E",
+      "C",
+      "E",
+      "İ"
+    ],
+    "par": 11,
+    "puzzleId": 88,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 16
+  },
+  "clues": [
+    "Bir bütünün yapısı ve özelliği.",
+    "Çevrelerine göre çukurda kalmış, çoğunlukla alüvyonla örtülü, eğimi az, akarsuların derine gömülmemiş olduğu, genellikle geniş veya dar düzlük.",
+    "Sağ olma durumu.",
+    "Devletlerin diplomatik ilişkilerini keserek giriştikleri silahlı mücadele.",
+    "Bir şeyi hatırlamak için yazılan kısa yazı.",
+    "Yassı demir çelik ürünü.",
+    "Bir işin ya da durumun sonucu."
+  ]
+}

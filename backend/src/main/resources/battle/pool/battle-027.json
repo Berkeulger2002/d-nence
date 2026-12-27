@@ -1,0 +1,276 @@
+{
+  "puzzleHash": "ad98a2044d541e6eef85b053ae0d71b1b1f91d58b2ada5a44d9d6319afe219e7",
+  "shapeHash": "1c511bb1829d7d1528d0ae00fc5d13e1948371f49c0c89b385e0eac7af7881d6",
+  "level": {
+    "schemaVersion": 1,
+    "langCode": "tr",
+    "cols": 6,
+    "rows": 6,
+    "cells": [
+      {
+        "id": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 4,
+        "x": 4,
+        "y": 0
+      },
+      {
+        "id": 5,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 7,
+        "x": 4,
+        "y": 1
+      },
+      {
+        "id": 8,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 10,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 11,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 12,
+        "x": 4,
+        "y": 2
+      },
+      {
+        "id": 13,
+        "x": 5,
+        "y": 2
+      },
+      {
+        "id": 14,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 15,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 16,
+        "x": 5,
+        "y": 3
+      },
+      {
+        "id": 17,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "id": 18,
+        "x": 1,
+        "y": 4
+      },
+      {
+        "id": 19,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "id": 20,
+        "x": 3,
+        "y": 4
+      },
+      {
+        "id": 21,
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": 22,
+        "x": 2,
+        "y": 5
+      },
+      {
+        "id": 23,
+        "x": 5,
+        "y": 5
+      }
+    ],
+    "words": [
+      {
+        "dir": "H",
+        "cells": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "id": 0
+      },
+      {
+        "dir": "V",
+        "cells": [
+          0,
+          5,
+          8,
+          14,
+          17
+        ],
+        "id": 1
+      },
+      {
+        "dir": "V",
+        "cells": [
+          2,
+          6,
+          10,
+          15,
+          19,
+          22
+        ],
+        "id": 2
+      },
+      {
+        "dir": "V",
+        "cells": [
+          4,
+          7,
+          12
+        ],
+        "id": 3
+      },
+      {
+        "dir": "H",
+        "cells": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "id": 4
+      },
+      {
+        "dir": "V",
+        "cells": [
+          13,
+          16,
+          21,
+          23
+        ],
+        "id": 5
+      },
+      {
+        "dir": "H",
+        "cells": [
+          17,
+          18,
+          19,
+          20
+        ],
+        "id": 6
+      }
+    ],
+    "solution": [
+      "Y",
+      "A",
+      "R",
+      "E",
+      "N",
+      "E",
+      "E",
+      "A",
+      "T",
+      "E",
+      "V",
+      "A",
+      "Z",
+      "U",
+      "K",
+      "N",
+      "Z",
+      "İ",
+      "Z",
+      "A",
+      "H",
+      "U",
+      "K",
+      "N"
+    ],
+    "start": [
+      "Z",
+      "E",
+      "A",
+      "H",
+      "N",
+      "E",
+      "N",
+      "K",
+      "E",
+      "N",
+      "V",
+      "U",
+      "A",
+      "U",
+      "K",
+      "E",
+      "İ",
+      "T",
+      "Z",
+      "Z",
+      "R",
+      "Y",
+      "A",
+      "A"
+    ],
+    "par": 13,
+    "puzzleId": 27,
+    "date": "2026-12-21",
+    "revision": 1,
+    "templateId": "battle-freeform",
+    "budget": 18
+  },
+  "clues": [
+    "Birbirlerine karşı sevgi ve anlayış gösteren kimselerden her biri.",
+    "Bir görevi, bir işi yasaların verdiği imkânlara göre, belli şartlarla yürütmeyi sağlayan hak.",
+    "Parlak olma durumu, göz alıcı olma durumu.",
+    "Kişilerin ilgi çekmek, gönül çelmek için takındıkları hoş, aldatıcı tavır.",
+    "Yalınlık.",
+    "Çok ayrıntılı olarak.",
+    "Bir sorun üzerine bilgi verme."
+  ]
+}
