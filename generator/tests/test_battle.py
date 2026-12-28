@@ -184,6 +184,7 @@ class BattleGeneratorTest(unittest.TestCase):
         with patch.dict(sys.modules, {"pymongo": pymongo}):
             snapshot = mongo_word_snapshot("mongodb://example.invalid/orbit")
         self.assertEqual("İL", snapshot["words"][0]["word"])
+        self.assertFalse(snapshot["strictCefr"])
         self.assertEqual({"$gte": 2, "$lte": 6},
                          words.find.call_args.args[0]["length"])
         self.assertEqual("ok", words.find.call_args.args[0]["status"])

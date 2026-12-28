@@ -29,11 +29,15 @@ cd backend
 ```
 
 ```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install -r generator/requirements.txt
 cd frontend
 npm ci
 cp .env.example .env.local
 npm run dev
 ```
+
+Yönetici panelinde seviye üretimi PyMongo kullanır. Vite, proje kökündeki `.venv` ortamını otomatik seçer. MongoDB konteyneri çalışır durumda olmalıdır. İlk kelime havuzunu etkinleştirmek için [Zemberek havuzu yönergesini](words/README.md) izleyin.
 
 Oyuncu ekranı `http://localhost:5174`, backend `http://localhost:8083` adresindedir. Battle için backend'de `ORBIT_BATTLE_ENABLED=true`, frontend `.env.local` içinde `VITE_ORBIT_BATTLE_ENABLED=true` gerekir. Yönetici paneli ve üretici ayrıntıları eski README'de bulunur; yeni entegrasyon kararı verilmeden eski dağıtım adımları kullanılmamalıdır.
 

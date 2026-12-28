@@ -53,7 +53,7 @@ def mongo_snapshot(uri, first_day, days):
                 {"langCode": "tr", "date": {"$lt": until},
                  "status": {"$in": ["APPROVED", "RETIRED"]}},
                 {"date": 1, "words": 1, "solution": 1, "_id": 0}))
-            return {"words": words, "levels": levels, "strictCefr": True}
+            return {"words": words, "levels": levels, "strictCefr": False}
     except PyMongoError as error:
         raise RuntimeError("MongoDB kelimeleri ve seviyeleri okunamadı") from error
 

@@ -103,6 +103,7 @@ class GeneratorCliTest(unittest.TestCase):
 
         self.assertEqual(1, len(snapshot["words"]))
         self.assertEqual(1, len(snapshot["levels"]))
+        self.assertFalse(snapshot["strictCefr"])
         pymongo.MongoClient.assert_called_once_with(uri, serverSelectionTimeoutMS=5000)
         self.assertEqual({"$gte": 3, "$lte": 6},
                          words.find.call_args.args[0]["length"])

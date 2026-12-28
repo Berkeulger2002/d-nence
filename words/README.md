@@ -1,5 +1,26 @@
 # Orbit başlangıç kelimeleri
 
+## Yerel üretim havuzunu etkinleştirme
+
+Admin panelindeki eski günlük/Battle üreticileri yalnız `status: ok` kayıtları
+okur. Zemberek havuzunu oyuna almak için aşağıdaki komut önce kuru çalışma
+özeti çıkarır, `--apply` ile yalnız bu kaynaktaki `pending` kayıtları etkinleştirir.
+Elle engellenmiş veya başka kaynaktan gelen kayıtları değiştirmez. Uygulamadan
+önce eski kayıtların JSONL yedeği `/private/tmp` altına yazılır.
+
+```bash
+.venv/bin/python scripts/orbit_activate_zemberek_pool.py
+.venv/bin/python scripts/orbit_activate_zemberek_pool.py --apply
+```
+
+Zorluk 1/2/3 sıklık sırasındaki ilk 5.000 / 5.001–15.000 / geri kalan
+kelimeler olarak atanır. Sıklık sırası olmayanlar 3 sayılır. Bu etiketler
+**CEFR değildir**; `cefrLevel` boş kalır. Sıklık sırası olmayan zor kelimelerin
+oyuncu uygunluğu garanti edilmez; yayınlanacak adaylar editörce
+incelenmelidir. Üreticiler `ok` kayıtların `tier` değerini kullanır; eski günlük tahta 3–6, Battle tahta 2–6 harf kullanmayı
+sürdürür. 7 harfli kayıtlar Mongo havuzunda bulunur ama eski tahta şablonlarına
+girmez. Bu işlem TDK'ye istek atmaz.
+
 ## GDD 10.3 ve 2–7 harfli geniş havuz
 
 `Orbit_GDD_v0.1` bölüm 10.3, Zemberek ana sözlüğünü, beş Zemberek dışlama
@@ -14,11 +35,12 @@ girdileri içinden isim, sıfat, zarf ve sözlük biçimindeki fiiller alındı;
 â/î/û sadeleştirildi, beş dışlama listesi ve mevcut açık dışlama dosyası
 uygulandı. Sonuç **12.327 adaydır**. Sıklık listesi bulunanlarda `rank` ve
 GDD eşiklerine göre `tier` yazıldı; 2.916 kelime ilk 30.000 sıradadır.
-Geri kalanlar da inceleme havuzundadır; sırf sıklık nedeniyle silinmedi.
+Geri kalanlar da havuzdadır; sırf sıklık nedeniyle silinmedi.
 `gddRankEligible=yes` yalnız sıklık koşulunu gösterir, editör onayı değildir.
-GDD'nin ayrı editör engel listesi elde olmadığı için bu dosyadaki tüm yeni
-kelimeler `pending` başlar. Yalnız editörün `ok` yaptığı kelimeler üretime
-girer.
+GDD'nin ayrı editör engel listesi elde olmadığı için ilk içe aktarımda
+kelimeler `pending` başlar. Aşağıdaki yerel etkinleştirme komutu bu kaynağın
+bekleyen kelimelerini `ok` yapar; üretilen seviye adayları admin incelemesinden
+geçer.
 
 ```bash
 python3 scripts/orbit_build_zemberek_pool.py
@@ -56,7 +78,7 @@ python3 scripts/orbit_import_words.py --source words/orbit-curated-v1.tsv --appl
 python3 scripts/orbit_zemberek_candidates.py
 ```
 
-Çıktılar `zemberek-candidates.tsv`, `zemberek-review-a1.tsv` ve `zemberek-report.json` dosyalarıdır. Çalışan MongoDB'deki mevcut kayıtlarla da karşılaştırmak için `--mongo-uri` ekleyin. Hiçbir kelime bu komutla veritabanına yazılmaz. İncelenecek küçük bir seçkiyi ayrı TSV'ye alın; `cefrSuggestion` yerine editörün doğruladığı `cefrLevel` (A1–C1) alanını yazın. `scripts/orbit_import_words.py` bu dosyayı önce kuru çalıştırır, `--apply` ile yalnız yeni kelimeleri `pending` olarak açar. Ardından yönetici panelinde yazım, anlam, ipucu, zorluk ve hedef kitle uygunluğu incelenip uygun kayıtlar `ok` yapılır. Günlük ve Battle üreticileri yalnız `ok` ve CEFR bilgisi bulunan kelimeleri kullanır.
+Çıktılar `zemberek-candidates.tsv`, `zemberek-review-a1.tsv` ve `zemberek-report.json` dosyalarıdır. Çalışan MongoDB'deki mevcut kayıtlarla da karşılaştırmak için `--mongo-uri` ekleyin. Hiçbir kelime bu komutla veritabanına yazılmaz. İncelenecek küçük bir seçkiyi ayrı TSV'ye alın; `cefrSuggestion` yerine editörün doğruladığı `cefrLevel` (A1–C1) alanını yazın. `scripts/orbit_import_words.py` bu dosyayı önce kuru çalıştırır, `--apply` ile yalnız yeni kelimeleri `pending` olarak açar. Ardından yönetici panelinde yazım, anlam, ipucu, zorluk ve hedef kitle uygunluğu incelenip uygun kayıtlar `ok` yapılır. Günlük ve Battle üreticileri etkinleştirilmiş `ok` kayıtların zorluk `tier` değerini kullanır; CEFR etiketi zorunlu değildir.
 
 ### 10.674 adayın proje kaynaklarıyla incelemesi
 
@@ -66,7 +88,7 @@ python3 scripts/orbit_zemberek_candidates.py
 python3 scripts/orbit_review_candidates.py
 ```
 
-İpuçları `battle-clues.json` dosyasında ve lisans notu `BATTLE_CLUES_LICENSE.md` içindedir. Yeni TDK anlamı veya ipucu alınmamıştır. Uygunluk ve CEFR seviyesi yönetici panelinde son kez kontrol edildikten sonra `ok` durumu verilir.
+İpuçları `battle-clues.json` dosyasında ve lisans notu `BATTLE_CLUES_LICENSE.md` içindedir. Yeni TDK anlamı veya ipucu alınmamıştır. Tarihsel inceleme kaydı canlı havuzu değiştirmez; yayınlanacak seviyenin kelimeleri yönetici panelinde ayrıca kontrol edilmelidir.
 
 ## TDK anlamları
 

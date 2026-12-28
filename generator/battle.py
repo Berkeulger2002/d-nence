@@ -99,7 +99,7 @@ def mongo_word_snapshot(uri):
         words = list(client.get_default_database()["words"].find(
             {"langCode": "tr", "status": "ok", "length": {"$gte": 2, "$lte": 6}},
             {"word": 1, "tier": 1, "cefrLevel": 1, "status": 1, "_id": 0}))
-    return {"words": words, "strictCefr": True}
+    return {"words": words, "strictCefr": False}
 
 
 def _digest(value):
