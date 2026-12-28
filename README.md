@@ -49,3 +49,4 @@ cd ../frontend && npm ci && npm run build && npm test
 ```
 
 Backend test kaynakları derlenir. MongoDB gerektiren entegrasyon testleri yerel konteyner açıldıktan sonra ayrıca çalıştırılmalıdır.
+# d-nence
