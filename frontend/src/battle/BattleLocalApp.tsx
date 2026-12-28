@@ -4,6 +4,7 @@ import { parseLevel } from '../game/game.ts';
 import { completedWordWave, type WordWave } from '../game/gameFlow.ts';
 import candidate from './local-level.json';
 import './battle.css';
+import './battle-bundle.css';
 import {
   localWinner, playLocalMove, startLocalBattle,
   type LocalBattleState,
@@ -74,11 +75,11 @@ export default function BattleLocalApp() {
   const award = battle.lastAward;
 
   return (
-    <div className="app-shell print-game battle-local">
-      <div className="paper-texture" aria-hidden="true" />
-      <header className="topbar battle-topbar">
-        <a className="brand" href="/" aria-label="Tek oyunculu Orbit'e dön">
-          orbit<span className="brand-period">.</span>
+    <div className="app-shell bundle-battle battle-local">
+      <header className="bundle-mast battle-topbar">
+        <a className="bundle-brand" href="/" aria-label="Tek oyunculu Orbit'e dön">
+          <span className="bundle-brandmark" aria-hidden="true">◎</span>
+          <span><strong>orb<span>i</span>t</strong><small>Kelime oyunu</small></span>
         </a>
         <div className="battle-header-actions">
           <span className="battle-local-badge">Yerel deneme</span>

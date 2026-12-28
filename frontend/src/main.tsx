@@ -5,6 +5,7 @@ import AdminApp from './admin/AdminApp.tsx';
 import './styles.css';
 import './print-theme.css';
 import './bundle-theme.css';
+import './viewport.css';
 
 const path = window.location.pathname;
 const localBattle = import.meta.env.DEV &&

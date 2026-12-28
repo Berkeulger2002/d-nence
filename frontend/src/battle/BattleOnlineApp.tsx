@@ -14,6 +14,7 @@ import { acceptBattleView } from './acceptBattleView.ts';
 import BattleReplay, { availableReplayEvents } from './BattleReplay.tsx';
 import { playBattleTick, playBattleTurn, unlockBattleSound } from './battleSound.ts';
 import './battle.css';
+import './battle-bundle.css';
 
 type ReceivedBattleView = BattleView & { receivedAt: number };
 
@@ -410,13 +411,13 @@ export default function BattleOnlineApp() {
   const canAcceptInvite = !match || match.status === 'CANCELLED'
       || match.status === 'FINISHED';
 
-  return <div className={`app-shell print-game battle-local battle-online ${playing
+  return <div className={`app-shell bundle-battle battle-local battle-online ${playing
       ? `battle-online--active battle-online--turn-${match.turnSeat} ${yourTurn ? 'battle-online--your-turn' : 'battle-online--opponent-turn'}`
       : match?.status === 'FINISHED' ? 'battle-online--finished' : ''} ${wordWave?.sequence === match?.version ? 'battle-online--word-wave' : ''}`}>
-    <div className="paper-texture" aria-hidden="true" />
-    <header className="topbar battle-topbar">
-      <a className="brand" href="/" aria-label="Tek oyunculu Orbit'e dön">
-        orbit<span className="brand-period">.</span>
+    <header className="bundle-mast battle-topbar">
+      <a className="bundle-brand" href="/" aria-label="Tek oyunculu Orbit'e dön">
+        <span className="bundle-brandmark" aria-hidden="true">◎</span>
+        <span><strong>orb<span>i</span>t</strong><small>Kelime oyunu</small></span>
       </a>
       <div className="battle-header-actions"><span className="battle-local-badge">Battle</span>
         <a href="/">Tek oyunculu oyuna dön ↗</a></div>

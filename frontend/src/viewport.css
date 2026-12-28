@@ -1,0 +1,221 @@
+/* Keep the daily puzzle and its controls within the visible viewport. */
+.bundle-game {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: clamp(5px, 1dvh, 10px);
+  height: 100dvh;
+  min-height: 0;
+  overflow: hidden;
+  padding: max(6px, env(safe-area-inset-top)) clamp(8px, 2vw, 20px)
+    max(6px, env(safe-area-inset-bottom));
+}
+
+.bundle-mast {
+  width: min(100%, 1130px);
+  margin: 0 auto;
+}
+
+.bundle-layout {
+  width: min(100%, 1130px);
+  height: 100%;
+  min-height: 0;
+  margin: 0 auto;
+  align-items: stretch;
+}
+
+.bundle-rail {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.bundle-phone {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+
+.bundle-phone-top {
+  flex: none;
+  padding: 11px 16px 9px;
+}
+
+.bundle-overline { font-size: 9px; }
+.bundle-issue { padding: 4px 7px; }
+.bundle-title-row { margin-top: 7px; }
+.bundle-title-row h2 { font-size: clamp(19px, 2.3vw, 24px); }
+.bundle-title-row p { margin-top: 3px; }
+.bundle-streak { padding: 5px 8px; }
+.bundle-tabs { margin-top: 9px; padding: 3px; }
+.bundle-tab { padding: 7px 4px; }
+
+.bundle-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+  padding: 10px 16px;
+}
+
+.bundle-content .center-message { flex: 1; min-height: 0; }
+.bundle-game-heading { flex: none; margin-bottom: 6px; }
+.bundle-status-bar { flex: none; gap: 7px; }
+.bundle-metric { padding: 7px 10px; border-radius: 11px; }
+.bundle-metric strong { font-size: 17px; }
+.bundle-progress { flex: none; height: 4px; margin: 7px 0 8px; }
+
+.bundle-board-wrap {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  padding: 8px;
+}
+
+.bundle-board-wrap .board-wrap {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  width: 100%;
+}
+
+.bundle-board-wrap .board {
+  width: auto;
+  height: 100%;
+  max-width: min(100%, 344px);
+  max-height: 344px;
+  aspect-ratio: var(--cols) / var(--rows);
+  grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+  grid-template-rows: repeat(var(--rows), minmax(0, 1fr));
+  gap: clamp(3px, .6dvh, 6px);
+}
+
+.bundle-board-wrap > p { flex: none; margin: 6px 0 0; font-size: 10px; }
+.bundle-legend { flex: none; gap: 9px; margin: 7px 0 5px; }
+.bundle-notice { flex: none; min-height: 22px; padding: 2px 8px; font-size: 11px; }
+.bundle-action-row { flex: none; margin-top: 4px; }
+.bundle-action-row .primary-button,
+.bundle-action-row .secondary-button { min-height: 36px; padding: 8px 12px; }
+.bundle-bottom,
+.bundle-demo-note { display: none; }
+
+@media (max-width: 800px) {
+  .bundle-layout { display: block; }
+  .bundle-phone { max-width: 564px; }
+  .bundle-game { padding-inline: 6px; }
+}
+
+@media (max-height: 740px) {
+  .bundle-game { gap: 4px; padding-block: max(4px, env(safe-area-inset-top)) max(4px, env(safe-area-inset-bottom)); }
+  .bundle-brandmark { width: 34px; height: 34px; font-size: 23px; }
+  .bundle-brand strong { font-size: 21px; }
+  .bundle-chip { padding: 6px 9px; }
+  .bundle-help-button { width: 34px; height: 34px; }
+  .bundle-phone-top { padding-block: 7px; }
+  .bundle-title-row p,
+  .bundle-streak,
+  .bundle-rail-card { display: none; }
+  .bundle-tabs { margin-top: 6px; }
+  .bundle-tab { padding-block: 5px; }
+  .bundle-content { padding-block: 7px; }
+  .bundle-game-heading small,
+  .bundle-board-wrap > p { display: none; }
+  .bundle-legend { margin-block: 5px 2px; }
+}
+
+@media (max-height: 610px) {
+  .bundle-overline,
+  .bundle-game-heading,
+  .bundle-legend { display: none; }
+  .bundle-title-row { margin-top: 0; }
+  .bundle-title-row h2 { font-size: 18px; }
+  .bundle-content { padding-block: 5px; }
+  .bundle-board-wrap { padding: 4px; }
+  .bundle-notice { min-height: 18px; }
+}
+
+@media (max-height: 650px) {
+  .bundle-game .tutorial--guided,
+  .bundle-game .archive-dialog {
+    height: calc(100dvh - 12px);
+    max-height: none;
+  }
+
+  .bundle-game .tutorial-header { padding: 7px 12px; }
+  .bundle-game .tutorial-kicker { font-size: 10px; }
+  .bundle-game .tutorial-skip { min-height: 34px; padding: 5px 7px; font-size: 11px; }
+  .bundle-game .tutorial-footer { padding: 7px 12px; }
+  .bundle-game .tutorial-next { min-height: 36px; padding: 6px 10px; font-size: 12px; }
+
+  .bundle-game .tutorial-content--guided {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+    min-height: 0;
+    overflow: hidden;
+    padding: 8px 12px;
+  }
+
+  .bundle-game .tutorial-count { flex: none; font-size: 10px; }
+  .bundle-game .tutorial-content--guided h2 { flex: none; margin: 0; font-size: 18px; }
+  .bundle-game .tutorial-lead { flex: none; margin: 0; font-size: 12px; line-height: 1.3; }
+  .bundle-game .tutorial-board {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+    width: min(100%, 220px);
+    min-height: 0;
+    margin: 0 auto;
+    padding: 4px;
+  }
+
+  .bundle-game .tutorial-board .board-wrap { height: 100%; min-height: 0; }
+  .bundle-game .tutorial-board .board {
+    width: auto;
+    height: 100%;
+    max-width: 100%;
+    aspect-ratio: var(--cols) / var(--rows);
+    grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+    grid-template-rows: repeat(var(--rows), minmax(0, 1fr));
+    gap: 4px;
+  }
+
+  .bundle-game .tutorial-board .cell { min-width: 0; min-height: 0; font-size: 20px; }
+  .bundle-game .tutorial-feedback { flex: none; min-height: 0; margin: 0; font-size: 11px; line-height: 1.25; }
+  .bundle-game .tutorial-mini-legend { flex: none; justify-content: center; gap: 3px 7px; margin: 0; font-size: 10px; }
+  .bundle-game .tutorial-mini-legend .legend-dot { width: 15px; height: 15px; }
+  .bundle-game .tutorial-caption { flex: none; margin: 0; font-size: 10px; line-height: 1.2; }
+
+  .bundle-game .archive-content {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    overflow: hidden;
+    padding: 8px 10px;
+  }
+
+  .bundle-game .archive-content h2 { font-size: 21px; }
+  .bundle-game .archive-content > p { margin-bottom: 6px; font-size: 11px; }
+  .bundle-game .archive-toolbar { margin-bottom: 5px; }
+  .bundle-game .archive-toolbar button { min-height: 34px; padding: 5px 7px; font-size: 11px; }
+  .bundle-game .archive-week { gap: 2px; margin-bottom: 5px; padding: 2px 0; }
+  .bundle-game .archive-week strong { font-size: 11px; }
+  .bundle-game .archive-week button { width: 32px; height: 32px; font-size: 21px; }
+  .bundle-game .archive-days { flex: 1; min-height: 0; gap: 4px; grid-auto-rows: minmax(0, 1fr); }
+  .bundle-game .archive-day { min-height: 0; gap: 1px; padding: 3px; }
+  .bundle-game .archive-day span,
+  .bundle-game .archive-day em { font-size: 10px; }
+  .bundle-game .archive-day strong { font-size: 13px; }
+
+  .bundle-game .modal:not(.reward-modal) { max-height: calc(100dvh - 12px); overflow: hidden; padding: 16px; }
+  .bundle-game .modal:not(.reward-modal) h2 { font-size: 20px; }
+  .bundle-game .stat-grid { gap: 6px; margin: 10px 0; }
+  .bundle-game .stat-grid div { padding: 8px; }
+}
