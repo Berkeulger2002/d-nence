@@ -4,9 +4,8 @@ export const apiBase =
     (import.meta.env.VITE_ORBIT_API_BASE_URL as string | undefined)
         ?.replace(/\/$/, '') || '';
 
-export const isDemo = !apiBase;
-const localApiProxy = import.meta.env.DEV
-    && import.meta.env.VITE_ORBIT_ADMIN_PROXY === 'true';
+const localApiProxy = import.meta.env.DEV;
+export const isDemo = !apiBase && !localApiProxy;
 
 export function isArchiveIstanbulDay(date: string, now = new Date()): boolean {
   const parts = new Intl.DateTimeFormat('en-US', {
