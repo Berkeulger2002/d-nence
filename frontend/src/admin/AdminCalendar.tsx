@@ -8,8 +8,7 @@ export type CalendarDay = {
   revision: number | null;
 };
 
-const localProxy = import.meta.env.DEV
-  && import.meta.env.VITE_ORBIT_ADMIN_PROXY === 'true';
+const localProxy = import.meta.env.DEV;
 const labels: Record<CalendarDay['state'], string> = {
   MISSING: 'Eksik', DRAFT: 'Taslak', APPROVED: 'Onaylı', LIVE: 'Yayında',
 };

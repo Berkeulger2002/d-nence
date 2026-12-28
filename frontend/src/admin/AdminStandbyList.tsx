@@ -3,7 +3,7 @@ import { apiBase } from '../api.ts';
 import type { CalendarDay } from './AdminCalendar.tsx';
 
 const localAdminProxy =
-    import.meta.env.DEV && import.meta.env.VITE_ORBIT_ADMIN_PROXY === 'true';
+    import.meta.env.DEV;
 
 type Cell = { id: number; x: number; y: number };
 type Word = { id: number; dir: 'H' | 'V'; cells: number[] };

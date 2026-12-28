@@ -1,8 +1,7 @@
 import { useEffect, useState } from 'react';
 import { apiBase } from '../api.ts';
 
-const localAdminProxy = import.meta.env.DEV
-  && import.meta.env.VITE_ORBIT_ADMIN_PROXY === 'true';
+const localAdminProxy = import.meta.env.DEV;
 const pageSize = 20;
 
 type MatchStatus = 'FINISHED' | 'ACTIVE';

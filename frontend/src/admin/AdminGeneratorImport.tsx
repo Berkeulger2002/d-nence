@@ -4,7 +4,7 @@ import AdminCandidatePlay from './AdminCandidatePlay.tsx';
 import type { CalendarDay } from './AdminCalendar.tsx';
 
 const localAdminProxy =
-    import.meta.env.DEV && import.meta.env.VITE_ORBIT_ADMIN_PROXY === 'true';
+    import.meta.env.DEV;
 const localGenerator = import.meta.env.DEV;
 const stagingGenerator = import.meta.env.VITE_ORBIT_STAGING_GENERATOR === 'true';
 const previousShapesKey = 'orbit:previous-candidate-shapes';

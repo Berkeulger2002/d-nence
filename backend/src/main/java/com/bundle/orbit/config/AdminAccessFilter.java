@@ -5,6 +5,7 @@ import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import org.springframework.beans.factory.annotation.Value;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.core.Ordered;
 import org.springframework.core.annotation.Order;
 import org.springframework.stereotype.Component;
@@ -20,11 +21,19 @@ import java.security.MessageDigest;
 public class AdminAccessFilter extends OncePerRequestFilter {
 
     private final String adminToken;
+    private final boolean localNoToken;
 
+    @Autowired
     public AdminAccessFilter(
-            @Value("${ORBIT_ADMIN_TOKEN:}") String adminToken
+            @Value("${ORBIT_ADMIN_TOKEN:}") String adminToken,
+            @Value("${orbit.admin.local-no-token:false}") boolean localNoToken
     ) {
         this.adminToken = adminToken;
+        this.localNoToken = localNoToken;
+    }
+
+    public AdminAccessFilter(String adminToken) {
+        this(adminToken, false);
     }
 
     @Override
@@ -45,6 +54,10 @@ public class AdminAccessFilter extends OncePerRequestFilter {
             HttpServletResponse response,
             FilterChain chain
     ) throws ServletException, IOException {
+        if (localNoToken && isLoopback(request.getRemoteAddr())) {
+            chain.doFilter(request, response);
+            return;
+        }
         if (adminToken.isBlank()) {
             reject(response, HttpServletResponse.SC_SERVICE_UNAVAILABLE,
                     "ADMIN_NOT_CONFIGURED");
@@ -63,6 +76,12 @@ public class AdminAccessFilter extends OncePerRequestFilter {
         }
 
         chain.doFilter(request, response);
+    }
+
+    private boolean isLoopback(String address) {
+        return "127.0.0.1".equals(address) || "::1".equals(address)
+                || "0:0:0:0:0:0:0:1".equals(address)
+                || "::ffff:127.0.0.1".equals(address);
     }
 
     private void reject(

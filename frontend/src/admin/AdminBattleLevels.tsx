@@ -3,8 +3,7 @@ import { apiBase } from '../api.ts';
 import type { Level } from '../game/game.ts';
 import AdminCandidatePlay from './AdminCandidatePlay.tsx';
 
-const localAdminProxy = import.meta.env.DEV
-  && import.meta.env.VITE_ORBIT_ADMIN_PROXY === 'true';
+const localAdminProxy = import.meta.env.DEV;
 const localGenerator = import.meta.env.DEV;
 const stagingGenerator = import.meta.env.VITE_ORBIT_STAGING_GENERATOR === 'true';
 

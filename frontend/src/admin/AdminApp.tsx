@@ -8,8 +8,7 @@ import AdminCalendar, { type CalendarDay } from './AdminCalendar.tsx';
 import AdminBattleLevels from './AdminBattleLevels.tsx';
 import AdminBattleMatches from './AdminBattleMatches.tsx';
 
-const localAdminProxy = import.meta.env.DEV
-  && import.meta.env.VITE_ORBIT_ADMIN_PROXY === 'true';
+const localAdminProxy = import.meta.env.DEV;
 
 export default function AdminApp() {
   const [token, setToken] = useState('');
