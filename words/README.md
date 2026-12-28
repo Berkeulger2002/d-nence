@@ -21,6 +21,25 @@ incelenmelidir. Üreticiler `ok` kayıtların `tier` değerini kullanır; eski g
 sürdürür. 7 harfli kayıtlar Mongo havuzunda bulunur ama eski tahta şablonlarına
 girmez. Bu işlem TDK'ye istek atmaz.
 
+## Eski Orbit kelimelerini birleştirme
+
+`orbit-curated-v1-review.json` içindeki onaylı 590 kelime ile ipuçlu eski
+Battle havuzundan seçilmiş `orbit-reviewed-v2.tsv` kelimeleri yerel Mongo'ya
+birleştirilir. Kürasyon zorluğu önceliklidir. `orbit-a1-c1-draft.tsv` içindeki
+çelişkisiz etiketler yalnız **zaten var olan** kelimelerin oyun `tier` değerini
+hesaplamak için kullanılır; `cefrLevel` alanına yazılmaz. Engellenmiş kayıtlar
+korunur. İlk komut kuru çalışma yapar; ikincisi değişecek kayıtları önce
+`/private/tmp` altında yedekleyip sonra yazar.
+
+```bash
+.venv/bin/python scripts/orbit_merge_legacy_words.py
+.venv/bin/python scripts/orbit_merge_legacy_words.py --apply
+```
+
+Bu işlem kolay ve orta havuzu eski insan seçkisiyle büyütür. Kaynaklarda
+olmayan yeni kelimelere yalnız uzunluk veya tahminî sıklıkla kolay etiketi
+verilmez. Yayınlanacak tahta adayları admin tarafından incelenmelidir.
+
 ## GDD 10.3 ve 2–7 harfli geniş havuz
 
 `Orbit_GDD_v0.1` bölüm 10.3, Zemberek ana sözlüğünü, beş Zemberek dışlama
@@ -82,7 +101,7 @@ python3 scripts/orbit_zemberek_candidates.py
 
 ### 10.674 adayın proje kaynaklarıyla incelemesi
 
-`scripts/orbit_review_candidates.py`, eski 3–6 harfli adayları mevcut CEFR taslağı, açık dışlama/çelişki listeleri, paketlenmiş 100 Battle bulmacası ve mevcut ipuçlarıyla karşılaştırır. O seçkideki 395 kelimenin **her biri** Battle havuzunda zaten kullanılmıştır; ipucu ve çelişkisiz CEFR taslağı vardır. `zemberek-review-decisions.tsv` her adayın eski kararını ve gerekçesini, `zemberek-review-report.json` toplamları içerir. 10.278 aday ek kanıt ve editör incelemesi için bekler; açık dışlama listesindeki 1 aday engellidir. Bu eski seçim yeni GDD dışlama kaynaklarını kullanmaz: 395 kelimenin 128'i yeni dışlama listelerine takılır. `orbit-reviewed-v2.tsv` tarihsel inceleme kaydıdır; **güncel toplu içe aktarma için kullanılmamalıdır**. GDD dışlamalarıyla homonim olan sözcükler ayrı editör değerlendirmesi ister.
+`scripts/orbit_review_candidates.py`, eski 3–6 harfli adayları mevcut CEFR taslağı, açık dışlama/çelişki listeleri, paketlenmiş 100 Battle bulmacası ve mevcut ipuçlarıyla karşılaştırır. O seçkideki 395 kelimenin **her biri** Battle havuzunda zaten kullanılmıştır; ipucu ve çelişkisiz CEFR taslağı vardır. `zemberek-review-decisions.tsv` her adayın eski kararını ve gerekçesini, `zemberek-review-report.json` toplamları içerir. 10.278 aday ek kanıt ve editör incelemesi için bekler; açık dışlama listesindeki 1 aday engellidir. Bu eski seçim yeni GDD dışlama kaynaklarını kullanmaz: 395 kelimenin 128'i yeni dışlama listelerine takılır. `orbit-reviewed-v2.tsv` tarihsel inceleme kaydıdır; ham dosyanın genel içe aktarıcısıyla doğrudan yüklenmesi uygun değildir. Yukarıdaki birleştirme komutu eski Battle kelimelerini bu kayıt üzerinden seçerek ekler. GDD dışlamalarıyla homonim olan sözcükler yayın öncesinde ayrı editör değerlendirmesi ister.
 
 ```bash
 python3 scripts/orbit_review_candidates.py
