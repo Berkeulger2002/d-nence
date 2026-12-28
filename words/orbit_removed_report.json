@@ -1,0 +1,281 @@
+{
+  "input_total": 12701,
+  "kept_total": 12540,
+  "removed_total": 161,
+  "length_distribution": {
+    "2": 34,
+    "3": 573,
+    "4": 1431,
+    "5": 3556,
+    "6": 3584,
+    "7": 3362
+  },
+  "removed_by_reason": {
+    "profanity_or_adult": [
+      "ABAZAN",
+      "AM",
+      "ANAL",
+      "ANÜS",
+      "BOK",
+      "BOKTAN",
+      "BOMBOK",
+      "CÜNÜP",
+      "CİNSEL",
+      "DEYYUS",
+      "DÖL",
+      "DÜMBÜK",
+      "ENSEST",
+      "EROTİK",
+      "EROTİZM",
+      "FAHİŞE",
+      "FUHUŞ",
+      "GODOŞ",
+      "GÖT",
+      "HUSYE",
+      "KAHPE",
+      "KALTAK",
+      "KAVAT",
+      "KAZBOKU",
+      "KONDOM",
+      "LİBİDO",
+      "LİVATA",
+      "MAKAT",
+      "MENİ",
+      "ORGAZM",
+      "OROSPU",
+      "OSURGAN",
+      "OSURMAK",
+      "OSURUK",
+      "PENİS",
+      "PORNO",
+      "PROSTAT",
+      "PUŞT",
+      "PİÇ",
+      "SEKS",
+      "SEKSÜEL",
+      "SEKSİ",
+      "SIÇMAK",
+      "SPERM",
+      "SPERMA",
+      "SÜRTÜK",
+      "SİDİK",
+      "SİFİLİS",
+      "SİK",
+      "SİKMEK",
+      "TAŞAK",
+      "TECAVÜZ",
+      "TELEKIZ",
+      "TERES",
+      "TESTİS",
+      "VAGİNA",
+      "VAJİNA",
+      "VAJİNAL",
+      "VULVA",
+      "YARAK",
+      "YAVŞAK",
+      "YELLOZ",
+      "ZAMPARA",
+      "ZEKER",
+      "ZENCİ",
+      "ZÜHREVİ",
+      "ZİFAF",
+      "ZİNA",
+      "ÇÜK",
+      "ÇİŞ",
+      "ÇİŞİK",
+      "İBNE",
+      "İNTİHAR",
+      "İSTİFRA",
+      "İSTİMNA",
+      "İŞEMEK",
+      "ŞEHVET",
+      "ŞERÇ",
+      "ŞILLIK"
+    ],
+    "broken_or_unsuitable": [
+      "ALGLER",
+      "AMİPLER",
+      "ATARİ",
+      "BOALAR",
+      "BOVLİNG",
+      "BİTLER",
+      "CASTİNG",
+      "CC",
+      "CENTER",
+      "CHANGE",
+      "CHARTER",
+      "CHAT",
+      "FANTA",
+      "FİTNESS",
+      "HACKER",
+      "JOGGİNG",
+      "KENELER",
+      "LEASİNG",
+      "LİGHT",
+      "MESH",
+      "MOUSE",
+      "NESKAFE",
+      "OPARLÖR",
+      "PH",
+      "PUZZLE",
+      "PİRELER",
+      "STEYŞIN",
+      "STRATEJ",
+      "STİCKER",
+      "SİKALAR",
+      "SİNGLE",
+      "TIRIŞKA",
+      "TOLKŞOV",
+      "TROPLAR",
+      "TVİST",
+      "UFKUİŞ",
+      "ÇUCU",
+      "ÇUHÇUH",
+      "İPSİLER",
+      "İÇİİŞ",
+      "ŞEŞBEŞ",
+      "ŞEŞPER",
+      "ŞEŞYEK",
+      "ŞEŞÜDÜ",
+      "ŞEŞÜSE",
+      "ŞEŞİDÜ",
+      "ŞOROLO",
+      "ŞOROLOP",
+      "ŞİNANAY"
+    ],
+    "duplicate_variant": [
+      {
+        "removed": "AROZÖZ",
+        "kept": "ARAZÖZ"
+      },
+      {
+        "removed": "ATELYE",
+        "kept": "ATÖLYE"
+      },
+      {
+        "removed": "BEYSBOL",
+        "kept": "BEYZBOL"
+      },
+      {
+        "removed": "FLÜOR",
+        "kept": "FLOR"
+      },
+      {
+        "removed": "FLÜORÜR",
+        "kept": "FLORÜR"
+      },
+      {
+        "removed": "FLÜORİN",
+        "kept": "FLORİN"
+      },
+      {
+        "removed": "FRÜKTOZ",
+        "kept": "FRUKTOZ"
+      },
+      {
+        "removed": "GAZOYL",
+        "kept": "GAZOİL"
+      },
+      {
+        "removed": "GLUKOZ",
+        "kept": "GLİKOZ"
+      },
+      {
+        "removed": "HANÜMAN",
+        "kept": "HANUMAN"
+      },
+      {
+        "removed": "HIDİV",
+        "kept": "HİDİV"
+      },
+      {
+        "removed": "IZTIRAR",
+        "kept": "ISTIRAR"
+      },
+      {
+        "removed": "LOĞUSA",
+        "kept": "LOHUSA"
+      },
+      {
+        "removed": "MANÜEL",
+        "kept": "MANUEL"
+      },
+      {
+        "removed": "MUBAYAA",
+        "kept": "MÜBAYAA"
+      },
+      {
+        "removed": "MÖNÜ",
+        "kept": "MENÜ"
+      },
+      {
+        "removed": "NIKRİS",
+        "kept": "NİKRİS"
+      },
+      {
+        "removed": "NIŞADIR",
+        "kept": "NİŞADIR"
+      },
+      {
+        "removed": "NODUL",
+        "kept": "NODÜL"
+      },
+      {
+        "removed": "PEELİNG",
+        "kept": "PİLİNG"
+      },
+      {
+        "removed": "RATİNG",
+        "kept": "REYTİNG"
+      },
+      {
+        "removed": "SUTYEN",
+        "kept": "SÜTYEN"
+      },
+      {
+        "removed": "SİLUET",
+        "kept": "SİLÜET"
+      },
+      {
+        "removed": "TESBİH",
+        "kept": "TESPİH"
+      },
+      {
+        "removed": "TEZKİRE",
+        "kept": "TEZKERE"
+      },
+      {
+        "removed": "TRİAS",
+        "kept": "TRİYAS"
+      },
+      {
+        "removed": "TÜRKUAZ",
+        "kept": "TURKUAZ"
+      },
+      {
+        "removed": "VİRTÜOZ",
+        "kept": "VİRTÜÖZ"
+      },
+      {
+        "removed": "ÇUPRA",
+        "kept": "ÇİPURA"
+      },
+      {
+        "removed": "ÇİNAKOP",
+        "kept": "ÇİNEKOP"
+      },
+      {
+        "removed": "İNTERN",
+        "kept": "İNTÖRN"
+      },
+      {
+        "removed": "İSTADYA",
+        "kept": "STADYA"
+      },
+      {
+        "removed": "NENE",
+        "kept": "NİNE"
+      }
+    ]
+  }
+}

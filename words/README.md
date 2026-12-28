@@ -1,5 +1,45 @@
 # Orbit başlangıç kelimeleri
 
+## 2026-12-28 kelime elemesi ve CEFR incelemesi
+
+Kullanıcının `orbit_removed_report.json` raporundaki 161 kelime yerel MongoDB'den
+çıkarıldı. Tam kayıt yedeği silmeden önce `/private/tmp` altına JSONL olarak
+alındı. `orbit_review_candidates.json` içindeki 1.103 farklı kelime yalnızca
+yazım ilişkileri nedeniyle ek inceleme adayıdır; bu listede görünmek otomatik
+olarak silinme veya engellenme gerekçesi değildir.
+
+`orbit_cefr_review.json` kalan 12.540 kelimeyi içerir. `zipf` ve `freq_hint`
+wordfreq Türkçe verisinden hesaplanan **ön eleme ipuçlarıdır**. Puan 0 ise
+`NO_DATA` yazılır; sıklık verisi bulunmayan kelime C2 kabul edilmez.
+`draft_suggestion` eski, doğrulanmamış A1-C1 taslağıdır. `review_flags`
+benzer yazım ve ek biçimi kontrollerini taşır. `pos` bütün kelimelerde
+Türkçe sözcük türüdür. `cefrLevel` yalnız doğrulanmış seviye için ayrılmıştır:
+kullanıcının açık örnek çizelgesindeki 51 kelime etiketlenmiştir; bunların 8
+`C2_DROP` örneği veritabanında `blocked` durumundadır. Kalan 12.489 kelimenin
+`cefrLevel` alanı boş bırakılmıştır.
+Gündelik kullanım, somutluk, konu alanı, ipucunda kullanılacak anlam ve
+oyuna uygunluk sözcük başına incelenmeden bu ipuçları kesin etiket olarak
+MongoDB'ye yazılmaz. Mevcut `tier` değerleri bu inceleme tamamlanıncaya
+kadar önceki geçici sınıflandırmayı yansıtır.
+
+```bash
+.venv/bin/python -m pip install -r generator/requirements.txt
+.venv/bin/python scripts/orbit_remove_report_words.py
+.venv/bin/python scripts/orbit_remove_report_words.py --apply
+.venv/bin/python scripts/orbit_prepare_cefr_review.py
+.venv/bin/python scripts/orbit_apply_cefr_labels.py
+.venv/bin/python scripts/orbit_apply_cefr_labels.py --apply
+```
+
+İlk çıkarma komutu kuru çalışmadır; `--apply` tam kayıt yedeği aldıktan sonra
+rapordaki kelimeleri siler. Tekrar çalıştırıldığında yeni silme yapmaz.
+İnceleme komutu MongoDB'yi yalnız okur ve `orbit_cefr_review.json` dosyasını
+yeniden üretir. Elle doldurulmuş dosyanın üzerine yazmadan önce yedek alın.
+Son iki komut, inceleme JSON dosyasındaki `cefrLevel` etiketlerini önce kuru
+çalışmayla gösterir, sonra tam kayıt yedeği alarak MongoDB’ye uygular. Dosya
+MongoDB kelimeleriyle birebir aynı sözcükleri ve satır sayısını taşımalıdır.
+`C2_DROP` kelimeler engellenir; boş etiketler değiştirilmez.
+
 ## Yerel üretim havuzunu etkinleştirme
 
 Admin panelindeki eski günlük/Battle üreticileri yalnız `status: ok` kayıtları
