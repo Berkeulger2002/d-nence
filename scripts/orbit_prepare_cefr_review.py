@@ -21,7 +21,9 @@ from scripts.orbit_build_zemberek_pool import source_words
 
 ROOT = Path(__file__).resolve().parents[1]
 POS_MAP = {"Noun": "isim", "Verb": "fiil", "Adj": "sıfat", "Adv": "zarf",
-           "Postp": "edat", "Conj": "bağlaç", "Pron": "zamir", "Interj": "ünlem"}
+           "Postp": "edat", "Conj": "bağlaç", "Pron": "zamir", "Interj": "ünlem",
+           **{value: value for value in ("isim", "fiil", "sıfat", "zarf", "edat",
+                                         "bağlaç", "zamir", "ünlem")}}
 SPECIAL_POS = {"DÖRT": "sıfat", "EĞER": "bağlaç", "GÖRE": "edat", "KİM": "zamir"}
 LOWER = str.maketrans("ABCÇDEFGĞHIİJKLMNOÖPRSŞTUÜVYZÂÎÛ",
                       "abcçdefgğhıijklmnoöprsştuüvyzâîû")
@@ -99,7 +101,7 @@ def main(argv=None):
                             .read_text(encoding="utf-8"))
     with MongoClient(local_uri(args.mongo_uri), serverSelectionTimeoutMS=5000) as client:
         docs = list(client.get_default_database().words.find(
-            {"langCode": "tr"}, {"word": 1, "cefrLevel": 1, "status": 1, "pos": 1, "_id": 0}))
+            {"langCode": "tr"}, {"word": 1, "cefrLevel": 1, "classificationConfidence": 1, "status": 1, "pos": 1, "_id": 0}))
     names = {doc["word"] for doc in docs}
     if not references.keys() <= names:
         raise ValueError("Referans kelime MongoDB'de bulunamadı")
@@ -116,7 +118,8 @@ def main(argv=None):
         pos = SPECIAL_POS.get(word) or POS_MAP.get(raw_pos)
         if pos is None:
             raise ValueError(f"Sözcük türü belirlenemedi: {word} ({raw_pos})")
-        level = references.get(word) or doc.get("cefrLevel")
+        level = references.get(word) or (doc.get("cefrLevel")
+                if doc.get("classificationConfidence") not in {"low", "medium"} else None)
         status = "blocked" if level == "C2_DROP" else doc.get("status")
         rows.append({"word": word, "pos": pos, "cefrLevel": level,
                      "zipf": zipf, "freq_hint": initial_band(zipf),

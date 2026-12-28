@@ -68,6 +68,10 @@ def main(argv=None):
                        if row["status"] == "blocked" else None} if level != "C2_DROP" else
                       {"cefrLevel": "C2_DROP", "tier": None, "status": "blocked",
                        "blockReason": row.get("blockReason") or "C2_DROP: oyun için uygun değil"})
+            fields["pos"] = row["pos"]
+            if row.get("classificationBasis"):
+                fields["classificationBasis"] = row["classificationBasis"]
+                fields["classificationConfidence"] = row["classificationConfidence"]
             if any(old.get(key) != value for key, value in fields.items()):
                 changed.append((old, fields))
         summary = {"apply": args.apply, "rows": len(rows),

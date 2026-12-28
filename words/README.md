@@ -1,44 +1,42 @@
 # Orbit başlangıç kelimeleri
 
-## 2026-12-28 kelime elemesi ve CEFR incelemesi
+## Güncel kelime havuzu ve yaklaşık seviyeler
 
-Kullanıcının `orbit_removed_report.json` raporundaki 161 kelime yerel MongoDB'den
-çıkarıldı. Tam kayıt yedeği silmeden önce `/private/tmp` altına JSONL olarak
-alındı. `orbit_review_candidates.json` içindeki 1.103 farklı kelime yalnızca
-yazım ilişkileri nedeniyle ek inceleme adayıdır; bu listede görünmek otomatik
-olarak silinme veya engellenme gerekçesi değildir.
+Kullanıcının `orbit_removed_report.json` dosyasındaki 161 kelime yedeklenip
+yerel MongoDB'den çıkarıldı. `orbit_review_candidates.json` 1.103 farklı
+yazım inceleme adayını içerir; benzer yazım tek başına yanlış kelime kanıtı
+değildir. Kalan **12.540 kelimenin tamamı** `orbit_cefr_classified.json` içinde
+aynı yazım ve sırayla bulunur. `pos` Türkçe sözcük türüdür. `cefrLevel` A1,
+A2, B1, B2, C1 veya C2_DROP; `status` A1–C1 için `ok`, C2_DROP için `blocked`.
+MongoDB'de tier 1=A1/A2, 2=B1/B2, 3=C1 olarak kaydedilir; C2_DROP oynanmaz.
 
-`orbit_cefr_review.json` kalan 12.540 kelimeyi içerir. `zipf` ve `freq_hint`
-wordfreq Türkçe verisinden hesaplanan **ön eleme ipuçlarıdır**. Puan 0 ise
-`NO_DATA` yazılır; sıklık verisi bulunmayan kelime C2 kabul edilmez.
-`draft_suggestion` eski, doğrulanmamış A1-C1 taslağıdır. `review_flags`
-benzer yazım ve ek biçimi kontrollerini taşır. `pos` bütün kelimelerde
-Türkçe sözcük türüdür. `cefrLevel` yalnız doğrulanmış seviye için ayrılmıştır:
-kullanıcının açık örnek çizelgesindeki 51 kelime etiketlenmiştir; bunların 8
-`C2_DROP` örneği veritabanında `blocked` durumundadır. Kalan 12.489 kelimenin
-`cefrLevel` alanı boş bırakılmıştır.
-Gündelik kullanım, somutluk, konu alanı, ipucunda kullanılacak anlam ve
-oyuna uygunluk sözcük başına incelenmeden bu ipuçları kesin etiket olarak
-MongoDB'ye yazılmaz. Mevcut `tier` değerleri bu inceleme tamamlanıncaya
-kadar önceki geçici sınıflandırmayı yansıtır.
+Bu sınıflandırma **yaklaşık oyun dengesi etiketi**, doğrulanmış CEFR sözlüğü
+değildir. `classificationBasis` ve `classificationConfidence` her kararın
+kaynağını gösterir. Kullanıcının 51 açık referansı sabittir. Diğerleri eski
+CEFR taslağı, konu örnekleri, Zemberek sözcük türü, biçim işaretleri, açık
+dışlama listesi ve Zipf sıklık ipucuyla tahmin edilir. Harf uzunluğu zorluk
+ölçütü olarak kullanılmaz. Zipf puanı olmayan sözcükler sırf bu nedenle
+C2_DROP yapılmaz. `low` güvenli satırlar özellikle insan incelemesi ister;
+bu etiketlerle üretilen günlük/Battle adayları yayın öncesi incelenmelidir.
+
+`orbit_cefr_review.json` otomatik ipuçlarını ve ilk 51 referansı tutan kaynak
+inceleme dosyasıdır. Tam sınıflandırmayı yeniden üretmek ve veritabanına
+uygulamak için:
 
 ```bash
 .venv/bin/python -m pip install -r generator/requirements.txt
-.venv/bin/python scripts/orbit_remove_report_words.py
-.venv/bin/python scripts/orbit_remove_report_words.py --apply
-.venv/bin/python scripts/orbit_prepare_cefr_review.py
-.venv/bin/python scripts/orbit_apply_cefr_labels.py
-.venv/bin/python scripts/orbit_apply_cefr_labels.py --apply
+.venv/bin/python scripts/orbit_classify_all_words.py
+.venv/bin/python scripts/orbit_apply_cefr_labels.py --input words/orbit_cefr_classified.json
+.venv/bin/python scripts/orbit_apply_cefr_labels.py --input words/orbit_cefr_classified.json --apply
 ```
 
-İlk çıkarma komutu kuru çalışmadır; `--apply` tam kayıt yedeği aldıktan sonra
-rapordaki kelimeleri siler. Tekrar çalıştırıldığında yeni silme yapmaz.
-İnceleme komutu MongoDB'yi yalnız okur ve `orbit_cefr_review.json` dosyasını
-yeniden üretir. Elle doldurulmuş dosyanın üzerine yazmadan önce yedek alın.
-Son iki komut, inceleme JSON dosyasındaki `cefrLevel` etiketlerini önce kuru
-çalışmayla gösterir, sonra tam kayıt yedeği alarak MongoDB’ye uygular. Dosya
-MongoDB kelimeleriyle birebir aynı sözcükleri ve satır sayısını taşımalıdır.
-`C2_DROP` kelimeler engellenir; boş etiketler değiştirilmez.
+Son komut değişecek tam MongoDB kayıtlarını önce `/private/tmp` altında JSONL
+olarak yedekler. JSON kelimeleri ve satır sayısı MongoDB ile birebir
+uyuşmazsa yazmaz. Tekrar uygulama değişiklik üretmez. İnceleme dosyasını
+yeniden oluşturmak için `scripts/orbit_prepare_cefr_review.py` kullanılabilir;
+yaklaşık etiketleri doğrulanmış seviye olarak geri okumaz. Elle düzenlenmiş
+JSON'un üzerine yazmadan önce yedek alın. Eski çıkarma işlemini tekrar
+kontrol etmek için `scripts/orbit_remove_report_words.py` kuru çalıştırılabilir.
 
 ## Yerel üretim havuzunu etkinleştirme
 
@@ -53,9 +51,9 @@ Elle engellenmiş veya başka kaynaktan gelen kayıtları değiştirmez. Uygulam
 .venv/bin/python scripts/orbit_activate_zemberek_pool.py --apply
 ```
 
-Zorluk 1/2/3 sıklık sırasındaki ilk 5.000 / 5.001–15.000 / geri kalan
-kelimeler olarak atanır. Sıklık sırası olmayanlar 3 sayılır. Bu etiketler
-**CEFR değildir**; `cefrLevel` boş kalır. Sıklık sırası olmayan zor kelimelerin
+Bu **eski etkinleştirme komutu**, zorluk 1/2/3 değerini sıklık sırasındaki
+ilk 5.000 / 5.001–15.000 / geri kalan kelimeler olarak atıyordu. Sıklık sırası olmayanlar 3 sayılır. Bu eski etiketler
+**CEFR değildir**; güncel MongoDB etiketleri yukarıdaki yaklaşık sınıflandırmadan gelir. Sıklık sırası olmayan zor kelimelerin
 oyuncu uygunluğu garanti edilmez; yayınlanacak adaylar editörce
 incelenmelidir. Üreticiler `ok` kayıtların `tier` değerini kullanır; eski günlük tahta 3–6, Battle tahta 2–6 harf kullanmayı
 sürdürür. 7 harfli kayıtlar Mongo havuzunda bulunur ama eski tahta şablonlarına
