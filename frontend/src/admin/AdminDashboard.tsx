@@ -29,7 +29,7 @@ type DailyStats = {
 };
 
 async function adminGet<T>(path: string, token: string): Promise<T> {
-  if (!apiBase) throw Error('VITE_ORBIT_API_BASE_URL tanımlı değil.');
+  if (!localAdminProxy && !apiBase) throw Error('VITE_ORBIT_API_BASE_URL tanımlı değil.');
   let response: Response;
   try {
     response = await fetch(`${localAdminProxy ? '' : apiBase}${path}`, {

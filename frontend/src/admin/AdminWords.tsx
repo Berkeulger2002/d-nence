@@ -29,7 +29,7 @@ type WordUsage = { word: string; upcomingDates: string[]; spareCount: number };
 
 async function adminRequest<T>(path: string, token: string,
     body?: unknown): Promise<T> {
-  if (!apiBase) throw Error('VITE_ORBIT_API_BASE_URL tanımlı değil.');
+  if (!localAdminProxy && !apiBase) throw Error('VITE_ORBIT_API_BASE_URL tanımlı değil.');
   let response: Response;
   try {
     response = await fetch(`${localAdminProxy ? '' : apiBase}${path}`, {
