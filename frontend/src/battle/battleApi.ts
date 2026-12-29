@@ -29,11 +29,12 @@ export type BattleView = {
   deadlineAt: string | null;
   serverNow: string;
   scores: number[];
+  combos?: number[];
   letters: string[];
   states: CellState[];
   board: Pick<Level, 'cols' | 'rows' | 'cells' | 'words'> | null;
   lastAward: { seat: number; points: number; letters: number;
-    words: number; timeout: boolean; speedBonus: number } | null;
+    words: number; timeout: boolean; speedBonus: number; combo?: number } | null;
   winnerSeat: number | null;
   yourReconnectDeadline: string | null;
   opponentReconnectDeadline: string | null;

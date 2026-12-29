@@ -24,11 +24,8 @@ import org.springframework.web.server.ResponseStatusException;
 @ConditionalOnProperty(name = "orbit.battle.enabled", havingValue = "true")
 public class BattleAdminService {
     private final MongoTemplate mongo;
-    private final BattleLevel pool;
-
-    public BattleAdminService(MongoTemplate mongo, BattleLevel pool) {
+    public BattleAdminService(MongoTemplate mongo) {
         this.mongo = mongo;
-        this.pool = pool;
     }
 
     @EventListener(ApplicationReadyEvent.class)
@@ -41,7 +38,7 @@ public class BattleAdminService {
 
     public List<BattlePublishedLevel> list() {
         return mongo.find(new Query().with(Sort.by(Sort.Direction.DESC, "publishedAt"))
-                .limit(100), BattlePublishedLevel.class);
+                .limit(1000), BattlePublishedLevel.class);
     }
 
     public Validation validate(LevelPayload level, List<String> clues) {
@@ -68,29 +65,36 @@ public class BattleAdminService {
             words.add(word.cells().stream().map(level.solution()::get)
                     .collect(java.util.stream.Collectors.joining()));
         }
+        for (int i = 0; i < words.size(); i++) {
+            if (!BattleClueQuality.useful(clues.get(i), words.get(i))) {
+                throw badRequest("Her kelimeye anlamına dair, cevabı söylemeyen bir ipucu gir.");
+            }
+        }
         if (new HashSet<>(words).size() != words.size()) {
             throw badRequest("Aynı kelime bir bölümde iki kez kullanılamaz.");
         }
-        long approved = mongo.count(Query.query(Criteria.where("langCode").is("tr")
+        List<WordDocument> approved = mongo.find(Query.query(Criteria.where("langCode").is("tr")
                 .and("status").is("ok").and("word").in(words)), WordDocument.class);
-        if (approved != words.size()) {
+        if (approved.size() != words.size()) {
             throw badRequest("Bütün kelimeler onaylı kelime listesinde olmalı.");
         }
+        long easy = approved.stream().filter(word -> Integer.valueOf(1).equals(word.tier())).count();
+        long medium = approved.stream().filter(word -> Integer.valueOf(2).equals(word.tier())).count();
+        long hard = approved.stream().filter(word -> Integer.valueOf(3).equals(word.tier())).count();
+        if (easy != 2 || medium != 3 || hard != 2) {
+            throw badRequest("Battle bölümü 2 kolay, 3 orta ve 2 zor kelime içermeli.");
+        }
         String fingerprint = BattleIdentity.puzzle(level);
-        boolean packagedDuplicate = pool.packaged().stream()
-                .anyMatch(item -> BattleIdentity.puzzle(item.level()).equals(fingerprint));
         boolean savedDuplicate = mongo.exists(Query.query(Criteria.where("fingerprint")
                 .is(fingerprint)), BattlePublishedLevel.class);
-        if (packagedDuplicate || savedDuplicate) {
+        if (savedDuplicate) {
             throw new ResponseStatusException(HttpStatus.CONFLICT,
                     "Bu Battle bulmacası havuzda zaten var.");
         }
         String shape = BattleIdentity.shape(level);
-        boolean packagedShape = pool.packaged().stream()
-                .anyMatch(item -> BattleIdentity.shape(item.level()).equals(shape));
         boolean savedShape = mongo.exists(Query.query(Criteria.where("shapeHash")
                 .is(shape)), BattlePublishedLevel.class);
-        if (packagedShape || savedShape) {
+        if (savedShape) {
             throw new ResponseStatusException(HttpStatus.CONFLICT,
                     "Bu Battle hücre şekli havuzda zaten var; yeni aday üret.");
         }

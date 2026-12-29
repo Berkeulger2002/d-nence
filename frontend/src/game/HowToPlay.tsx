@@ -82,7 +82,7 @@ export default function HowToPlay({ onClose }: Props) {
   return <div className="modal-backdrop tutorial-backdrop">
     <section ref={dialog} className="tutorial tutorial--guided" role="dialog" aria-modal="true" aria-labelledby="tutorial-title">
       <header className="tutorial-header">
-        <span className="tutorial-kicker">ORBIT / NASIL OYNANIR?</span>
+        <span className="tutorial-kicker">DÖNENCE / NASIL OYNANIR?</span>
         <button className="tutorial-skip" type="button" onClick={onClose}>Öğreticiyi geç</button>
       </header>
 

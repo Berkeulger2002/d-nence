@@ -2,7 +2,6 @@ package com.bundle.orbit.battle;
 
 import com.bundle.orbit.game.GameRules;
 import com.bundle.orbit.level.LevelPayload;
-import java.time.Instant;
 import java.util.List;
 import org.junit.jupiter.api.Test;
 
@@ -30,31 +29,26 @@ class BattleRulesTest {
         assertEquals(2, award.words());
         assertEquals(List.of("CAT", "ARE"),
                 BattleRules.completedWords(LEVEL, LEVEL.start(), after));
-        assertEquals(16, award.points());
+        assertEquals(4, award.points());
+        assertEquals(1, award.combo());
         assertEquals(0, BattleRules.score(LEVEL, after, after, 0, SETTINGS).points());
     }
 
     @Test
-    void speedBonusRequiresCorrectLetterAndIsCappedPerMove() {
+    void comboPointsApplyImmediatelyAndResetAfterAZeroLetterMove() {
         var after = GameRules.applySwap(LEVEL.start(), 1, 5);
-        Instant deadline = Instant.parse("2026-12-17T12:00:15Z");
-        Instant start = deadline.minusSeconds(15);
-        var fast = BattleRules.score(LEVEL, LEVEL.start(), after, 0, SETTINGS,
-                deadline, start.plusSeconds(4), false);
-        assertEquals(2, fast.speedBonus());
-        assertEquals(18, fast.points());
-        var middle = BattleRules.score(LEVEL, LEVEL.start(), after, 0, SETTINGS,
-                deadline, start.plusSeconds(8), false);
-        assertEquals(1, middle.speedBonus());
-        assertEquals(17, middle.points());
-        var slow = BattleRules.score(LEVEL, LEVEL.start(), after, 0, SETTINGS,
-                deadline, start.plusSeconds(12), false);
-        assertEquals(0, slow.speedBonus());
-        assertEquals(16, slow.points());
-        assertEquals(0, BattleRules.score(LEVEL, LEVEL.start(), after, 1, SETTINGS,
-                deadline, start.plusSeconds(2), true).speedBonus());
-        assertEquals(0, BattleRules.score(LEVEL, after, after, 0, SETTINGS,
-                deadline, start.plusSeconds(2), false).speedBonus());
+        var first = BattleRules.score(LEVEL, LEVEL.start(), after, 0, SETTINGS, 0);
+        var second = BattleRules.score(LEVEL, LEVEL.start(), after, 0, SETTINGS, 1);
+        var third = BattleRules.score(LEVEL, LEVEL.start(), after, 0, SETTINGS, 2);
+        var miss = BattleRules.score(LEVEL, after, after, 0, SETTINGS, third.combo());
+        var next = BattleRules.score(LEVEL, LEVEL.start(), after, 0, SETTINGS, miss.combo());
+        assertEquals(4, first.points());
+        assertEquals(6, second.points());
+        assertEquals(8, third.points());
+        assertEquals(0, miss.points());
+        assertEquals(0, miss.combo());
+        assertEquals(4, next.points());
+        assertEquals(0, first.speedBonus());
     }
 
     @Test

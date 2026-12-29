@@ -30,7 +30,8 @@ public record BattleView(
         Integer forfeitedSeat,
         String finishReason,
         boolean bonusTurn,
-        List<BattleMatch.TurnEvent> turnHistory
+        List<BattleMatch.TurnEvent> turnHistory,
+        List<Integer> combos
 ) {
     public record OwlHint(int wordId, String clue) { }
     public record Board(int cols, int rows, List<LevelPayload.Cell> cells,

@@ -6,6 +6,8 @@ import './styles.css';
 import './print-theme.css';
 import './bundle-theme.css';
 import './viewport.css';
+import OpeningSplash from './game/components/OpeningSplash.tsx';
+import './game/components/opening-splash.css';
 
 const path = window.location.pathname;
 const localBattle = import.meta.env.DEV &&
@@ -19,8 +21,12 @@ const OnlineBattleApp = import.meta.env.DEV
   : null;
 const onlineBattle = OnlineBattleApp && (path === '/battle' || path === '/battle/');
 
+const openingMode = path === '/admin' || path === '/admin/'
+  ? null : localBattle || onlineBattle ? 'battle' : 'single';
+
 createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
+    {openingMode && <OpeningSplash mode={openingMode} />}
     {path === '/admin' || path === '/admin/'
       ? <AdminApp /> : localBattle && LocalBattleApp
         ? <React.Suspense fallback={<p>Battle yükleniyor…</p>}><LocalBattleApp /></React.Suspense>

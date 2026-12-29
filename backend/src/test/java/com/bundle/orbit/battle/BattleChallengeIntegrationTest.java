@@ -7,8 +7,10 @@ import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.Executors;
 import java.util.concurrent.TimeUnit;
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
+import tools.jackson.databind.ObjectMapper;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.data.mongodb.core.MongoTemplate;
 import org.springframework.data.mongodb.core.query.Criteria;
@@ -40,6 +42,12 @@ class BattleChallengeIntegrationTest {
     @Autowired BattleChallengeService challenges;
     @Autowired BattleService battle;
     @Autowired MongoTemplate mongo;
+    @Autowired ObjectMapper json;
+
+    @BeforeEach
+    void seedPool() throws Exception {
+        BattleTestPool.seed(mongo, json);
+    }
 
     @AfterEach
     void cleanIsolatedCollections() {

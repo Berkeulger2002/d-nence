@@ -1,8 +1,6 @@
 package com.bundle.orbit.battle;
 
 import com.bundle.orbit.level.LevelPayload;
-import java.time.Duration;
-import java.time.Instant;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -13,12 +11,13 @@ public final class BattleRules {
 
     public static Award score(LevelPayload level, List<String> before,
                               List<String> after, int seat, BattleSettings settings) {
-        return score(level, before, after, seat, settings, null, null, false);
+        return score(level, before, after, seat, settings, 0);
     }
 
+    /** A successful move immediately earns the next point value in this player's combo. */
     public static Award score(LevelPayload level, List<String> before,
                               List<String> after, int seat, BattleSettings settings,
-                              Instant deadlineAt, Instant now, boolean bot) {
+                              int previousCombo) {
         int letters = 0;
         for (int id = 0; id < after.size(); id++) {
             if (!before.get(id).equals(level.solution().get(id))
@@ -27,16 +26,9 @@ public final class BattleRules {
             }
         }
         int words = completedWords(level, before, after).size();
-        int speedBonus = 0;
-        if (letters > 0 && !bot && deadlineAt != null && now != null) {
-            long elapsedMillis = Duration.between(
-                    deadlineAt.minusSeconds(settings.turnSeconds()), now).toMillis();
-            if (elapsedMillis <= 5_000) speedBonus = 2;
-            else if (elapsedMillis <= 10_000) speedBonus = 1;
-        }
-        return new Award(seat, letters * settings.letterPoints()
-                + words * settings.wordBonus() + speedBonus,
-                letters, words, false, speedBonus);
+        int combo = letters > 0 ? Math.max(0, previousCombo) + 1 : 0;
+        int points = letters * (settings.letterPoints() + Math.max(0, combo - 1));
+        return new Award(seat, points, letters, words, false, 0, combo);
     }
 
     static List<String> completedWords(LevelPayload level, List<String> before,
@@ -65,6 +57,6 @@ public final class BattleRules {
     }
 
     public record Award(int seat, int points, int letters, int words,
-                        boolean timeout, int speedBonus) {
+                        boolean timeout, int speedBonus, Integer combo) {
     }
 }

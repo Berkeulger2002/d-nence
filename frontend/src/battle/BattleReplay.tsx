@@ -30,7 +30,7 @@ export default function BattleReplay({ match, events, busy, onClose, onRematch, 
   const [autoPlay, setAutoPlay] = useState(false);
   const closeButton = useRef<HTMLButtonElement>(null);
   const event = events[selected];
-  const opponent = match.opponentUsername === 'Orbit Bot' ? 'Orbit Bot'
+  const opponent = match.opponentUsername === 'Dönence Bot' ? 'Dönence Bot'
     : match.opponentUsername ? `@${match.opponentUsername}` : 'Rakip';
 
   useEffect(() => { closeButton.current?.focus(); }, []);

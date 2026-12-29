@@ -79,7 +79,7 @@ class BattleGeneratorTest(unittest.TestCase):
         check_battle_candidate(level, config)
 
     def test_packaged_demo_pool_is_valid_and_has_unique_puzzles(self):
-        files = sorted((ROOT / "backend/src/main/resources/battle/pool").glob("*.json"))
+        files = sorted((ROOT / "backend/src/test/resources/battle/pool").glob("*.json"))
         self.assertEqual(len(files), 100)
         with (ROOT / "words/orbit-a1-c1-draft.tsv").open(encoding="utf-8", newline="") as handle:
             grades = {row["word"]: row["cefrLevel"] for row in

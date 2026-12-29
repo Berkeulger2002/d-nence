@@ -18,20 +18,19 @@ export default function GameScreen({ game }: { game: ReturnType<typeof useGameCo
 
   return <main className="bundle-layout">
     <aside className="bundle-rail">
-      <div className="bundle-eyebrow">Her gün yeni bir yörünge</div>
+      <div className="bundle-eyebrow">HARFLER YERİNE DÖNÜYOR</div>
       <h1>Harfleri<br /><em>yerine</em> koy.</h1>
       <p>İki harfe dokun, yerlerini değiştir ve bulmacanın bütün kelimelerini tamamla. Kısa bir mola, tatlı bir keşif.</p>
       <div className="bundle-rail-card">
-        <span className="bundle-tiny">Bugünün rotası</span>
         <strong>{level?.words.length ?? 5} kelime. Tek tahta.</strong>
         <p>Doğru yerindeki harfler sabitlenir. Her takas seni çözüme yaklaştırır.</p>
         <div className="bundle-orbit-art" aria-hidden="true"><span className="bundle-planet" /><span className="bundle-satellite" /><span className="bundle-spark">✦</span></div>
       </div>
     </aside>
 
-    <section className="bundle-phone" aria-label="Orbit oyun arayüzü">
+    <section className="bundle-phone" aria-label="Dönence oyun arayüzü">
       <div className="bundle-phone-top">
-        <div className="bundle-overline"><span>ORBIT / GÜNLÜK OYUN</span>
+        <div className="bundle-overline"><span>DÖNENCE / GÜNLÜK OYUN</span>
           <span className="bundle-issue">{level ? (isDemo ? 'ÖRNEK' : printDate(level.date)) : 'GÜNLÜK'}</span></div>
         <div className="bundle-title-row"><div>
           <h2>{isArchive ? 'Arşiv bulmacası' : 'Bugünün bulmacası'}</h2>
@@ -93,7 +92,7 @@ export default function GameScreen({ game }: { game: ReturnType<typeof useGameCo
             {isDemo && <p className="bundle-demo-note">Örnek tahta gösteriliyor. Gerçek günlük bölüm için backend bağlantısını aç.</p>}
           </> : null}
       </div>
-      <footer className="bundle-bottom"><span>ORBIT · GÜNLÜK OYUN</span><b>Her harf yerini bulur ✦</b></footer>
+      <footer className="bundle-bottom"><span>DÖNENCE · GÜNLÜK OYUN</span><b>Her harf yerini bulur ✦</b></footer>
     </section>
   </main>;
 }

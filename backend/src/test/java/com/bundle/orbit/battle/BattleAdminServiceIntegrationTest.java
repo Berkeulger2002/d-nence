@@ -6,6 +6,7 @@ import java.time.Instant;
 import java.util.List;
 import java.util.UUID;
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
@@ -42,6 +43,11 @@ class BattleAdminServiceIntegrationTest {
     @Autowired BattleLevel pool;
     @Autowired BattleService battle;
     @Autowired BattleAdminMatchesService matches;
+
+    @BeforeEach
+    void seedPool() throws Exception {
+        BattleTestPool.seed(mongo, json);
+    }
 
     @AfterEach
     void clean() {
@@ -90,16 +96,17 @@ class BattleAdminServiceIntegrationTest {
     void publishedSixBySixLevelEntersMatchPoolWithItsOwlClue() throws Exception {
         Candidate fixture = fixture();
         approve(fixture.level());
+        var originalPool = pool.all();
         BattlePublishedLevel published = admin.publish(fixture.level(), fixture.clues());
-        assertEquals(1, admin.list().size());
-        assertEquals(pool.packaged().size() + 1, pool.all().size());
+        assertEquals(published.puzzleHash(), admin.list().getFirst().puzzleHash());
+        assertEquals(originalPool.size() + 1, pool.all().size());
         assertEquals(409, assertThrows(ResponseStatusException.class,
                 () -> admin.publish(fixture.level(), fixture.clues()))
                 .getStatusCode().value());
 
         String alice = UUID.randomUUID().toString();
         String bob = UUID.randomUUID().toString();
-        for (BattleLevel.PoolEntry item : pool.packaged()) {
+        for (BattleLevel.PoolEntry item : originalPool) {
             for (String user : List.of(alice, bob)) {
                 mongo.insert(new BattlePlayerHistory(UUID.randomUUID().toString(), user,
                         item.puzzleHash(), item.shapeHash(), "past-" + item.puzzleHash(),
@@ -147,10 +154,15 @@ class BattleAdminServiceIntegrationTest {
     }
 
     private void approve(LevelPayload level) {
-        level.words().stream().map(word -> word.cells().stream()
+        var names = level.words().stream().map(word -> word.cells().stream()
                 .map(level.solution()::get).collect(java.util.stream.Collectors.joining()))
-                .distinct().forEach(word -> mongo.insert(new WordDocument(null, word, "tr",
-                        word.length(), null, 1, null, "ok", null, "test", Instant.now())));
+                .distinct().toList();
+        for (int index = 0; index < names.size(); index++) {
+            String word = names.get(index);
+            int tier = index < 2 ? 1 : index < 5 ? 2 : 3;
+            mongo.insert(new WordDocument(null, word, "tr", word.length(), null,
+                    tier, null, "ok", null, "test", Instant.now()));
+        }
     }
 
     private Candidate fixture() throws Exception {

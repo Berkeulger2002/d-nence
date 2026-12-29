@@ -193,16 +193,7 @@ export default function Board({
                 {letters[cell.id]}
               </span>
 
-                            <span
-                                className="cell-marker"
-                                aria-hidden="true"
-                            >
-                {state === 'IN_PLACE'
-                    ? '✓'
-                    : state === 'IN_WORD'
-                        ? '='
-                        : '·'}
-              </span>
+
                         </button>
                     );
                 })}

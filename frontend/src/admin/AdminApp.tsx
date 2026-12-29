@@ -20,8 +20,8 @@ export default function AdminApp() {
   return <div className="admin-shell">
     <header className="admin-header">
       <div>
-        <span className="admin-eyebrow">ORBIT / YÖNETİM</span>
-        <h1>Orbit yönetimi</h1>
+        <span className="admin-eyebrow">DÖNENCE / YÖNETİM</span>
+        <h1>Dönence yönetimi</h1>
         <p>Günlük bölümleri, multiplayer bölümlerini ve kelimeleri yönet.</p>
       </div>
       <a href="/orbit-frontend/public">Oyuna dön ↗</a>

@@ -20,7 +20,7 @@ else:
 
 ROOT = Path(__file__).resolve().parents[1]
 WORDS = ROOT / "words"
-POOL = ROOT / "backend/src/main/resources/battle/pool"
+POOL = ROOT / "backend/src/test/resources/battle/pool"
 SOURCE = "orbit-battle-pool-zemberek-v2"
 REVIEW_FIELDS = ["word", "pos", "cefrSuggestion", "decision", "reason",
                  "battlePuzzleCount", "clueAvailable"]

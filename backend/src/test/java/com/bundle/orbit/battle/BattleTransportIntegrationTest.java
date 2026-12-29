@@ -14,6 +14,7 @@ import java.util.concurrent.CompletionStage;
 import java.util.concurrent.LinkedBlockingQueue;
 import java.util.concurrent.TimeUnit;
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
@@ -51,6 +52,11 @@ class BattleTransportIntegrationTest {
     @Autowired GuestSessionService guestSessions;
 
     private final HttpClient client = HttpClient.newHttpClient();
+
+    @BeforeEach
+    void seedPool() throws Exception {
+        BattleTestPool.seed(mongo, json);
+    }
 
     @AfterEach
     void cleanIsolatedDatabase() {

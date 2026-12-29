@@ -86,7 +86,7 @@ export default function Archive({ session, sessionError, onClose, onChoose, onTo
   }}>
     <section className="tutorial archive-dialog" role="dialog" aria-modal="true" aria-labelledby="archive-title">
       <header className="tutorial-header">
-        <span className="tutorial-kicker">ORBIT / BASKI ARŞİVİ</span>
+        <span className="tutorial-kicker">DÖNENCE / BASKI ARŞİVİ</span>
         <button ref={closeButton} className="tutorial-close" type="button" aria-label="Arşivi kapat" onClick={onClose}>×</button>
       </header>
       <div className="archive-content">

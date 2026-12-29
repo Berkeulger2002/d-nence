@@ -10,6 +10,8 @@ import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.Executors;
 import java.util.concurrent.TimeUnit;
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.BeforeEach;
+import tools.jackson.databind.ObjectMapper;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
@@ -44,6 +46,12 @@ class BattleServiceIntegrationTest {
     @Autowired MongoTemplate mongo;
     @Autowired BattleService battle;
     @Autowired BattleLevel pool;
+    @Autowired ObjectMapper json;
+
+    @BeforeEach
+    void seedPool() throws Exception {
+        BattleTestPool.seed(mongo, json);
+    }
 
     @AfterEach
     void cleanIsolatedDatabase() {
@@ -95,7 +103,7 @@ class BattleServiceIntegrationTest {
         battle.expireTurns();
         BattleView started = battle.current(player);
         assertEquals("ACTIVE", started.status());
-        assertEquals("Orbit Bot", started.opponentUsername());
+        assertEquals("Dönence Bot", started.opponentUsername());
         assertNotNull(started.board());
         assertEquals(2, mongo.findById(started.matchId(), BattleMatch.class).players().size());
 
@@ -159,6 +167,43 @@ class BattleServiceIntegrationTest {
         assertEquals(1, bobHint.owlHint().wordId());
         assertFalse(bobHint.owlAvailable());
         assertEquals(0, battle.current(alice).owlHint().wordId());
+    }
+
+    @Test
+    void mechanicalClueCannotSpendOwlAndOldMechanicalUseCanBeRetried() {
+        String alice = UUID.randomUUID().toString();
+        String bob = UUID.randomUUID().toString();
+        battle.join(alice);
+        BattleView started = battle.join(bob);
+        String matchId = started.matchId();
+        List<String> badClues = new ArrayList<>();
+        for (int i = 0; i < started.board().words().size(); i++) {
+            badClues.add("6 harfli bir isim. İlk harfi A.");
+        }
+        mongo.updateFirst(Query.query(Criteria.where("_id").is(matchId)),
+                new Update().set("clues", badClues)
+                        .set("owlWordIds", List.of(0, -1)), BattleMatch.class);
+
+        BattleView blocked = battle.current(alice);
+        assertNull(blocked.owlHint());
+        assertFalse(blocked.owlAvailable());
+        assertThrows(ResponseStatusException.class,
+                () -> battle.owl(alice, matchId, 0, blocked.version()));
+        BattleMatch unchanged = mongo.findById(matchId, BattleMatch.class);
+        assertNotNull(unchanged);
+        assertEquals(List.of(0, -1), unchanged.owlWordIds());
+
+        BattleMatch match = mongo.findById(matchId, BattleMatch.class);
+        List<String> repaired = new ArrayList<>(badClues);
+        repaired.set(0, BattleClues.forWord(match.level(), match.level().words().get(0)));
+        mongo.updateFirst(Query.query(Criteria.where("_id").is(matchId)),
+                new Update().set("clues", repaired)
+                        .set("owlWordIds", List.of(-1, -1)), BattleMatch.class);
+        BattleView ready = battle.current(alice);
+        assertTrue(ready.owlAvailable());
+        BattleView hinted = battle.owl(alice, matchId, 0, ready.version());
+        assertFalse(hinted.owlAvailable());
+        assertEquals(repaired.get(0), hinted.owlHint().clue());
     }
 
     @Test
@@ -349,7 +394,8 @@ class BattleServiceIntegrationTest {
                 null, null, null, List.of(), List.of(0, 0), 0, 0, 0,
                 aliceWaiting.createdAt().plusMillis(1), null, null, List.of(), null, null,
                 List.of(-1, -1), List.of(false, false), null,
-                null, null, null, List.of(0, 0), null, false, List.of(), Instant.now()));
+                null, null, null, List.of(0, 0), null, false, List.of(), Instant.now(),
+                List.of(0, 0)));
 
         BattleView bobJoined = battle.current(bob);
 
@@ -385,6 +431,62 @@ class BattleServiceIntegrationTest {
         assertEquals(1 - started.turnSeat(), second.turnSeat());
         assertFalse(second.bonusTurn());
         assertEquals(second.turnSeat(), battle.current(opponent).yourSeat());
+    }
+
+    @Test
+    void aMatchCreatedBeforeCombosExistedRemainsReadable() {
+        String alice = UUID.randomUUID().toString();
+        String bob = UUID.randomUUID().toString();
+        battle.join(alice);
+        BattleView started = battle.join(bob);
+        org.bson.Document legacyAward = new org.bson.Document("seat", 0)
+                .append("points", 2).append("letters", 1).append("words", 0)
+                .append("timeout", false).append("speedBonus", 0);
+        mongo.getCollection("battle-matches").updateOne(
+                com.mongodb.client.model.Filters.eq("_id", started.matchId()),
+                com.mongodb.client.model.Updates.combine(
+                        com.mongodb.client.model.Updates.set("lastAward", legacyAward),
+                        com.mongodb.client.model.Updates.unset("combos")));
+        BattleView restored = battle.current(alice);
+        assertEquals(List.of(0, 0), restored.combos());
+        assertNull(restored.lastAward().combo());
+    }
+
+    @Test
+    void eachPlayerOwnsTheirComboAndMissResetsOnlyTheActor() {
+        String alice = UUID.randomUUID().toString();
+        String bob = UUID.randomUUID().toString();
+        battle.join(alice);
+        BattleView started = battle.join(bob);
+        BattleMatch stored = mongo.findById(started.matchId(), BattleMatch.class);
+        List<String> initial = stored.letters();
+        int[] correct = twoScoringSwaps(stored)[0];
+        int[] wrong = legalSwapWithoutNewCorrectLetter(stored, initial);
+        String[] players = {alice, bob};
+        int[] seats = {0, 1, 0, 0, 1, 0};
+        boolean[] correctMove = {true, true, true, false, true, true};
+        int[] pointsPerLetter = {2, 2, 3, 0, 3, 2};
+        int[][] expectedCombos = {{1, 0}, {1, 1}, {2, 1}, {0, 1}, {0, 2}, {1, 2}};
+        List<Integer> previousScores = List.of(0, 0);
+        for (int turn = 0; turn < seats.length; turn++) {
+            int seat = seats[turn];
+            mongo.updateFirst(Query.query(Criteria.where("_id").is(started.matchId())),
+                    new Update().set("letters", initial).set("turnSeat", seat)
+                            .set("bonusTurn", false)
+                            .set("deadlineAt", Instant.now().plusSeconds(15)),
+                    BattleMatch.class);
+            BattleView before = battle.current(players[seat]);
+            int[] swap = correctMove[turn] ? correct : wrong;
+            BattleView after = battle.move(players[seat], started.matchId(),
+                    UUID.randomUUID().toString(), before.version(), swap[0], swap[1]);
+            int expectedPoints = pointsPerLetter[turn] * after.lastAward().letters();
+            assertEquals(expectedPoints, after.lastAward().points());
+            assertEquals(expectedCombos[turn][0], after.combos().get(0));
+            assertEquals(expectedCombos[turn][1], after.combos().get(1));
+            assertEquals(previousScores.get(seat) + expectedPoints, after.scores().get(seat));
+            assertEquals(previousScores.get(1 - seat), after.scores().get(1 - seat));
+            previousScores = after.scores();
+        }
     }
 
     private int[][] twoScoringSwaps(BattleMatch match) {
@@ -506,7 +608,7 @@ class BattleServiceIntegrationTest {
     }
 
     @Test
-    void threeMissedTurnsByOnePlayerDoNotFinishTheMatchWhenTheOpponentMoves() {
+    void threeMissedTurnsByOnePlayerForfeitEvenWhenTheOpponentMoves() {
         String alice = UUID.randomUUID().toString();
         String bob = UUID.randomUUID().toString();
         String matchId = battle.join(alice).matchId();
@@ -539,15 +641,14 @@ class BattleServiceIntegrationTest {
         }
         BattleView forAlice = battle.current(alice);
         BattleView forBob = battle.current(bob);
-        assertEquals("ACTIVE", forAlice.status());
+        assertEquals("FINISHED", forAlice.status());
         assertEquals(forAlice.matchId(), forBob.matchId());
         assertEquals(forAlice.letters(), forBob.letters());
         assertEquals(5, forAlice.turnsPlayed());
-        assertNull(forAlice.finishReason());
-        assertNull(forAlice.winnerSeat());
-        assertNull(forAlice.forfeitedSeat());
-        assertTrue(mongo.findById(matchId, BattleMatch.class).open());
-        assertEquals("ACTIVE", battle.join(alice).status());
+        assertEquals("TIMEOUT_STREAK", forAlice.finishReason());
+        assertEquals(1 - idleSeat, forAlice.winnerSeat());
+        assertEquals(idleSeat, forAlice.forfeitedSeat());
+        assertFalse(mongo.findById(matchId, BattleMatch.class).open());
     }
 
     @Test

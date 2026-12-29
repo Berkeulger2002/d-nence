@@ -37,7 +37,8 @@ public record BattleMatch(
         String finishReason,
         Boolean bonusTurn,
         List<TurnEvent> turnHistory,
-        Instant updatedAt
+        Instant updatedAt,
+        List<Integer> combos
 ) {
     public record TurnEvent(int turn, int seat, String kind, int points,
                             int letters, List<String> completedWords,

@@ -203,7 +203,7 @@ public class BattleService {
                     null, null, null, List.of(), List.of(0, 0), 0, 0, 0,
                     now, null, null, List.of(), null, null,
                     List.of(-1, -1), List.of(false, false), null,
-                    null, null, null, List.of(0, 0), null, false, List.of(), now));
+                    null, null, null, List.of(0, 0), null, false, List.of(), now, List.of(0, 0)));
             events.changed(created.players());
             return view(created, userId);
         } catch (org.springframework.dao.DuplicateKeyException | com.mongodb.DuplicateKeyException exception) {
@@ -273,7 +273,7 @@ public class BattleService {
                 ThreadLocalRandom.current().nextInt(2), 0, 0, now,
                 now.plusSeconds(settings.turnSeconds()), null, List.of(), null, null,
                 List.of(-1, -1), List.of(false, false), chosen.clues(),
-                null, null, null, List.of(0, 0), null, false, List.of(), now));
+                null, null, null, List.of(0, 0), null, false, List.of(), now, List.of(0, 0)));
         for (String player : players) {
             mongo.insert(new BattlePlayerHistory(UUID.randomUUID().toString(),
                     player, chosen.puzzleHash(), chosen.shapeHash(), match.id(), now));
@@ -305,7 +305,7 @@ public class BattleService {
                 ThreadLocalRandom.current().nextInt(2), 0, 0, now,
                 now.plusSeconds(settings.turnSeconds()), null, List.of(), null, null,
                 List.of(-1, -1), List.of(false, false), chosen.clues(),
-                null, null, null, List.of(0, 0), null, false, List.of(), now));
+                null, null, null, List.of(0, 0), null, false, List.of(), now, List.of(0, 0)));
         mongo.insert(new BattlePlayerHistory(UUID.randomUUID().toString(),
                 userId, chosen.puzzleHash(), chosen.shapeHash(), match.id(), now));
         events.changed(match.players());
@@ -378,9 +378,15 @@ public class BattleService {
         if (match.version() != expectedVersion) throw conflict("Eski oyun durumu. Yenile.");
         if (!"ACTIVE".equals(match.status())) throw conflict("Maç aktif değil.");
         int seat = match.players().indexOf(userId);
-        if (owlWordId(match, seat) >= 0) throw conflict("Baykuş jokerini kullandın.");
+        int previousWord = owlWordId(match, seat);
+        if (previousWord >= 0 && usefulOwlClue(match, previousWord)) {
+            throw conflict("Baykuş jokerini kullandın.");
+        }
         if (wordId < 0 || wordId >= match.level().words().size()) {
             throw badRequest("Geçerli bir kelime seç.");
+        }
+        if (!usefulOwlClue(match, wordId)) {
+            throw badRequest("Bu kelimenin anlam ipucu henüz hazırlanmadı. Joker hakkın korunuyor.");
         }
         List<Integer> used = new ArrayList<>(List.of(owlWordId(match, 0), owlWordId(match, 1)));
         used.set(seat, wordId);
@@ -459,6 +465,20 @@ public class BattleService {
         return match.owlWordIds() == null ? -1 : match.owlWordIds().get(seat);
     }
 
+    private String owlClue(BattleMatch match, int wordId) {
+        return match.clues() == null
+                ? BattleClues.forWord(match.level(), match.level().words().get(wordId))
+                : match.clues().get(wordId);
+    }
+
+    private boolean usefulOwlClue(BattleMatch match, int wordId) {
+        if (wordId < 0 || wordId >= match.level().words().size()) return false;
+        String answer = match.level().words().get(wordId).cells().stream()
+                .map(match.level().solution()::get)
+                .collect(java.util.stream.Collectors.joining());
+        return BattleClueQuality.useful(owlClue(match, wordId), answer);
+    }
+
     private boolean letterUsed(BattleMatch match, int seat) {
         return match.letterJokerUsed() != null && match.letterJokerUsed().get(seat);
     }
@@ -485,8 +505,10 @@ public class BattleService {
         }
 
         List<String> letters = GameRules.applySwap(match.letters(), from, to);
-        BattleRules.Award award = BattleRules.score(match.level(), match.letters(), letters, seat,
-                settings, match.deadlineAt(), now, userId.startsWith("bot:"));
+        List<Integer> combos = new ArrayList<>(combos(match));
+        BattleRules.Award award = BattleRules.score(match.level(), match.letters(), letters,
+                seat, settings, combos.get(seat));
+        combos.set(seat, award.combo());
         List<Integer> scores = new ArrayList<>(match.scores());
         scores.set(seat, scores.get(seat) + award.points());
         BattleMatch.TurnEvent turnEvent = new BattleMatch.TurnEvent(match.turnsPlayed() + 1,
@@ -505,7 +527,7 @@ public class BattleService {
                 .and("status").is("ACTIVE")
                 .and("deadlineAt").gt(now));
         Update update = new Update().set("letters", letters).set("scores", scores)
-                .set("lastAward", award).set("lastMoveId", moveId)
+                .set("combos", combos).set("lastAward", award).set("lastMoveId", moveId)
                 .push("usedMoveIds").slice(-100).each(moveId)
                 .push("turnHistory").slice(-200).each(turnEvent)
                 .set("timeoutStreaks", timeoutStreaks)
@@ -533,6 +555,22 @@ public class BattleService {
     private boolean alreadyUsed(BattleMatch match, String moveId) {
         return moveId.equals(match.lastMoveId())
                 || match.usedMoveIds() != null && match.usedMoveIds().contains(moveId);
+    }
+
+    private List<Integer> combos(BattleMatch match) {
+        if (match.combos() != null && match.combos().size() == 2) return match.combos();
+        // Matches created before the combo field was added retain their move history.
+        List<Integer> reconstructed = new ArrayList<>(List.of(0, 0));
+        if (match.turnHistory() != null) for (BattleMatch.TurnEvent turn : match.turnHistory()) {
+            if (turn.seat() < 0 || turn.seat() > 1) continue;
+            if ("MOVE".equals(turn.kind())) {
+                reconstructed.set(turn.seat(), turn.letters() > 0
+                        ? reconstructed.get(turn.seat()) + 1 : 0);
+            } else if ("TIMEOUT".equals(turn.kind())) {
+                reconstructed.set(turn.seat(), 0);
+            }
+        }
+        return reconstructed;
     }
 
     private List<Integer> timeoutStreaks(BattleMatch match) {
@@ -689,12 +727,15 @@ public class BattleService {
             int streak = timeoutStreaks.get(timedOutSeat) + 1;
             timeoutStreaks.set(timedOutSeat, streak);
             boolean forfeited = streak >= 3;
-            BattleRules.Award award = new BattleRules.Award(timedOutSeat, 0, 0, 0, true, 0);
+            List<Integer> combos = new ArrayList<>(combos(match));
+            combos.set(timedOutSeat, 0);
+            BattleRules.Award award = new BattleRules.Award(timedOutSeat, 0, 0, 0, true, 0, 0);
             BattleMatch.TurnEvent turnEvent = new BattleMatch.TurnEvent(turnsPlayed,
                     timedOutSeat, "TIMEOUT", 0, 0, List.of(), 0, null, null,
                     match.letters(), GameRules.computeStates(match.level(), match.letters()),
                     match.scores());
             Update update = new Update().set("lastAward", award)
+                    .set("combos", combos)
                     .push("turnHistory").slice(-200).each(turnEvent)
                     .set("turnsPlayed", turnsPlayed)
                     .set("timeoutStreaks", timeoutStreaks)
@@ -821,18 +862,21 @@ public class BattleService {
         if (match.players().size() == 2) {
             String opponent = match.players().get(1 - match.players().indexOf(userId));
             if (opponent.equals(botId(match.id()))) {
-                opponentUsername = "Orbit Bot";
+                opponentUsername = "Dönence Bot";
             } else {
                 BattleProfile profile = mongo.findById(opponent, BattleProfile.class);
                 if (profile != null) opponentUsername = profile.username();
             }
         }
         int seat = match.players().indexOf(userId);
-        int hintedWord = active ? owlWordId(match, seat) : -1;
+        int storedWord = active ? owlWordId(match, seat) : -1;
+        int hintedWord = storedWord >= 0 && usefulOwlClue(match, storedWord)
+                ? storedWord : -1;
         BattleView.OwlHint hint = hintedWord < 0 ? null : new BattleView.OwlHint(
-                hintedWord, match.clues() == null
-                ? BattleClues.forWord(match.level(), match.level().words().get(hintedWord))
-                : match.clues().get(hintedWord));
+                hintedWord, owlClue(match, hintedWord));
+        boolean anyUsefulOwlClue = active && java.util.stream.IntStream
+                .range(0, match.level().words().size())
+                .anyMatch(wordId -> usefulOwlClue(match, wordId));
         return new BattleView(match.id(), match.createdAt(), match.status(),
                 seat,
                 opponentUsername,
@@ -842,13 +886,13 @@ public class BattleService {
                 active ? GameRules.computeStates(match.level(), match.letters()) : List.of(),
                 active ? new BattleView.Board(match.level().cols(), match.level().rows(),
                         match.level().cells(), match.level().words()) : null,
-                match.lastAward(), match.winnerSeat(), active && hintedWord < 0,
+                match.lastAward(), match.winnerSeat(), active && hintedWord < 0 && anyUsefulOwlClue,
                 active && !letterUsed(match, seat), hint,
                 disconnectUntil(match, seat), disconnectUntil(match, 1 - seat),
                 match.forfeitedSeat(), match.finishReason(),
                 Boolean.TRUE.equals(match.bonusTurn()),
                 "FINISHED".equals(match.status()) && match.turnHistory() != null
-                        ? match.turnHistory() : List.of());
+                        ? match.turnHistory() : List.of(), combos(match));
     }
 
     private ResponseStatusException conflict(String message) {

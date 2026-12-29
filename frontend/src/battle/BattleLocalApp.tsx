@@ -4,7 +4,6 @@ import { parseLevel } from '../game/game.ts';
 import { completedWordWave, type WordWave } from '../game/gameFlow.ts';
 import candidate from './local-level.json';
 import './battle.css';
-import './battle-bundle.css';
 import {
   localWinner, playLocalMove, startLocalBattle,
   type LocalBattleState,
@@ -77,9 +76,9 @@ export default function BattleLocalApp() {
   return (
     <div className="app-shell bundle-battle battle-local">
       <header className="bundle-mast battle-topbar">
-        <a className="bundle-brand" href="/" aria-label="Tek oyunculu Orbit'e dön">
-          <span className="bundle-brandmark" aria-hidden="true">◎</span>
-          <span><strong>orb<span>i</span>t</strong><small>Kelime oyunu</small></span>
+        <a className="bundle-brand" href="/" aria-label="Tek oyunculu Dönence'ye dön">
+          <img className="bundle-brandmark" src="/donence-swap-icon.png" alt="" aria-hidden="true" />
+          <span><strong>dön<span>e</span>nce</strong><small>Kelime oyunu</small></span>
         </a>
         <div className="battle-header-actions">
           <span className="battle-local-badge">Yerel deneme</span>
@@ -90,7 +89,7 @@ export default function BattleLocalApp() {
       <main className="battle-layout">
         <div className="battle-heading">
           <span>İKİ OYUNCULU / AYNI CİHAZ</span>
-          <h1>Orbit Battle</h1>
+          <h1>Dönence Battle</h1>
           <p>Bir takas yap, telefonu diğer oyuncuya ver. Yanlış takas da tahtada kalır.</p>
         </div>
 

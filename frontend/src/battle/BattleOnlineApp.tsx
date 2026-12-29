@@ -14,9 +14,16 @@ import { acceptBattleView } from './acceptBattleView.ts';
 import BattleReplay, { availableReplayEvents } from './BattleReplay.tsx';
 import { playBattleTick, playBattleTurn, unlockBattleSound } from './battleSound.ts';
 import './battle.css';
-import './battle-bundle.css';
 
 type ReceivedBattleView = BattleView & { receivedAt: number };
+
+function suggestBattleUsername(): string {
+  const adjectives = ['kivrak', 'merakli', 'parlak', 'neseli', 'atak', 'sessiz', 'zeki'];
+  const nouns = ['baykus', 'tilki', 'harf', 'pusula', 'gezgin', 'bulmaca'];
+  const random = new Uint32Array(3);
+  crypto.getRandomValues(random);
+  return `${adjectives[random[0] % adjectives.length]}_${nouns[random[1] % nouns.length]}_${String(random[2] % 10000).padStart(4, '0')}`;
+}
 
 function newMoveId(): string {
   if (crypto.randomUUID) return crypto.randomUUID();
@@ -32,6 +39,7 @@ export default function BattleOnlineApp() {
   const [match, setMatch] = useState<ReceivedBattleView | null>(null);
   const [lobby, setLobby] = useState<BattleLobby | null>(null);
   const [usernameInput, setUsernameInput] = useState('');
+  const [suggestedUsername, setSuggestedUsername] = useState(suggestBattleUsername);
   const [opponentInput, setOpponentInput] = useState('');
   const [notice, setNotice] = useState('');
   const [visibleAwardKey, setVisibleAwardKey] = useState<string | null>(null);
@@ -41,7 +49,6 @@ export default function BattleOnlineApp() {
     sequence: string; cells: number[] } | null>(null);
   const previousBoard = useRef<BattleView | null>(null);
   const [jokerMode, setJokerMode] = useState<'owl' | 'letter' | null>(null);
-  const [hintOpen, setHintOpen] = useState(true);
   const [replayOpen, setReplayOpen] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
@@ -59,7 +66,6 @@ export default function BattleOnlineApp() {
   const lastRefreshAt = useRef(0);
   const refreshRunning = useRef<Promise<void> | null>(null);
   const refreshQueued = useRef(false);
-  const lastReplayMatchId = useRef<string | null>(null);
 
   const accept = useCallback((view: BattleView | null) => {
     const received = view && { ...view, receivedAt: Date.now() };
@@ -99,7 +105,7 @@ export default function BattleOnlineApp() {
   useEffect(() => { matchStatus.current = match?.status ?? null; }, [match?.status]);
   activeMatchId.current = match?.matchId ?? null;
   useEffect(() => { setSelected(null); }, [match?.matchId, match?.version]);
-  useEffect(() => { setJokerMode(null); setHintOpen(true); }, [match?.matchId]);
+  useEffect(() => { setJokerMode(null); setReplayOpen(false); }, [match?.matchId]);
   useEffect(() => { setEmoteOpen(false); setActiveReaction(null); }, [match?.matchId, match?.status]);
   useLayoutEffect(() => {
     const previous = previousBoard.current;
@@ -213,6 +219,10 @@ export default function BattleOnlineApp() {
 
   async function search() {
     if (busy) return;
+    if (!lobby?.username) {
+      setError('Battle’a başlamak için önce bir kullanıcı adı kaydet. İstersen önerilen adı kullan.');
+      return;
+    }
     setBusy(true);
     setError('');
     try {
@@ -335,8 +345,7 @@ export default function BattleOnlineApp() {
       if (!result.value) throw new Error('İpucu alınamadı.');
       accept(result.value);
       setJokerMode(null);
-      setHintOpen(true);
-      setNotice('');
+      setNotice('Seçtiğin kelimenin ipucu açıldı.');
     }, 'İpucu alınamadı.');
   }
 
@@ -357,8 +366,8 @@ export default function BattleOnlineApp() {
     const ws = socketRef.current;
     if (!ws || ws.readyState !== WebSocket.OPEN) return;
     ws.send(JSON.stringify(kind === 'emote'
-      ? { type: 'emote.send', matchId: match.matchId, emoteId: id }
-      : { type: 'chat.send', matchId: match.matchId, messageId: id }));
+        ? { type: 'emote.send', matchId: match.matchId, emoteId: id }
+        : { type: 'chat.send', matchId: match.matchId, messageId: id }));
     setEmoteOpen(false);
     setEmoteCooldown(true);
     window.setTimeout(() => setEmoteCooldown(false), 3000);
@@ -394,13 +403,6 @@ export default function BattleOnlineApp() {
   }, [awardKey]);
   const winner = match?.winnerSeat;
   const replayEvents = useMemo(() => match ? availableReplayEvents(match) : [], [match]);
-  useEffect(() => {
-    if (match?.status === 'FINISHED' && replayEvents.length
-        && lastReplayMatchId.current !== match.matchId) {
-      lastReplayMatchId.current = match.matchId;
-      setReplayOpen(true);
-    }
-  }, [match?.matchId, match?.status, replayEvents.length]);
   const replayOverlay = useMemo(() => match?.status === 'FINISHED' && replayOpen
       && replayEvents.length ? <BattleReplay match={match} events={replayEvents} busy={busy}
                                              onClose={() => setReplayOpen(false)}
@@ -411,13 +413,62 @@ export default function BattleOnlineApp() {
   const canAcceptInvite = !match || match.status === 'CANCELLED'
       || match.status === 'FINISHED';
 
+  const socialPanel = !playing ? (
+      <section className="battle-social" aria-label="Oyuncu ve maç istekleri">
+        {lobby?.username ? <p className="battle-username">Kullanıcı adın: <strong>@{lobby.username}</strong></p>
+            : <form onSubmit={event => { event.preventDefault(); saveUsername(); }}>
+              <label htmlFor="battle-username">Kullanıcı adın</label>
+              <div className="battle-social-row">
+                <input id="battle-username" value={usernameInput} maxLength={21}
+                       autoComplete="off" placeholder="Örn. oyuncu_1"
+                       onChange={event => setUsernameInput(event.target.value)} />
+                <button type="submit" disabled={busy || !usernameInput.trim()}>Kaydet</button>
+              </div>
+              <div className="battle-name-suggestion">
+                <small>İsim bulamadın mı? <strong>@{suggestedUsername}</strong></small>
+                <button type="button" disabled={busy}
+                        onClick={() => setUsernameInput(suggestedUsername)}>Öneriyi kullan</button>
+                <button type="button" disabled={busy} aria-label="Başka bir isim öner"
+                        onClick={() => setSuggestedUsername(suggestBattleUsername())}>↻</button>
+              </div>
+              <small>Kaydettiğin adla diğer oyuncular seni bulabilir.</small>
+            </form>}
+        {lobby?.username && canAcceptInvite && <form
+            onSubmit={event => { event.preventDefault(); sendInvite(); }}>
+          <label htmlFor="battle-opponent">Kullanıcı adıyla rakip bul</label>
+          <div className="battle-social-row">
+            <input id="battle-opponent" value={opponentInput} maxLength={21}
+                   autoComplete="off" placeholder="Rakibin kullanıcı adı"
+                   onChange={event => setOpponentInput(event.target.value)} />
+            <button type="submit" disabled={busy || !opponentInput.trim()
+                || !!lobby.outgoing.length}>Maç isteği at</button>
+          </div>
+        </form>}
+        {lobby?.outgoing.map(invite => <div className="battle-invite" key={invite.id}>
+          <span>@{invite.toUsername} için {invite.rematchOf ? 'rövanş' : 'maç'} isteği bekliyor.</span>
+          <button type="button" disabled={busy}
+                  onClick={() => respondToInvite(invite.id, 'cancel')}>İptal et</button>
+        </div>)}
+        {lobby?.incoming.map(invite => <div className="battle-invite" key={invite.id}>
+          <strong>@{invite.fromUsername} {invite.rematchOf ? 'rövanş' : 'maç'} istiyor.</strong>
+          <div className="battle-invite-actions">
+            <button type="button" disabled={busy || !canAcceptInvite}
+                    onClick={() => respondToInvite(invite.id, 'accept')}>Kabul et</button>
+            <button type="button" disabled={busy}
+                    onClick={() => respondToInvite(invite.id, 'decline')}>Reddet</button>
+          </div>
+          {!canAcceptInvite && <small>Önce mevcut aramayı veya maçı bitir.</small>}
+        </div>)}
+      </section>
+  ) : null;
+
   return <div className={`app-shell bundle-battle battle-local battle-online ${playing
-      ? `battle-online--active battle-online--turn-${match.turnSeat} ${yourTurn ? 'battle-online--your-turn' : 'battle-online--opponent-turn'}`
+      ? `battle-online--active battle-online--turn-${match.turnSeat}${yourTurn ? 'battle-online--your-turn' : 'battle-online--opponent-turn'}`
       : match?.status === 'FINISHED' ? 'battle-online--finished' : ''} ${wordWave?.sequence === match?.version ? 'battle-online--word-wave' : ''}`}>
     <header className="bundle-mast battle-topbar">
-      <a className="bundle-brand" href="/" aria-label="Tek oyunculu Orbit'e dön">
-        <span className="bundle-brandmark" aria-hidden="true">◎</span>
-        <span><strong>orb<span>i</span>t</strong><small>Kelime oyunu</small></span>
+      <a className="bundle-brand" href="/" aria-label="Tek oyunculu Dönence'ye dön">
+        <img className="bundle-brandmark" src="/donence-swap-icon.png" alt="" aria-hidden="true" />
+        <span><strong>dön<span>e</span>nce</strong><small>Kelime oyunu</small></span>
       </a>
       <div className="battle-header-actions"><span className="battle-local-badge">Battle</span>
         <a href="/">Tek oyunculu oyuna dön ↗</a></div>
@@ -425,11 +476,11 @@ export default function BattleOnlineApp() {
     <main className="battle-layout">
       <div className="battle-heading">
         <span>İKİ OYUNCULU / ÇEVRİMİÇİ</span>
-        <h1>Orbit Battle</h1>
+        <h1>Dönence Battle</h1>
         <p>Rakip bul, ortak tahtada sırayla takas yap. Doğru harf bir ek tur kazandırır.</p>
       </div>
 
-      {playing && <div className="battle-match-status" aria-label="Maç süresi ve skor">
+      {playing && <div className="battle-match-status" data-turn={yourTurn ? 'self' : 'opponent'} aria-label="Maç süresi ve skor">
         <span key={turnKey} className="battle-turn-flash" aria-hidden="true" />
         <span className="battle-turn-label" role="status" aria-live="polite">
           <strong>{match.bonusTurn ? (yourTurn ? 'EK TUR SENDE' : 'RAKİBİN EK TURU')
@@ -441,10 +492,14 @@ export default function BattleOnlineApp() {
                 aria-label={`${remaining} saniye kaldı`}>{remaining}<small> sn</small></strong>
         <span className="battle-status-score">
           <span className={`battle-status-player battle-status-player--seat-${match.yourSeat}`}>
-            Sen {match.scores[match.yourSeat]}</span>
+            Sen {match.scores[match.yourSeat]}
+            {(match.combos?.[match.yourSeat] ?? 0) > 0 && <b className="battle-status-combo"
+                                                             aria-label={`Kombo ${match.combos?.[match.yourSeat]}`}>×{match.combos?.[match.yourSeat]}</b>}</span>
           <span aria-hidden="true"> · </span>
           <span className={`battle-status-player battle-status-player--seat-${1 - match.yourSeat}`}>
-            Rakip {match.scores[1 - match.yourSeat]}</span>
+            Rakip {match.scores[1 - match.yourSeat]}
+            {(match.combos?.[1 - match.yourSeat] ?? 0) > 0 && <b className="battle-status-combo"
+                                                                 aria-label={`Kombo ${match.combos?.[1 - match.yourSeat]}`}>×{match.combos?.[1 - match.yourSeat]}</b>}</span>
         </span>
         <span className="battle-status-turns">{match.turnsPlayed} hamle</span>
         <button type="button" className="battle-sound-toggle"
@@ -456,7 +511,8 @@ export default function BattleOnlineApp() {
       </div>}
       {playing && <div className="battle-award-slot" aria-live="polite">
         {award && visibleAwardKey === awardKey && <div className="battle-award">
-          <strong>{award.timeout ? 'Süre doldu' : `+${award.points} puan`}</strong>
+          <strong>{award.timeout ? 'Süre doldu' : `+${award.points} puan`}
+            {!award.timeout && (award.combo ?? 0) > 1 && ` · Kombo ${award.combo}`}</strong>
           <span>{award.seat === match.yourSeat ? 'Sen' : 'Rakip'} · {award.letters} yeni doğru harf
             {' · '}{award.words} tamamlanan kelime
             {award.speedBonus > 0 && ` · +${award.speedBonus} hız bonusu`}</span>
@@ -471,7 +527,7 @@ export default function BattleOnlineApp() {
         <Board level={match.board} letters={match.letters} serverStates={match.states}
                selected={selected} wave={wordWave} swapped={swapFlash}
                hintedWordId={match.owlHint?.wordId}
-               showHint={hintOpen && !!match.owlHint}
+               showHint={!!match.owlHint}
                hintPicker={jokerMode === 'owl'}
                reserveHintSpace
                onHintWord={jokerMode === 'owl' && !busy ? owl : undefined}
@@ -485,88 +541,55 @@ export default function BattleOnlineApp() {
         {match?.status === 'ACTIVE' && <section className="battle-jokers" aria-label="Jokerler">
           <h2>Jokerler</h2>
           <div className="battle-joker-buttons">
-            <button type="button" aria-pressed={jokerMode === 'letter'}
+            <button type="button" className="battle-joker-card battle-joker-card--letter"
+                    aria-pressed={jokerMode === 'letter'}
                     disabled={busy || !yourTurn || !match.letterJokerAvailable}
                     onClick={() => { setSelected(null); setJokerMode(jokerMode === 'letter' ? null : 'letter'); }}>
-              🔤 Harf jokeri <span>{match.letterJokerAvailable ? '1' : '0'}</span>
+              <span className="battle-joker-icon" aria-hidden="true">A<span>↔</span></span>
+              <span className="battle-joker-count">{match.letterJokerAvailable ? '1' : '0'}</span>
+              <span className="battle-joker-label">Harf jokeri<small>Harfi yerine getir</small></span>
             </button>
-            <button type="button" aria-pressed={jokerMode === 'owl'}
+            <button type="button" className="battle-joker-card battle-joker-card--owl"
+                    aria-pressed={jokerMode === 'owl'}
                     disabled={busy || !match.owlAvailable}
                     onClick={() => { setSelected(null); setJokerMode(jokerMode === 'owl' ? null : 'owl'); }}>
-              🦉 Baykuş <span>{match.owlAvailable ? '1' : '0'}</span>
+              <span className="battle-joker-icon" aria-hidden="true">
+                <svg viewBox="0 0 40 40" fill="none" focusable="false">
+                  <path d="M7 14 6 6l8 5a15 15 0 0 1 12 0l8-5-1 8a15 15 0 1 1-26 0Z" stroke="currentColor" strokeWidth="2.5" strokeLinejoin="round" />
+                  <circle cx="14" cy="20" r="4" fill="currentColor" /><circle cx="26" cy="20" r="4" fill="currentColor" />
+                  <path d="m17 27 3 4 3-4-3-2-3 2Z" fill="currentColor" />
+                </svg>
+              </span>
+              <span className="battle-joker-count">{match.owlAvailable ? '1' : '0'}</span>
+              <span className="battle-joker-label">Baykuş<small>Kelimenin anlamı</small></span>
             </button>
           </div>
-          {jokerMode === 'letter' && <p>Doğru harfi yerine getirmek için tahtada yanlış bir harfe dokun. Hamle hakkın azalmaz.</p>}
-          {jokerMode === 'owl' && <div className="battle-word-picker">
-            <p>🦉 Satırın solundaki veya sütunun üstündeki mor oka dokun.</p>
-            <button type="button" onClick={() => setJokerMode(null)}>Vazgeç</button>
-          </div>}
-          {match.owlHint && !hintOpen && <button type="button" className="battle-hint-reopen"
-                                                 onClick={() => setHintOpen(true)}>🦉 İpucunu tekrar göster</button>}
-          {match.owlHint && hintOpen && hintedWord && <div className="battle-owl-hint" role="status">
-            <div className="battle-owl-hint-head">
-              <strong>🦉 Baykuş</strong>
-              <span>{hintedWord.cells.length} harf</span>
-              <button type="button" onClick={() => setHintOpen(false)}
-                      aria-label="Baykuş ipucunu kapat">×</button>
-            </div>
-            <div className="battle-owl-letters" aria-label="İpucu verilen kelimenin tahtadaki harfleri">
-              {hintedWord.cells.map(id => <span key={id}
-                                                className={`battle-owl-letter battle-owl-letter--${match.states[id].toLowerCase()}`}>
-                {match.letters[id]}</span>)}
-            </div>
-            <p>{match.owlHint.clue}</p>
-          </div>}
+          <div className="battle-joker-feedback" aria-live="polite">
+            {jokerMode === 'letter' ? <div className="battle-word-picker">
+              <p>Tahtadaki yanlış bir harfe dokun. Doğru harf yerine gelir; sıra harcamaz.</p>
+              <button type="button" onClick={() => setJokerMode(null)}>Vazgeç</button>
+            </div> : jokerMode === 'owl' ? <div className="battle-word-picker">
+              <p>İpucunu istediğin kelimenin satır veya sütun okuna dokun. Sıra harcamaz.</p>
+              <button type="button" onClick={() => setJokerMode(null)}>Vazgeç</button>
+            </div> : match.owlHint && hintedWord ? <div className="battle-owl-hint" role="status">
+              <strong>{hintedWord.dir === 'H' ? 'Yatay' : 'Dikey'} kelime ipucu</strong>
+              <p>{match.owlHint.clue}</p>
+            </div> : <p className="battle-joker-idle">{match.owlAvailable
+              ? 'Jokerini seç, kelimeye bir adım yaklaş.'
+              : 'Bu bölümde anlam ipucu henüz hazırlanmadı.'}</p>}
+          </div>
         </section>}
         {playing && <button type="button" className="battle-resign" disabled={busy}
                             onClick={resign}>Maçtan çekil</button>}
-        {!playing && <section className="battle-social" aria-label="Oyuncu ve maç istekleri">
-          {lobby?.username ? <p className="battle-username">Kullanıcı adın: <strong>@{lobby.username}</strong></p>
-              : <form onSubmit={event => { event.preventDefault(); saveUsername(); }}>
-                <label htmlFor="battle-username">Kullanıcı adın</label>
-                <div className="battle-social-row">
-                  <input id="battle-username" value={usernameInput} maxLength={21}
-                         autoComplete="off" placeholder="Örn. oyuncu_1"
-                         onChange={event => setUsernameInput(event.target.value)} />
-                  <button type="submit" disabled={busy || !usernameInput.trim()}>Kaydet</button>
-                </div>
-                <small>Bir arkadaşının seni bulması için adını belirle.</small>
-              </form>}
-          {lobby?.username && canAcceptInvite && <form
-              onSubmit={event => { event.preventDefault(); sendInvite(); }}>
-            <label htmlFor="battle-opponent">Kullanıcı adıyla rakip bul</label>
-            <div className="battle-social-row">
-              <input id="battle-opponent" value={opponentInput} maxLength={21}
-                     autoComplete="off" placeholder="Rakibin kullanıcı adı"
-                     onChange={event => setOpponentInput(event.target.value)} />
-              <button type="submit" disabled={busy || !opponentInput.trim()
-                  || !!lobby.outgoing.length}>Maç isteği at</button>
-            </div>
-          </form>}
-          {lobby?.outgoing.map(invite => <div className="battle-invite" key={invite.id}>
-            <span>@{invite.toUsername} için {invite.rematchOf ? 'rövanş' : 'maç'} isteği bekliyor.</span>
-            <button type="button" disabled={busy}
-                    onClick={() => respondToInvite(invite.id, 'cancel')}>İptal et</button>
-          </div>)}
-          {lobby?.incoming.map(invite => <div className="battle-invite" key={invite.id}>
-            <strong>@{invite.fromUsername} {invite.rematchOf ? 'rövanş' : 'maç'} istiyor.</strong>
-            <div className="battle-invite-actions">
-              <button type="button" disabled={busy || !canAcceptInvite}
-                      onClick={() => respondToInvite(invite.id, 'accept')}>Kabul et</button>
-              <button type="button" disabled={busy}
-                      onClick={() => respondToInvite(invite.id, 'decline')}>Reddet</button>
-            </div>
-            {!canAcceptInvite && <small>Önce mevcut aramayı veya maçı bitir.</small>}
-          </div>)}
-        </section>}
+        {match?.status !== 'FINISHED' && socialPanel}
         {!match || match.status === 'CANCELLED' ? <div className="battle-lobby">
           <h2>Rakibini bul</h2>
           <p>Başka bir cihazdan Battle açan oyuncuyla eşleşeceksin.</p>
-          <button type="button" className="primary-button" disabled={busy}
+          <button type="button" className="primary-button" disabled={busy || !lobby?.username}
                   onClick={() => void search()}>Rakip ara</button>
         </div> : match.status === 'WAITING' ? <div className="battle-lobby">
           <h2>Rakip aranıyor…</h2>
-          <p>10 saniye içinde oyuncu bulunmazsa Orbit Bot ile maç başlayacak.</p>
+          <p>10 saniye içinde oyuncu bulunmazsa Dönence Bot ile maç başlayacak.</p>
           <button type="button" disabled={busy} onClick={() => void cancel()}>Aramayı iptal et</button>
         </div> : <>
           <div className="battle-scores">
@@ -574,9 +597,11 @@ export default function BattleOnlineApp() {
                                                     className={`battle-score battle-score--seat-${seat} ${playing && match.turnSeat === seat
                                                         ? 'battle-score--active' : ''}`}>
               <span>{seat === match.yourSeat ? 'Sen'
-                  : match.opponentUsername === 'Orbit Bot' ? 'Orbit Bot'
+                  : match.opponentUsername === 'Dönence Bot' ? 'Dönence Bot'
                       : match.opponentUsername ? `@${match.opponentUsername}` : 'Rakip'}</span>
               <strong>{score}</strong>
+              {(match.combos?.[seat] ?? 0) > 0 && <small className="battle-score-combo">
+                Kombo ×{match.combos?.[seat]}</small>}
               {playing && match.turnSeat === seat && <small>{match.bonusTurn
                   ? (seat === match.yourSeat ? 'Ek tur sende' : 'Rakip ek turda')
                   : (seat === match.yourSeat ? 'Sıra sende' : 'Sıra rakipte')}</small>}
@@ -605,9 +630,10 @@ export default function BattleOnlineApp() {
                       onClick={() => void search()}>Yeni rakip ara</button>
             </div>
             {!!replayEvents.length && <button type="button" className="battle-replay-open"
-                                              onClick={() => setReplayOpen(true)}>Maç özetini aç</button>}
+                                              onClick={() => setReplayOpen(true)}>Özeti gör</button>}
           </div>}
         </>}
+        {match?.status === 'FINISHED' && socialPanel}
         {notice && <p className="battle-notice" role="status">{notice}</p>}
         {error && <p className="battle-error" role="alert">{error}</p>}
         <p className="battle-prototype-note">Deneme sürümü. Aynı maç iki cihazda sunucu üzerinden oynanır.</p>
@@ -616,23 +642,23 @@ export default function BattleOnlineApp() {
     {replayOverlay}
     {playing && match && <div className="battle-emote-dock">
       {activeReaction && <div key={activeReaction.key}
-                           className={`battle-emote-bubble ${activeReaction.kind === 'chat'
-                               ? 'battle-emote-bubble--chat' : ''} ${activeReaction.seat === match.yourSeat
-                               ? 'battle-emote-bubble--self' : 'battle-emote-bubble--opponent'}`}
-                           role="status" aria-live="polite">
+                              className={`battle-emote-bubble ${activeReaction.kind === 'chat'
+                                  ? 'battle-emote-bubble--chat' : ''} ${activeReaction.seat === match.yourSeat
+                                  ? 'battle-emote-bubble--self' : 'battle-emote-bubble--opponent'}`}
+                              role="status" aria-live="polite">
         <small>{activeReaction.seat === match.yourSeat ? 'Sen' : 'Rakip'}</small>
         <span>{activeReaction.label}</span>
       </div>}
       {emoteOpen && <div className="battle-emote-picker" role="group" aria-label="Emoji veya hazır mesaj seç">
         <div className="battle-emote-grid">{BATTLE_EMOTES.map(item => <button key={item.id} type="button"
-                                           disabled={emoteCooldown}
-                                           aria-label={item.id}
-                                           onClick={() => sendReaction('emote', item.id)}>
+                                                                              disabled={emoteCooldown}
+                                                                              aria-label={item.id}
+                                                                              onClick={() => sendReaction('emote', item.id)}>
           {item.label}
         </button>)}</div>
         <div className="battle-chat-presets" role="group" aria-label="Hazır mesajlar">
           {BATTLE_CHAT_PRESETS.map(item => <button key={item.id} type="button"
-            disabled={emoteCooldown} onClick={() => sendReaction('chat', item.id)}>
+                                                   disabled={emoteCooldown} onClick={() => sendReaction('chat', item.id)}>
             {item.label}
           </button>)}
         </div>
